@@ -1,0 +1,1355 @@
+{
+  "updated": "2026-12-23T05:23:15Z",
+  "gameDay": "2026-12-22",
+  "games": [
+    {
+      "id": 2026020590,
+      "state": "OFF",
+      "start": "2026-12-23T00:00:00Z",
+      "away": {
+        "abbrev": "STL",
+        "score": 2
+      },
+      "home": {
+        "abbrev": "TBL",
+        "score": 1
+      },
+      "period": 5,
+      "periodType": "SO",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020591,
+      "state": "OFF",
+      "start": "2026-12-23T00:00:00Z",
+      "away": {
+        "abbrev": "BOS",
+        "score": 2
+      },
+      "home": {
+        "abbrev": "NYI",
+        "score": 5
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020592,
+      "state": "OFF",
+      "start": "2026-12-23T00:00:00Z",
+      "away": {
+        "abbrev": "NJD",
+        "score": 2
+      },
+      "home": {
+        "abbrev": "NYR",
+        "score": 3
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020593,
+      "state": "OFF",
+      "start": "2026-12-23T00:00:00Z",
+      "away": {
+        "abbrev": "BUF",
+        "score": 4
+      },
+      "home": {
+        "abbrev": "PIT",
+        "score": 3
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020594,
+      "state": "OFF",
+      "start": "2026-12-23T00:00:00Z",
+      "away": {
+        "abbrev": "MTL",
+        "score": 3
+      },
+      "home": {
+        "abbrev": "CBJ",
+        "score": 4
+      },
+      "period": 4,
+      "periodType": "OT",
+      "clock": "02:49",
+      "intermission": false
+    },
+    {
+      "id": 2026020595,
+      "state": "OFF",
+      "start": "2026-12-23T00:00:00Z",
+      "away": {
+        "abbrev": "TOR",
+        "score": 3
+      },
+      "home": {
+        "abbrev": "DET",
+        "score": 6
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020596,
+      "state": "OFF",
+      "start": "2026-12-23T01:00:00Z",
+      "away": {
+        "abbrev": "WPG",
+        "score": 3
+      },
+      "home": {
+        "abbrev": "NSH",
+        "score": 2
+      },
+      "period": 5,
+      "periodType": "SO",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020597,
+      "state": "OFF",
+      "start": "2026-12-23T01:00:00Z",
+      "away": {
+        "abbrev": "CGY",
+        "score": 2
+      },
+      "home": {
+        "abbrev": "DAL",
+        "score": 5
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020598,
+      "state": "OFF",
+      "start": "2026-12-23T01:00:00Z",
+      "away": {
+        "abbrev": "LAK",
+        "score": 9
+      },
+      "home": {
+        "abbrev": "MIN",
+        "score": 3
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020600,
+      "state": "FINAL",
+      "start": "2026-12-23T02:30:00Z",
+      "away": {
+        "abbrev": "VGK",
+        "score": 1
+      },
+      "home": {
+        "abbrev": "ANA",
+        "score": 3
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020599,
+      "state": "FINAL",
+      "start": "2026-12-23T02:40:00Z",
+      "away": {
+        "abbrev": "SJS",
+        "score": 5
+      },
+      "home": {
+        "abbrev": "SEA",
+        "score": 2
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    }
+  ],
+  "players": {
+    "8477404": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020590
+    },
+    "8476453": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020590
+    },
+    "8474590": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020590
+    },
+    "8485366": {
+      "goals": 2,
+      "assists": 0,
+      "gameId": 2026020591
+    },
+    "8478401": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020591
+    },
+    "8479325": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020591
+    },
+    "8477956": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020591
+    },
+    "8481604": {
+      "goals": 1,
+      "assists": 1,
+      "gameId": 2026020592
+    },
+    "8481559": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020592
+    },
+    "8476459": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020592
+    },
+    "8479407": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020592
+    },
+    "8474578": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020593
+    },
+    "8480839": {
+      "goals": 0,
+      "assists": 2,
+      "gameId": 2026020593
+    },
+    "8477946": {
+      "goals": 1,
+      "assists": 1,
+      "gameId": 2026020594
+    },
+    "8483457": {
+      "goals": 0,
+      "assists": 2,
+      "gameId": 2026020594
+    },
+    "8482720": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020594
+    },
+    "8481542": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020595
+    },
+    "8479337": {
+      "goals": 1,
+      "assists": 1,
+      "gameId": 2026020595
+    },
+    "8482078": {
+      "goals": 1,
+      "assists": 1,
+      "gameId": 2026020595
+    },
+    "8477939": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020595
+    },
+    "8475166": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020595
+    },
+    "8478178": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020595
+    },
+    "8478398": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020596
+    },
+    "8476460": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020596
+    },
+    "8480014": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020596
+    },
+    "8475158": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020596
+    },
+    "8482740": {
+      "goals": 1,
+      "assists": 1,
+      "gameId": 2026020597
+    },
+    "8480027": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020597
+    },
+    "8480036": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020597
+    },
+    "8477960": {
+      "goals": 3,
+      "assists": 2,
+      "gameId": 2026020598
+    },
+    "8480800": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020598
+    },
+    "8478864": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020598
+    },
+    "8478550": {
+      "goals": 1,
+      "assists": 3,
+      "gameId": 2026020598
+    },
+    "8483445": {
+      "goals": 2,
+      "assists": 1,
+      "gameId": 2026020600
+    },
+    "8478483": {
+      "goals": 0,
+      "assists": 1,
+      "gameId": 2026020600
+    },
+    "8484153": {
+      "goals": 1,
+      "assists": 0,
+      "gameId": 2026020600
+    },
+    "8484801": {
+      "goals": 1,
+      "assists": 1,
+      "gameId": 2026020599
+    }
+  },
+  "goals": [
+    {
+      "gameId": 2026020590,
+      "team": "STL",
+      "playerId": 8480459,
+      "assistIds": [
+        8480281,
+        8483463
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "07:04",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020590,
+      "team": "TBL",
+      "playerId": 8477404,
+      "assistIds": [
+        8476453,
+        8474590
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "19:09",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020591,
+      "team": "NYI",
+      "playerId": 8485366,
+      "assistIds": [
+        8476292,
+        8481601
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "00:54",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020591,
+      "team": "NYI",
+      "playerId": 8485366,
+      "assistIds": [
+        8483441,
+        8475170
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "02:32",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020591,
+      "team": "BOS",
+      "playerId": 8482175,
+      "assistIds": [
+        8483017
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "00:07",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020591,
+      "team": "NYI",
+      "playerId": 8481237,
+      "assistIds": [
+        8478115,
+        8479378
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "13:14",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020591,
+      "team": "NYI",
+      "playerId": 8483441,
+      "assistIds": [
+        8485388
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "15:44",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020591,
+      "team": "BOS",
+      "playerId": 8478401,
+      "assistIds": [
+        8479325,
+        8477956
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "06:13",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020591,
+      "team": "NYI",
+      "playerId": 8481601,
+      "assistIds": [
+        8477018
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "16:52",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020592,
+      "team": "NYR",
+      "playerId": 8475765,
+      "assistIds": [
+        8482109,
+        8481604
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "04:41",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020592,
+      "team": "NYR",
+      "playerId": 8481604,
+      "assistIds": [
+        8481525,
+        8481789
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "10:28",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020592,
+      "team": "NJD",
+      "playerId": 8481559,
+      "assistIds": [
+        8482684
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "10:58",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020592,
+      "team": "NYR",
+      "playerId": 8476459,
+      "assistIds": [
+        8484210,
+        8480434
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "15:19",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020592,
+      "team": "NJD",
+      "playerId": 8484987,
+      "assistIds": [
+        8479407,
+        8480003
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "06:42",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020593,
+      "team": "PIT",
+      "playerId": 8483487,
+      "assistIds": [
+        8482758,
+        8474578
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "01:29",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020593,
+      "team": "BUF",
+      "playerId": 8482803,
+      "assistIds": [
+        8480839,
+        8479941
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "05:24",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020593,
+      "team": "BUF",
+      "playerId": 8484255,
+      "assistIds": [
+        8479359,
+        8475842
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "03:02",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020593,
+      "team": "PIT",
+      "playerId": 8481725,
+      "assistIds": [
+        8481582,
+        8483398
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "04:31",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020593,
+      "team": "PIT",
+      "playerId": 8483565,
+      "assistIds": [
+        8483833,
+        8485351
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "14:39",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020593,
+      "team": "BUF",
+      "playerId": 8482659,
+      "assistIds": [
+        8480839,
+        8481522
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "19:50",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020593,
+      "team": "BUF",
+      "playerId": 8484145,
+      "assistIds": [
+        8482659,
+        8479982
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "12:59",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020594,
+      "team": "MTL",
+      "playerId": 8477946,
+      "assistIds": [
+        8483457,
+        8482775
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "19:35",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020594,
+      "team": "CBJ",
+      "playerId": 8482705,
+      "assistIds": [
+        8477501,
+        8475745
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "01:04",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020594,
+      "team": "MTL",
+      "playerId": 8478133,
+      "assistIds": [
+        8484220,
+        8475184
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "02:25",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020594,
+      "team": "CBJ",
+      "playerId": 8478500,
+      "assistIds": [
+        8476923,
+        8478856
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "08:39",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020594,
+      "team": "CBJ",
+      "playerId": 8482720,
+      "assistIds": [
+        8482660,
+        8478500
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "12:52",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020594,
+      "team": "MTL",
+      "playerId": 8482737,
+      "assistIds": [
+        8477946,
+        8483457
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "02:20",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020594,
+      "team": "CBJ",
+      "playerId": 8475745,
+      "assistIds": [],
+      "period": 4,
+      "periodType": "OT",
+      "time": "02:11",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020595,
+      "team": "TOR",
+      "playerId": 8478458,
+      "assistIds": [
+        8479318,
+        8476931
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "00:35",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020595,
+      "team": "DET",
+      "playerId": 8481523,
+      "assistIds": [
+        8477456,
+        8482171
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "01:49",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020595,
+      "team": "DET",
+      "playerId": 8481607,
+      "assistIds": [
+        8481542,
+        8479337
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "13:15",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020595,
+      "team": "DET",
+      "playerId": 8483464,
+      "assistIds": [
+        8477456,
+        8481523
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "15:43",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020595,
+      "team": "DET",
+      "playerId": 8477429,
+      "assistIds": [
+        8482762,
+        8482078
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "11:00",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020595,
+      "team": "TOR",
+      "playerId": 8479318,
+      "assistIds": [
+        8477939,
+        8476853
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "15:03",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020595,
+      "team": "TOR",
+      "playerId": 8475166,
+      "assistIds": [
+        8478178,
+        8484158
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "17:30",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020595,
+      "team": "DET",
+      "playerId": 8479337,
+      "assistIds": [
+        8482762,
+        8484794
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "19:08",
+      "strength": "ev",
+      "emptyNet": true
+    },
+    {
+      "gameId": 2026020595,
+      "team": "DET",
+      "playerId": 8482078,
+      "assistIds": [],
+      "period": 3,
+      "periodType": "REG",
+      "time": "19:48",
+      "strength": "ev",
+      "emptyNet": true
+    },
+    {
+      "gameId": 2026020596,
+      "team": "WPG",
+      "playerId": 8478398,
+      "assistIds": [
+        8477504,
+        8476460
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "03:55",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020596,
+      "team": "WPG",
+      "playerId": 8480289,
+      "assistIds": [
+        8480014,
+        8482149
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "18:32",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020596,
+      "team": "NSH",
+      "playerId": 8475158,
+      "assistIds": [],
+      "period": 2,
+      "periodType": "REG",
+      "time": "19:31",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020596,
+      "team": "NSH",
+      "playerId": 8475799,
+      "assistIds": [
+        8477021
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "03:35",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020597,
+      "team": "DAL",
+      "playerId": 8482740,
+      "assistIds": [
+        8484829
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "07:47",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020597,
+      "team": "DAL",
+      "playerId": 8480027,
+      "assistIds": [
+        8481581,
+        8480036
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "14:36",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020597,
+      "team": "DAL",
+      "playerId": 8481641,
+      "assistIds": [
+        8474574,
+        8483425
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "09:51",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020597,
+      "team": "CGY",
+      "playerId": 8478136,
+      "assistIds": [
+        8474150,
+        8482679
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "13:59",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020597,
+      "team": "DAL",
+      "playerId": 8473994,
+      "assistIds": [
+        8482740,
+        8483425
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "19:07",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020597,
+      "team": "DAL",
+      "playerId": 8480840,
+      "assistIds": [
+        8481581,
+        8480878
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "02:12",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020597,
+      "team": "CGY",
+      "playerId": 8484860,
+      "assistIds": [
+        8480028,
+        8484234
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "08:51",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8477960,
+      "assistIds": [
+        8482155
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "04:21",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "MIN",
+      "playerId": 8480800,
+      "assistIds": [
+        8478864,
+        8478493
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "07:19",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8481732,
+      "assistIds": [
+        8474563,
+        8476872
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "09:12",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8476469,
+      "assistIds": [
+        8475287
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "13:00",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "MIN",
+      "playerId": 8475220,
+      "assistIds": [
+        8474567
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "13:20",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8482155,
+      "assistIds": [
+        8477960,
+        8482730
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "17:14",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "MIN",
+      "playerId": 8474567,
+      "assistIds": [],
+      "period": 1,
+      "periodType": "REG",
+      "time": "17:24",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8477960,
+      "assistIds": [
+        8478550,
+        8482155
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "00:34",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8482124,
+      "assistIds": [
+        8475692,
+        8476979
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "06:11",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8470621,
+      "assistIds": [
+        8475287,
+        8478550
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "14:51",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8478550,
+      "assistIds": [
+        8482155,
+        8477960
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "19:15",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020598,
+      "team": "LAK",
+      "playerId": 8477960,
+      "assistIds": [
+        8476441,
+        8478550
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "03:34",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020600,
+      "team": "ANA",
+      "playerId": 8483445,
+      "assistIds": [
+        8480068
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "08:11",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020600,
+      "team": "ANA",
+      "playerId": 8483445,
+      "assistIds": [
+        8481754
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "15:54",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020600,
+      "team": "VGK",
+      "playerId": 8476881,
+      "assistIds": [
+        8478483
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "16:54",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020600,
+      "team": "ANA",
+      "playerId": 8484153,
+      "assistIds": [
+        8483445
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "18:12",
+      "strength": "ev",
+      "emptyNet": true
+    },
+    {
+      "gameId": 2026020599,
+      "team": "SEA",
+      "playerId": 8476905,
+      "assistIds": [
+        8478407
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "07:12",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020599,
+      "team": "SJS",
+      "playerId": 8476885,
+      "assistIds": [],
+      "period": 1,
+      "periodType": "REG",
+      "time": "08:24",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020599,
+      "team": "SEA",
+      "playerId": 8474586,
+      "assistIds": [
+        8477955,
+        8476905
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "04:28",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020599,
+      "team": "SJS",
+      "playerId": 8484801,
+      "assistIds": [
+        8475200,
+        8484227
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "07:58",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020599,
+      "team": "SJS",
+      "playerId": 8480748,
+      "assistIds": [
+        8475200,
+        8476885
+      ],
+      "period": 2,
+      "periodType": "REG",
+      "time": "18:45",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020599,
+      "team": "SJS",
+      "playerId": 8484227,
+      "assistIds": [
+        8484801
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "16:57",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020599,
+      "team": "SJS",
+      "playerId": 8480748,
+      "assistIds": [
+        8477498
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "19:30",
+      "strength": "ev",
+      "emptyNet": true
+    }
+  ],
+  "out": [
+    8471215,
+    8478009,
+    8478420,
+    8479345,
+    8479542,
+    8480012,
+    8484144,
+    8484984
+  ]
+}
