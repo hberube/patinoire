@@ -1,0 +1,310 @@
+{
+  "updated": "2026-12-19T00:59:05Z",
+  "gameDay": "2026-12-18",
+  "games": [
+    {
+      "id": 2026020560,
+      "state": "OFF",
+      "start": "2026-12-18T18:00:00Z",
+      "away": {
+        "abbrev": "CHI",
+        "score": 5
+      },
+      "home": {
+        "abbrev": "OTT",
+        "score": 1
+      },
+      "period": 3,
+      "periodType": "REG",
+      "clock": "00:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020561,
+      "state": "LIVE",
+      "start": "2026-12-19T00:00:00Z",
+      "away": {
+        "abbrev": "NSH",
+        "score": 0
+      },
+      "home": {
+        "abbrev": "NYR",
+        "score": 0
+      },
+      "period": 2,
+      "periodType": "REG",
+      "clock": "20:00",
+      "intermission": false
+    },
+    {
+      "id": 2026020562,
+      "state": "LIVE",
+      "start": "2026-12-19T00:00:00Z",
+      "away": {
+        "abbrev": "DET",
+        "score": 1
+      },
+      "home": {
+        "abbrev": "PHI",
+        "score": 1
+      },
+      "period": 1,
+      "periodType": "REG",
+      "clock": "01:07",
+      "intermission": true
+    },
+    {
+      "id": 2026020563,
+      "state": "LIVE",
+      "start": "2026-12-19T00:00:00Z",
+      "away": {
+        "abbrev": "SEA",
+        "score": 1
+      },
+      "home": {
+        "abbrev": "PIT",
+        "score": 2
+      },
+      "period": 1,
+      "periodType": "REG",
+      "clock": "01:53",
+      "intermission": true
+    },
+    {
+      "id": 2026020559,
+      "state": "LIVE",
+      "start": "2026-12-19T00:30:00Z",
+      "away": {
+        "abbrev": "MTL",
+        "score": 0
+      },
+      "home": {
+        "abbrev": "BUF",
+        "score": 0
+      },
+      "period": 1,
+      "periodType": "REG",
+      "clock": "07:28",
+      "intermission": false
+    },
+    {
+      "id": 2026020564,
+      "state": "PRE",
+      "start": "2026-12-19T01:00:00Z",
+      "away": {
+        "abbrev": "ANA",
+        "score": null
+      },
+      "home": {
+        "abbrev": "MIN",
+        "score": null
+      },
+      "period": null,
+      "periodType": null,
+      "clock": null,
+      "intermission": false
+    },
+    {
+      "id": 2026020565,
+      "state": "FUT",
+      "start": "2026-12-19T02:00:00Z",
+      "away": {
+        "abbrev": "CAR",
+        "score": null
+      },
+      "home": {
+        "abbrev": "COL",
+        "score": null
+      },
+      "period": null,
+      "periodType": null,
+      "clock": null,
+      "intermission": false
+    },
+    {
+      "id": 2026020566,
+      "state": "FUT",
+      "start": "2026-12-19T03:00:00Z",
+      "away": {
+        "abbrev": "NYI",
+        "score": null
+      },
+      "home": {
+        "abbrev": "VGK",
+        "score": null
+      },
+      "period": null,
+      "periodType": null,
+      "clock": null,
+      "intermission": false
+    }
+  ],
+  "players": {},
+  "goals": [
+    {
+      "gameId": 2026020560,
+      "team": "CHI",
+      "playerId": 8477479,
+      "assistIds": [
+        8485391,
+        8483506
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "15:56",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020560,
+      "team": "CHI",
+      "playerId": 8484197,
+      "assistIds": [
+        8483493,
+        8482176
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "01:30",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020560,
+      "team": "CHI",
+      "playerId": 8484783,
+      "assistIds": [
+        8482062,
+        8476882
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "11:33",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020560,
+      "team": "OTT",
+      "playerId": 8477444,
+      "assistIds": [
+        8478020,
+        8482245
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "12:43",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020560,
+      "team": "CHI",
+      "playerId": 8484197,
+      "assistIds": [
+        8483493,
+        8484783
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "17:16",
+      "strength": "ev",
+      "emptyNet": true
+    },
+    {
+      "gameId": 2026020560,
+      "team": "CHI",
+      "playerId": 8476882,
+      "assistIds": [
+        8474013,
+        8483450
+      ],
+      "period": 3,
+      "periodType": "REG",
+      "time": "19:59",
+      "strength": "pp",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020562,
+      "team": "DET",
+      "playerId": 8477456,
+      "assistIds": [
+        8478434,
+        8481523
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "01:57",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020562,
+      "team": "PHI",
+      "playerId": 8477989,
+      "assistIds": [],
+      "period": 1,
+      "periodType": "REG",
+      "time": "17:14",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020563,
+      "team": "PIT",
+      "playerId": 8482148,
+      "assistIds": [
+        8481725,
+        8481582
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "02:41",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020563,
+      "team": "SEA",
+      "playerId": 8474586,
+      "assistIds": [
+        8481554,
+        8482665
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "11:03",
+      "strength": "ev",
+      "emptyNet": false
+    },
+    {
+      "gameId": 2026020563,
+      "team": "PIT",
+      "playerId": 8478438,
+      "assistIds": [
+        8471724,
+        8479398
+      ],
+      "period": 1,
+      "periodType": "REG",
+      "time": "14:00",
+      "strength": "ev",
+      "emptyNet": false
+    }
+  ],
+  "out": [
+    8476434,
+    8476883,
+    8477492,
+    8478864,
+    8479314,
+    8479325,
+    8479345,
+    8479542,
+    8480012,
+    8481604,
+    8484144,
+    8484984
+  ]
+}
