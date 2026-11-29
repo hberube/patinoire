@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-15",
-      "category": "injury",
-      "format": "breaking",
-      "subject": {
-        "kind": "player",
-        "id": 8477492
-      },
-      "fr": {
-        "headline": "AVALANCHE : 17 POOLERS SUR 18 SOUS LES DÉBRIS",
-        "ticker": "MACKINNON, MAKAR ABSENTS · LE 18E POOLER INTERROGÉ PAR LA SQ"
-      }
-    },
-    {
       "gameDay": "2026-11-16",
       "category": "bingo",
       "format": "classic",
@@ -136,6 +123,19 @@
       "fr": {
         "no": "GUILLAUME : 4 CASES, 0 LIGNE. C'EST PAS UN BINGO, C'EST UN POLLOCK",
         "yes": "SIMON, 0 CASE LE 18 NOV, 4 LIGNES HIER : LES GRIS REPRENNENT COULEUR"
+      }
+    },
+    {
+      "gameDay": "2026-11-28",
+      "category": "injury",
+      "format": "classic",
+      "subject": {
+        "kind": "team",
+        "id": "usr_maddox_gagnon"
+      },
+      "fr": {
+        "top": "PASTRNAK ET EHLERS : MADDOX SEUL PROPRIO",
+        "bottom": "LES 2 OUT LE MÊME SOIR. NOUVEAU 1ER TRIO : UN BALLON NOMMÉ WILSON"
       }
     }
   ]
