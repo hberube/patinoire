@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T05:46:10Z",
+  "lastUpdated": "2026-11-29T08:30:47Z",
   "gameDay": "2026-11-28",
   "highlights": [
     {
@@ -36,7 +36,7 @@
         "usr_elrick",
         "usr_vincent"
       ],
-      "clipEn": "https://nhl.com/video/edm-sea-mcdavid-scores-goal-against-joey-daccord-6409000898112",
+      "clipEn": "https://nhl.com/video/edm-sea-mcdavid-scores-goal-against-joey-daccord-6409000113112",
       "clipFr": "https://nhl.com/fr/video/edm-sea-mcdavid-marque-un-but-contre-joey-daccord-6409001868112",
       "thumb": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8478402.png"
     },
@@ -197,8 +197,8 @@
         "usr_michel_bry",
         "usr_marjolaine_comeau"
       ],
-      "clipEn": null,
-      "clipFr": null,
+      "clipEn": "https://nhl.com/video/edm-sea-bouchard-scores-goal-against-joey-daccord-6409001006112",
+      "clipFr": "https://nhl.com/fr/video/edm-sea-bouchard-marque-un-but-contre-joey-daccord-6408999735112",
       "thumb": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8480803.png"
     },
     {
@@ -207,7 +207,7 @@
       "team": "EDM",
       "opp": "SEA",
       "period": 4,
-      "time": "00:10",
+      "time": "00:20",
       "strength": "ev",
       "assists": [
         "E. Bouchard",
@@ -230,8 +230,8 @@
         "usr_michel_bry",
         "usr_elrick"
       ],
-      "clipEn": null,
-      "clipFr": null,
+      "clipEn": "https://nhl.com/video/edm-sea-draisaitl-scores-goal-6409001791112",
+      "clipFr": "https://nhl.com/fr/video/edm-sea-draisaitl-marque-un-but-contre-joey-daccord-6409001989112",
       "thumb": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8477934.png"
     },
     {
@@ -854,8 +854,8 @@
       "dry": 3
     },
     "8477934": {
-      "last5": 4,
-      "games": 28,
+      "last5": 6,
+      "games": 29,
       "dry": 0
     },
     "8477939": {
@@ -899,8 +899,8 @@
       "dry": 1
     },
     "8478402": {
-      "last5": 5,
-      "games": 28,
+      "last5": 7,
+      "games": 29,
       "dry": 0
     },
     "8478420": {
@@ -1019,8 +1019,8 @@
       "dry": 1
     },
     "8480803": {
-      "last5": 5,
-      "games": 28,
+      "last5": 8,
+      "games": 29,
       "dry": 0
     },
     "8480830": {
@@ -1169,17 +1169,6 @@
   },
   "milestones": [
     {
-      "id": 8477934,
-      "name": "Leon Draisaitl",
-      "team": "EDM",
-      "pos": "F",
-      "points": 48,
-      "owners": 9,
-      "stat": "goals",
-      "value": 24,
-      "target": 25
-    },
-    {
       "id": 8480839,
       "name": "Rasmus Dahlin",
       "team": "BUF",
@@ -1299,6 +1288,17 @@
       "stat": "goals",
       "value": 4,
       "target": 5
+    },
+    {
+      "id": 8475158,
+      "name": "Ryan O'Reilly",
+      "team": "NSH",
+      "pos": "F",
+      "points": 24,
+      "owners": 1,
+      "stat": "goals",
+      "value": 9,
+      "target": 10
     }
   ],
   "odds": {
@@ -1306,94 +1306,94 @@
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 31.2,
-        "podium": 68.0,
-        "projected": 1626
+        "win": 30.1,
+        "podium": 64.9,
+        "projected": 1634
       },
       "usr_sylvianne": {
-        "win": 28.7,
-        "podium": 63.4,
-        "projected": 1618
+        "win": 31.0,
+        "podium": 65.3,
+        "projected": 1633
       },
       "usr_michel_bry": {
-        "win": 14.1,
-        "podium": 48.2,
-        "projected": 1591
+        "win": 15.0,
+        "podium": 49.2,
+        "projected": 1606
       },
       "usr_alexandre_comeau": {
-        "win": 5.4,
-        "podium": 27.5,
-        "projected": 1558
-      },
-      "usr_elrick": {
-        "win": 4.9,
-        "podium": 25.3,
-        "projected": 1540
+        "win": 5.1,
+        "podium": 29.2,
+        "projected": 1573
       },
       "usr_etienne": {
-        "win": 5.5,
-        "podium": 19.5,
-        "projected": 1537
+        "win": 5.7,
+        "podium": 21.2,
+        "projected": 1551
+      },
+      "usr_elrick": {
+        "win": 4.1,
+        "podium": 23.3,
+        "projected": 1551
       },
       "usr_hugo_berube": {
-        "win": 0.9,
-        "podium": 8.4,
-        "projected": 1510
-      },
-      "usr_jackson_gagnon": {
-        "win": 3.5,
-        "podium": 13.5,
-        "projected": 1521
+        "win": 1.0,
+        "podium": 8.1,
+        "projected": 1525
       },
       "usr_simon": {
-        "win": 1.8,
-        "podium": 11.7,
-        "projected": 1527
+        "win": 1.9,
+        "podium": 12.7,
+        "projected": 1541
+      },
+      "usr_jackson_gagnon": {
+        "win": 2.5,
+        "podium": 12.1,
+        "projected": 1529
       },
       "usr_eve": {
-        "win": 0.8,
+        "win": 0.6,
         "podium": 3.4,
-        "projected": 1445
+        "projected": 1454
       },
       "usr_vincent": {
         "win": 1.1,
-        "podium": 3.9,
+        "podium": 3.6,
         "projected": 1430
       },
       "usr_julien_berube": {
-        "win": 0.8,
+        "win": 0.9,
         "podium": 3.3,
-        "projected": 1440
-      },
-      "usr_florence": {
-        "win": 0.4,
-        "podium": 2.5,
-        "projected": 1413
+        "projected": 1444
       },
       "usr_marjolaine_comeau": {
         "win": 0.1,
         "podium": 0.7,
-        "projected": 1403
+        "projected": 1413
+      },
+      "usr_florence": {
+        "win": 0.5,
+        "podium": 2.2,
+        "projected": 1413
       },
       "usr_jolyne_brossard": {
         "win": 0.1,
         "podium": 0.8,
-        "projected": 1393
+        "projected": 1404
       },
       "usr_louise_trottier": {
-        "win": 0.1,
-        "podium": 0.4,
-        "projected": 1370
+        "win": 0.0,
+        "podium": 0.3,
+        "projected": 1378
       },
       "usr_vicky": {
-        "win": 0.3,
-        "podium": 1.1,
+        "win": 0.2,
+        "podium": 1.0,
         "projected": 1347
       },
       "usr_maddox_gagnon": {
         "win": 0.2,
-        "podium": 0.7,
-        "projected": 1317
+        "podium": 0.6,
+        "projected": 1314
       }
     },
     "before": {
