@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T08:30:04Z",
+  "lastUpdated": "2026-11-29T05:45:27Z",
   "season": "20262027",
   "previousRanks": {
     "usr_guillaume_brossard": 1,
@@ -7,10 +7,10 @@
     "usr_michel_bry": 3,
     "usr_alexandre_comeau": 4,
     "usr_elrick": 5,
-    "usr_hugo_berube": 6,
-    "usr_etienne": 7,
+    "usr_etienne": 6,
+    "usr_simon": 7,
     "usr_jackson_gagnon": 8,
-    "usr_simon": 9,
+    "usr_hugo_berube": 9,
     "usr_vincent": 10,
     "usr_eve": 11,
     "usr_julien_berube": 12,
@@ -22,34 +22,34 @@
     "usr_maddox_gagnon": 18
   },
   "previousPoints": {
-    "usr_guillaume_brossard": 537,
-    "usr_sylvianne": 526,
-    "usr_michel_bry": 526,
-    "usr_alexandre_comeau": 505,
-    "usr_elrick": 503,
-    "usr_hugo_berube": 495,
-    "usr_etienne": 494,
-    "usr_jackson_gagnon": 493,
-    "usr_simon": 488,
-    "usr_vincent": 465,
-    "usr_eve": 460,
-    "usr_julien_berube": 453,
-    "usr_marjolaine_comeau": 446,
-    "usr_florence": 440,
-    "usr_jolyne_brossard": 438,
-    "usr_louise_trottier": 438,
-    "usr_vicky": 410,
-    "usr_maddox_gagnon": 394
+    "usr_guillaume_brossard": 552,
+    "usr_sylvianne": 541,
+    "usr_michel_bry": 538,
+    "usr_alexandre_comeau": 520,
+    "usr_elrick": 514,
+    "usr_etienne": 509,
+    "usr_simon": 504,
+    "usr_jackson_gagnon": 504,
+    "usr_hugo_berube": 504,
+    "usr_vincent": 471,
+    "usr_eve": 468,
+    "usr_julien_berube": 464,
+    "usr_marjolaine_comeau": 454,
+    "usr_florence": 453,
+    "usr_jolyne_brossard": 448,
+    "usr_louise_trottier": 444,
+    "usr_vicky": 420,
+    "usr_maddox_gagnon": 401
   },
   "standings": [
     {
       "participantId": "usr_guillaume_brossard",
       "participantName": "Guillaume Brossard",
       "teamName": "Laser Kiwis",
-      "totalPoints": 552,
-      "totalGoals": 172,
-      "totalAssists": 336,
-      "goalieWins": 32,
+      "totalPoints": 560,
+      "totalGoals": 174,
+      "totalAssists": 341,
+      "goalieWins": 33,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -131,15 +131,15 @@
           "pos": "F",
           "group": 5,
           "team": "VGK",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 4,
-            "assists": 26,
+            "assists": 28,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 30
+            "points": 32
           }
         },
         {
@@ -148,15 +148,15 @@
           "pos": "F",
           "group": 6,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
+            "goals": 12,
             "assists": 23,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -182,7 +182,7 @@
           "pos": "F",
           "group": 8,
           "team": "TOR",
-          "gp": 27,
+          "gp": 28,
           "stats": {
             "goals": 11,
             "assists": 14,
@@ -199,15 +199,15 @@
           "pos": "F",
           "group": 9,
           "team": "ANA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 23,
+            "goals": 24,
             "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 32
+            "points": 33
           }
         },
         {
@@ -216,15 +216,15 @@
           "pos": "F",
           "group": 10,
           "team": "TOR",
-          "gp": 15,
+          "gp": 16,
           "stats": {
             "goals": 6,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -233,7 +233,7 @@
           "pos": "F",
           "group": 11,
           "team": "STL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 6,
             "assists": 22,
@@ -267,7 +267,7 @@
           "pos": "F",
           "group": 13,
           "team": "CAR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 2,
             "assists": 9,
@@ -284,15 +284,15 @@
           "pos": "F",
           "group": 14,
           "team": "MTL",
-          "gp": 12,
+          "gp": 13,
           "stats": {
             "goals": 2,
-            "assists": 5,
+            "assists": 6,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 7
+            "points": 8
           }
         },
         {
@@ -301,15 +301,15 @@
           "pos": "F",
           "group": 15,
           "team": "TOR",
-          "gp": 27,
+          "gp": 28,
           "stats": {
             "goals": 7,
-            "assists": 9,
+            "assists": 10,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 16
+            "points": 17
           }
         },
         {
@@ -335,7 +335,7 @@
           "pos": "D",
           "group": 17,
           "team": "COL",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 5,
             "assists": 22,
@@ -369,15 +369,15 @@
           "pos": "G",
           "group": 19,
           "team": "DAL",
-          "gp": 19,
+          "gp": 20,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 13,
+            "wins": 14,
             "shutouts": 5,
             "otl": 1,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -418,16 +418,16 @@
       "formerStats": [],
       "rank": 1,
       "previousRank": 1,
-      "pointsDelta": 15
+      "pointsDelta": 8
     },
     {
       "participantId": "usr_sylvianne",
       "participantName": "Sylvianne",
       "teamName": "Maman Girafe",
-      "totalPoints": 541,
-      "totalGoals": 195,
-      "totalAssists": 310,
-      "goalieWins": 30,
+      "totalPoints": 550,
+      "totalGoals": 199,
+      "totalAssists": 314,
+      "goalieWins": 31,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -526,61 +526,10 @@
           "pos": "F",
           "group": 6,
           "team": "TBL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 15,
-            "assists": 16,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 31
-          }
-        },
-        {
-          "id": 8481540,
-          "name": "Cole Caufield",
-          "pos": "F",
-          "group": 7,
-          "team": "MTL",
-          "gp": 26,
-          "stats": {
-            "goals": 12,
-            "assists": 8,
-            "soGoals": 1,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 20
-          }
-        },
-        {
-          "id": 8478420,
-          "name": "Mikko Rantanen",
-          "pos": "F",
-          "group": 8,
-          "team": "DAL",
-          "gp": 25,
-          "stats": {
-            "goals": 10,
-            "assists": 19,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 29
-          }
-        },
-        {
-          "id": 8483445,
-          "name": "Cutter Gauthier",
-          "pos": "F",
-          "group": 9,
-          "team": "ANA",
-          "gp": 26,
-          "stats": {
-            "goals": 23,
-            "assists": 9,
+            "assists": 17,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
@@ -589,20 +538,71 @@
           }
         },
         {
+          "id": 8481540,
+          "name": "Cole Caufield",
+          "pos": "F",
+          "group": 7,
+          "team": "MTL",
+          "gp": 27,
+          "stats": {
+            "goals": 12,
+            "assists": 9,
+            "soGoals": 1,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 21
+          }
+        },
+        {
+          "id": 8478420,
+          "name": "Mikko Rantanen",
+          "pos": "F",
+          "group": 8,
+          "team": "DAL",
+          "gp": 26,
+          "stats": {
+            "goals": 12,
+            "assists": 19,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 31
+          }
+        },
+        {
+          "id": 8483445,
+          "name": "Cutter Gauthier",
+          "pos": "F",
+          "group": 9,
+          "team": "ANA",
+          "gp": 27,
+          "stats": {
+            "goals": 24,
+            "assists": 9,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 33
+          }
+        },
+        {
           "id": 8477960,
           "name": "Adrian Kempe",
           "pos": "F",
           "group": 10,
           "team": "LAK",
-          "gp": 22,
+          "gp": 23,
           "stats": {
             "goals": 7,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -611,7 +611,7 @@
           "pos": "F",
           "group": 11,
           "team": "STL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 6,
             "assists": 22,
@@ -645,15 +645,15 @@
           "pos": "F",
           "group": 13,
           "team": "NSH",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 12,
+            "goals": 13,
             "assists": 12,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 24
+            "points": 25
           }
         },
         {
@@ -662,15 +662,15 @@
           "pos": "F",
           "group": 14,
           "team": "MTL",
-          "gp": 12,
+          "gp": 13,
           "stats": {
             "goals": 2,
-            "assists": 5,
+            "assists": 6,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 7
+            "points": 8
           }
         },
         {
@@ -713,7 +713,7 @@
           "pos": "D",
           "group": 17,
           "team": "COL",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 5,
             "assists": 22,
@@ -747,15 +747,15 @@
           "pos": "G",
           "group": 19,
           "team": "TBL",
-          "gp": 18,
+          "gp": 19,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
+            "wins": 12,
             "shutouts": 0,
             "otl": 1,
-            "points": 11
+            "points": 12
           }
         },
         {
@@ -796,16 +796,16 @@
       "formerStats": [],
       "rank": 2,
       "previousRank": 2,
-      "pointsDelta": 15
+      "pointsDelta": 9
     },
     {
       "participantId": "usr_michel_bry",
       "participantName": "Michel Bry",
       "teamName": "Les Ducks",
-      "totalPoints": 538,
-      "totalGoals": 175,
-      "totalAssists": 327,
-      "goalieWins": 30,
+      "totalPoints": 545,
+      "totalGoals": 177,
+      "totalAssists": 331,
+      "goalieWins": 31,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -887,15 +887,15 @@
           "pos": "F",
           "group": 5,
           "team": "VGK",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 4,
-            "assists": 26,
+            "assists": 28,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 30
+            "points": 32
           }
         },
         {
@@ -904,15 +904,15 @@
           "pos": "F",
           "group": 6,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
+            "goals": 12,
             "assists": 23,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -921,15 +921,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -938,7 +938,7 @@
           "pos": "F",
           "group": 8,
           "team": "TOR",
-          "gp": 27,
+          "gp": 28,
           "stats": {
             "goals": 11,
             "assists": 14,
@@ -972,15 +972,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -989,7 +989,7 @@
           "pos": "F",
           "group": 11,
           "team": "WSH",
-          "gp": 23,
+          "gp": 24,
           "stats": {
             "goals": 15,
             "assists": 5,
@@ -1057,15 +1057,15 @@
           "pos": "F",
           "group": 15,
           "team": "TOR",
-          "gp": 27,
+          "gp": 28,
           "stats": {
             "goals": 7,
-            "assists": 9,
+            "assists": 10,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 16
+            "points": 17
           }
         },
         {
@@ -1091,7 +1091,7 @@
           "pos": "D",
           "group": 17,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 5,
             "assists": 19,
@@ -1125,15 +1125,15 @@
           "pos": "G",
           "group": 19,
           "team": "TBL",
-          "gp": 18,
+          "gp": 19,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
+            "wins": 12,
             "shutouts": 0,
             "otl": 1,
-            "points": 11
+            "points": 12
           }
         },
         {
@@ -1174,16 +1174,16 @@
       "formerStats": [],
       "rank": 3,
       "previousRank": 3,
-      "pointsDelta": 12
+      "pointsDelta": 7
     },
     {
       "participantId": "usr_alexandre_comeau",
       "participantName": "Alexandre Comeau",
       "teamName": "Éperviers de Sorel",
-      "totalPoints": 520,
-      "totalGoals": 153,
-      "totalAssists": 325,
-      "goalieWins": 30,
+      "totalPoints": 528,
+      "totalGoals": 157,
+      "totalAssists": 328,
+      "goalieWins": 31,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -1265,15 +1265,15 @@
           "pos": "F",
           "group": 5,
           "team": "VGK",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 4,
-            "assists": 26,
+            "assists": 28,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 30
+            "points": 32
           }
         },
         {
@@ -1282,15 +1282,15 @@
           "pos": "F",
           "group": 6,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
+            "goals": 12,
             "assists": 23,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -1299,15 +1299,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -1316,15 +1316,15 @@
           "pos": "F",
           "group": 8,
           "team": "DAL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
+            "goals": 12,
             "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 29
+            "points": 31
           }
         },
         {
@@ -1350,15 +1350,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -1367,7 +1367,7 @@
           "pos": "F",
           "group": 11,
           "team": "STL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 6,
             "assists": 22,
@@ -1401,7 +1401,7 @@
           "pos": "F",
           "group": 13,
           "team": "CAR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 2,
             "assists": 9,
@@ -1469,7 +1469,7 @@
           "pos": "D",
           "group": 17,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 5,
             "assists": 19,
@@ -1503,15 +1503,15 @@
           "pos": "G",
           "group": 19,
           "team": "DAL",
-          "gp": 19,
+          "gp": 20,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 13,
+            "wins": 14,
             "shutouts": 5,
             "otl": 1,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -1552,16 +1552,16 @@
       "formerStats": [],
       "rank": 4,
       "previousRank": 4,
-      "pointsDelta": 15
+      "pointsDelta": 8
     },
     {
       "participantId": "usr_elrick",
       "participantName": "Elrick",
       "teamName": "Michael Scofield",
-      "totalPoints": 514,
-      "totalGoals": 191,
-      "totalAssists": 291,
-      "goalieWins": 30,
+      "totalPoints": 520,
+      "totalGoals": 193,
+      "totalAssists": 294,
+      "goalieWins": 31,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -1643,15 +1643,15 @@
           "pos": "F",
           "group": 5,
           "team": "PIT",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 6,
-            "assists": 9,
+            "assists": 10,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -1660,7 +1660,7 @@
           "pos": "F",
           "group": 6,
           "team": "DAL",
-          "gp": 23,
+          "gp": 24,
           "stats": {
             "goals": 8,
             "assists": 15,
@@ -1694,7 +1694,7 @@
           "pos": "F",
           "group": 8,
           "team": "TOR",
-          "gp": 27,
+          "gp": 28,
           "stats": {
             "goals": 11,
             "assists": 14,
@@ -1711,15 +1711,15 @@
           "pos": "F",
           "group": 9,
           "team": "ANA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 23,
+            "goals": 24,
             "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 32
+            "points": 33
           }
         },
         {
@@ -1728,15 +1728,15 @@
           "pos": "F",
           "group": 10,
           "team": "LAK",
-          "gp": 22,
+          "gp": 23,
           "stats": {
             "goals": 7,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -1745,15 +1745,15 @@
           "pos": "F",
           "group": 11,
           "team": "UTA",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 7,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -1762,7 +1762,7 @@
           "pos": "F",
           "group": 12,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
             "assists": 11,
@@ -1779,15 +1779,15 @@
           "pos": "F",
           "group": 13,
           "team": "NSH",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 12,
+            "goals": 13,
             "assists": 12,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 24
+            "points": 25
           }
         },
         {
@@ -1796,7 +1796,7 @@
           "pos": "F",
           "group": 14,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 11,
             "assists": 15,
@@ -1847,7 +1847,7 @@
           "pos": "D",
           "group": 17,
           "team": "COL",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 5,
             "assists": 22,
@@ -1881,15 +1881,15 @@
           "pos": "G",
           "group": 19,
           "team": "TBL",
-          "gp": 18,
+          "gp": 19,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
+            "wins": 12,
             "shutouts": 0,
             "otl": 1,
-            "points": 11
+            "points": 12
           }
         },
         {
@@ -1930,16 +1930,16 @@
       "formerStats": [],
       "rank": 5,
       "previousRank": 5,
-      "pointsDelta": 11
+      "pointsDelta": 6
     },
     {
       "participantId": "usr_etienne",
       "participantName": "Étienne",
       "teamName": "The titi master",
-      "totalPoints": 509,
-      "totalGoals": 177,
-      "totalAssists": 307,
-      "goalieWins": 23,
+      "totalPoints": 519,
+      "totalGoals": 181,
+      "totalAssists": 311,
+      "goalieWins": 25,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -2021,15 +2021,15 @@
           "pos": "F",
           "group": 5,
           "team": "PIT",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 6,
-            "assists": 9,
+            "assists": 10,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -2038,15 +2038,15 @@
           "pos": "F",
           "group": 6,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
+            "goals": 12,
             "assists": 23,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -2055,15 +2055,15 @@
           "pos": "F",
           "group": 7,
           "team": "NSH",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
-            "assists": 17,
+            "goals": 11,
+            "assists": 18,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 27
+            "points": 29
           }
         },
         {
@@ -2072,15 +2072,15 @@
           "pos": "F",
           "group": 8,
           "team": "DAL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
+            "goals": 12,
             "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 29
+            "points": 31
           }
         },
         {
@@ -2106,15 +2106,15 @@
           "pos": "F",
           "group": 10,
           "team": "LAK",
-          "gp": 22,
+          "gp": 23,
           "stats": {
             "goals": 7,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -2123,15 +2123,15 @@
           "pos": "F",
           "group": 11,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 13,
-            "assists": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -2140,7 +2140,7 @@
           "pos": "F",
           "group": 12,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
             "assists": 11,
@@ -2174,7 +2174,7 @@
           "pos": "F",
           "group": 14,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 11,
             "assists": 15,
@@ -2225,7 +2225,7 @@
           "pos": "D",
           "group": 17,
           "team": "COL",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 5,
             "assists": 22,
@@ -2259,15 +2259,15 @@
           "pos": "G",
           "group": 19,
           "team": "TBL",
-          "gp": 18,
+          "gp": 19,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
+            "wins": 12,
             "shutouts": 0,
             "otl": 1,
-            "points": 11
+            "points": 12
           }
         },
         {
@@ -2276,14 +2276,14 @@
           "pos": "G",
           "group": 20,
           "team": "TOR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
             "wins": 3,
             "shutouts": 0,
-            "otl": 2,
+            "otl": 3,
             "points": 3
           }
         },
@@ -2293,31 +2293,31 @@
           "pos": "G",
           "group": 21,
           "team": "NJD",
-          "gp": 11,
+          "gp": 12,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 9,
+            "wins": 10,
             "shutouts": 1,
             "otl": 0,
-            "points": 11
+            "points": 12
           }
         }
       ],
       "formerStats": [],
       "rank": 6,
-      "previousRank": 7,
-      "pointsDelta": 15
+      "previousRank": 6,
+      "pointsDelta": 10
     },
     {
-      "participantId": "usr_simon",
-      "participantName": "Simon",
-      "teamName": "Les Méchants Grisonnants",
-      "totalPoints": 504,
-      "totalGoals": 175,
-      "totalAssists": 297,
-      "goalieWins": 30,
+      "participantId": "usr_hugo_berube",
+      "participantName": "Hugo Berube",
+      "teamName": "Crazy Blue Heelers",
+      "totalPoints": 514,
+      "totalGoals": 160,
+      "totalAssists": 326,
+      "goalieWins": 26,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -2343,20 +2343,20 @@
           }
         },
         {
-          "id": 8480039,
-          "name": "Martin Necas",
+          "id": 8484144,
+          "name": "Connor Bedard",
           "pos": "F",
           "group": 2,
-          "team": "COL",
-          "gp": 24,
+          "team": "CHI",
+          "gp": 15,
           "stats": {
-            "goals": 11,
-            "assists": 18,
+            "goals": 7,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 29
+            "points": 18
           }
         },
         {
@@ -2394,20 +2394,20 @@
           }
         },
         {
-          "id": 8471675,
-          "name": "Sidney Crosby",
+          "id": 8478483,
+          "name": "Mitch Marner",
           "pos": "F",
           "group": 5,
-          "team": "PIT",
-          "gp": 25,
+          "team": "VGK",
+          "gp": 26,
           "stats": {
-            "goals": 6,
-            "assists": 9,
-            "soGoals": 1,
+            "goals": 4,
+            "assists": 28,
+            "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 32
           }
         },
         {
@@ -2416,15 +2416,15 @@
           "pos": "F",
           "group": 6,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
+            "goals": 12,
             "assists": 23,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -2433,15 +2433,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -2450,78 +2450,27 @@
           "pos": "F",
           "group": 8,
           "team": "DAL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
+            "goals": 12,
             "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 29
+            "points": 31
           }
         },
         {
-          "id": 8479542,
-          "name": "Brandon Hagel",
+          "id": 8475913,
+          "name": "Mark Stone",
           "pos": "F",
           "group": 9,
-          "team": "TBL",
-          "gp": 22,
+          "team": "VGK",
+          "gp": 27,
           "stats": {
-            "goals": 13,
+            "goals": 11,
             "assists": 12,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 25
-          }
-        },
-        {
-          "id": 8477960,
-          "name": "Adrian Kempe",
-          "pos": "F",
-          "group": 10,
-          "team": "LAK",
-          "gp": 22,
-          "stats": {
-            "goals": 7,
-            "assists": 8,
-            "soGoals": 1,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 15
-          }
-        },
-        {
-          "id": 8482699,
-          "name": "Dylan Guenther",
-          "pos": "F",
-          "group": 11,
-          "team": "UTA",
-          "gp": 21,
-          "stats": {
-            "goals": 7,
-            "assists": 8,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 15
-          }
-        },
-        {
-          "id": 8477933,
-          "name": "Sam Reinhart",
-          "pos": "F",
-          "group": 12,
-          "team": "FLA",
-          "gp": 26,
-          "stats": {
-            "goals": 12,
-            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
@@ -2530,37 +2479,88 @@
           }
         },
         {
-          "id": 8482093,
-          "name": "Seth Jarvis",
+          "id": 8483515,
+          "name": "Juraj Slafkovský",
           "pos": "F",
-          "group": 13,
-          "team": "CAR",
-          "gp": 14,
+          "group": 10,
+          "team": "MTL",
+          "gp": 27,
           "stats": {
-            "goals": 2,
-            "assists": 9,
+            "goals": 3,
+            "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 11
+            "points": 15
           }
         },
         {
-          "id": 8480801,
-          "name": "Brady Tkachuk",
+          "id": 8480830,
+          "name": "Andrei Svechnikov",
           "pos": "F",
-          "group": 14,
-          "team": "FLA",
+          "group": 11,
+          "team": "CAR",
           "gp": 26,
           "stats": {
-            "goals": 11,
-            "assists": 15,
+            "goals": 13,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 26
+            "points": 24
+          }
+        },
+        {
+          "id": 8484153,
+          "name": "Leo Carlsson",
+          "pos": "F",
+          "group": 12,
+          "team": "ANA",
+          "gp": 24,
+          "stats": {
+            "goals": 7,
+            "assists": 22,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 29
+          }
+        },
+        {
+          "id": 8480012,
+          "name": "Elias Pettersson",
+          "pos": "F",
+          "group": 13,
+          "team": "VAN",
+          "gp": 24,
+          "stats": {
+            "goals": 6,
+            "assists": 17,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 23
+          }
+        },
+        {
+          "id": 8481533,
+          "name": "Trevor Zegras",
+          "pos": "F",
+          "group": 14,
+          "team": "PHI",
+          "gp": 29,
+          "stats": {
+            "goals": 5,
+            "assists": 11,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 16
           }
         },
         {
@@ -2598,37 +2598,37 @@
           }
         },
         {
-          "id": 8480069,
-          "name": "Cale Makar",
+          "id": 8483457,
+          "name": "Lane Hutson",
           "pos": "D",
           "group": 17,
-          "team": "COL",
-          "gp": 21,
+          "team": "MTL",
+          "gp": 27,
           "stats": {
             "goals": 5,
-            "assists": 22,
-            "soGoals": 1,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 27
-          }
-        },
-        {
-          "id": 8480839,
-          "name": "Rasmus Dahlin",
-          "pos": "D",
-          "group": 18,
-          "team": "BUF",
-          "gp": 23,
-          "stats": {
-            "goals": 6,
-            "assists": 13,
+            "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 19
+            "points": 24
+          }
+        },
+        {
+          "id": 8479325,
+          "name": "Charlie McAvoy",
+          "pos": "D",
+          "group": 18,
+          "team": "BOS",
+          "gp": 19,
+          "stats": {
+            "goals": 1,
+            "assists": 11,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 12
           }
         },
         {
@@ -2637,32 +2637,32 @@
           "pos": "G",
           "group": 19,
           "team": "TBL",
-          "gp": 18,
+          "gp": 19,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
+            "wins": 12,
             "shutouts": 0,
             "otl": 1,
-            "points": 11
+            "points": 12
           }
         },
         {
-          "id": 8480313,
-          "name": "Logan Thompson",
+          "id": 8475683,
+          "name": "Sergei Bobrovsky",
           "pos": "G",
           "group": 20,
-          "team": "WSH",
-          "gp": 17,
+          "team": "TOR",
+          "gp": 15,
           "stats": {
             "goals": 0,
-            "assists": 1,
+            "assists": 0,
             "soGoals": 0,
-            "wins": 8,
+            "wins": 3,
             "shutouts": 0,
-            "otl": 0,
-            "points": 9
+            "otl": 3,
+            "points": 3
           }
         },
         {
@@ -2686,16 +2686,16 @@
       "formerStats": [],
       "rank": 7,
       "previousRank": 9,
-      "pointsDelta": 16
+      "pointsDelta": 10
     },
     {
       "participantId": "usr_jackson_gagnon",
       "participantName": "Jackson Gagnon",
       "teamName": "Les Anglers",
-      "totalPoints": 504,
-      "totalGoals": 164,
-      "totalAssists": 303,
-      "goalieWins": 25,
+      "totalPoints": 513,
+      "totalGoals": 168,
+      "totalAssists": 306,
+      "goalieWins": 27,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -2777,7 +2777,7 @@
           "pos": "F",
           "group": 5,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 4,
             "assists": 19,
@@ -2794,15 +2794,15 @@
           "pos": "F",
           "group": 6,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
+            "goals": 12,
             "assists": 23,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -2811,15 +2811,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -2828,15 +2828,15 @@
           "pos": "F",
           "group": 8,
           "team": "DAL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
+            "goals": 12,
             "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 29
+            "points": 31
           }
         },
         {
@@ -2862,15 +2862,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -2879,15 +2879,15 @@
           "pos": "F",
           "group": 11,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 13,
-            "assists": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -2896,7 +2896,7 @@
           "pos": "F",
           "group": 12,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
             "assists": 11,
@@ -2930,15 +2930,15 @@
           "pos": "F",
           "group": 14,
           "team": "PHI",
-          "gp": 28,
+          "gp": 29,
           "stats": {
             "goals": 5,
-            "assists": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -2981,7 +2981,7 @@
           "pos": "D",
           "group": 17,
           "team": "COL",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 5,
             "assists": 22,
@@ -3015,15 +3015,15 @@
           "pos": "G",
           "group": 19,
           "team": "DAL",
-          "gp": 19,
+          "gp": 20,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 13,
+            "wins": 14,
             "shutouts": 5,
             "otl": 1,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -3032,14 +3032,14 @@
           "pos": "G",
           "group": 20,
           "team": "TOR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
             "wins": 3,
             "shutouts": 0,
-            "otl": 2,
+            "otl": 3,
             "points": 3
           }
         },
@@ -3049,31 +3049,409 @@
           "pos": "G",
           "group": 21,
           "team": "NJD",
-          "gp": 11,
+          "gp": 12,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 9,
+            "wins": 10,
             "shutouts": 1,
             "otl": 0,
-            "points": 11
+            "points": 12
           }
         }
       ],
       "formerStats": [],
       "rank": 8,
       "previousRank": 8,
-      "pointsDelta": 11
+      "pointsDelta": 9
     },
     {
-      "participantId": "usr_hugo_berube",
-      "participantName": "Hugo Berube",
-      "teamName": "Crazy Blue Heelers",
-      "totalPoints": 504,
-      "totalGoals": 156,
-      "totalAssists": 321,
-      "goalieWins": 25,
+      "participantId": "usr_simon",
+      "participantName": "Simon",
+      "teamName": "Les Méchants Grisonnants",
+      "totalPoints": 512,
+      "totalGoals": 178,
+      "totalAssists": 301,
+      "goalieWins": 31,
+      "shootoutGoals": 0,
+      "tradesUsed": {
+        "F": 0,
+        "D": 0,
+        "G": 0
+      },
+      "rosterStats": [
+        {
+          "id": 8478402,
+          "name": "Connor McDavid",
+          "pos": "F",
+          "group": 1,
+          "team": "EDM",
+          "gp": 28,
+          "stats": {
+            "goals": 15,
+            "assists": 45,
+            "soGoals": 2,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 60
+          }
+        },
+        {
+          "id": 8480039,
+          "name": "Martin Necas",
+          "pos": "F",
+          "group": 2,
+          "team": "COL",
+          "gp": 24,
+          "stats": {
+            "goals": 11,
+            "assists": 18,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 29
+          }
+        },
+        {
+          "id": 8477492,
+          "name": "Nathan MacKinnon",
+          "pos": "F",
+          "group": 3,
+          "team": "COL",
+          "gp": 20,
+          "stats": {
+            "goals": 10,
+            "assists": 20,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 30
+          }
+        },
+        {
+          "id": 8477934,
+          "name": "Leon Draisaitl",
+          "pos": "F",
+          "group": 4,
+          "team": "EDM",
+          "gp": 28,
+          "stats": {
+            "goals": 24,
+            "assists": 24,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 48
+          }
+        },
+        {
+          "id": 8471675,
+          "name": "Sidney Crosby",
+          "pos": "F",
+          "group": 5,
+          "team": "PIT",
+          "gp": 26,
+          "stats": {
+            "goals": 6,
+            "assists": 10,
+            "soGoals": 1,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 16
+          }
+        },
+        {
+          "id": 8481559,
+          "name": "Jack Hughes",
+          "pos": "F",
+          "group": 6,
+          "team": "NJD",
+          "gp": 27,
+          "stats": {
+            "goals": 12,
+            "assists": 23,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 35
+          }
+        },
+        {
+          "id": 8481540,
+          "name": "Cole Caufield",
+          "pos": "F",
+          "group": 7,
+          "team": "MTL",
+          "gp": 27,
+          "stats": {
+            "goals": 12,
+            "assists": 9,
+            "soGoals": 1,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 21
+          }
+        },
+        {
+          "id": 8478420,
+          "name": "Mikko Rantanen",
+          "pos": "F",
+          "group": 8,
+          "team": "DAL",
+          "gp": 26,
+          "stats": {
+            "goals": 12,
+            "assists": 19,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 31
+          }
+        },
+        {
+          "id": 8479542,
+          "name": "Brandon Hagel",
+          "pos": "F",
+          "group": 9,
+          "team": "TBL",
+          "gp": 22,
+          "stats": {
+            "goals": 13,
+            "assists": 12,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 25
+          }
+        },
+        {
+          "id": 8477960,
+          "name": "Adrian Kempe",
+          "pos": "F",
+          "group": 10,
+          "team": "LAK",
+          "gp": 23,
+          "stats": {
+            "goals": 7,
+            "assists": 9,
+            "soGoals": 1,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 16
+          }
+        },
+        {
+          "id": 8482699,
+          "name": "Dylan Guenther",
+          "pos": "F",
+          "group": 11,
+          "team": "UTA",
+          "gp": 22,
+          "stats": {
+            "goals": 7,
+            "assists": 9,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 16
+          }
+        },
+        {
+          "id": 8477933,
+          "name": "Sam Reinhart",
+          "pos": "F",
+          "group": 12,
+          "team": "FLA",
+          "gp": 27,
+          "stats": {
+            "goals": 12,
+            "assists": 11,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 23
+          }
+        },
+        {
+          "id": 8482093,
+          "name": "Seth Jarvis",
+          "pos": "F",
+          "group": 13,
+          "team": "CAR",
+          "gp": 15,
+          "stats": {
+            "goals": 2,
+            "assists": 9,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 11
+          }
+        },
+        {
+          "id": 8480801,
+          "name": "Brady Tkachuk",
+          "pos": "F",
+          "group": 14,
+          "team": "FLA",
+          "gp": 27,
+          "stats": {
+            "goals": 11,
+            "assists": 15,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 26
+          }
+        },
+        {
+          "id": 8484984,
+          "name": "Ivan Demidov",
+          "pos": "F",
+          "group": 15,
+          "team": "MTL",
+          "gp": 2,
+          "stats": {
+            "goals": 1,
+            "assists": 1,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 2
+          }
+        },
+        {
+          "id": 8480803,
+          "name": "Evan Bouchard",
+          "pos": "D",
+          "group": 16,
+          "team": "EDM",
+          "gp": 28,
+          "stats": {
+            "goals": 12,
+            "assists": 30,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 42
+          }
+        },
+        {
+          "id": 8480069,
+          "name": "Cale Makar",
+          "pos": "D",
+          "group": 17,
+          "team": "COL",
+          "gp": 22,
+          "stats": {
+            "goals": 5,
+            "assists": 22,
+            "soGoals": 1,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 27
+          }
+        },
+        {
+          "id": 8480839,
+          "name": "Rasmus Dahlin",
+          "pos": "D",
+          "group": 18,
+          "team": "BUF",
+          "gp": 23,
+          "stats": {
+            "goals": 6,
+            "assists": 13,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 19
+          }
+        },
+        {
+          "id": 8476883,
+          "name": "Andrei Vasilevskiy",
+          "pos": "G",
+          "group": 19,
+          "team": "TBL",
+          "gp": 19,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "soGoals": 0,
+            "wins": 12,
+            "shutouts": 0,
+            "otl": 1,
+            "points": 12
+          }
+        },
+        {
+          "id": 8480313,
+          "name": "Logan Thompson",
+          "pos": "G",
+          "group": 20,
+          "team": "WSH",
+          "gp": 17,
+          "stats": {
+            "goals": 0,
+            "assists": 1,
+            "soGoals": 0,
+            "wins": 8,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 9
+          }
+        },
+        {
+          "id": 8480280,
+          "name": "Jeremy Swayman",
+          "pos": "G",
+          "group": 21,
+          "team": "BOS",
+          "gp": 19,
+          "stats": {
+            "goals": 0,
+            "assists": 1,
+            "soGoals": 0,
+            "wins": 11,
+            "shutouts": 1,
+            "otl": 1,
+            "points": 14
+          }
+        }
+      ],
+      "formerStats": [],
+      "rank": 9,
+      "previousRank": 7,
+      "pointsDelta": 8
+    },
+    {
+      "participantId": "usr_eve",
+      "participantName": "Eve",
+      "teamName": "Ève Mcdavid-demidov-bérubé",
+      "totalPoints": 478,
+      "totalGoals": 147,
+      "totalAssists": 295,
+      "goalieWins": 26,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -3133,20 +3511,20 @@
           }
         },
         {
-          "id": 8477934,
-          "name": "Leon Draisaitl",
+          "id": 8480018,
+          "name": "Nick Suzuki",
           "pos": "F",
           "group": 4,
-          "team": "EDM",
-          "gp": 28,
+          "team": "MTL",
+          "gp": 21,
           "stats": {
-            "goals": 24,
-            "assists": 24,
+            "goals": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 48
+            "points": 21
           }
         },
         {
@@ -3155,32 +3533,32 @@
           "pos": "F",
           "group": 5,
           "team": "VGK",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 4,
-            "assists": 26,
+            "assists": 28,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 30
+            "points": 32
           }
         },
         {
-          "id": 8481559,
-          "name": "Jack Hughes",
+          "id": 8477404,
+          "name": "Jake Guentzel",
           "pos": "F",
           "group": 6,
-          "team": "NJD",
+          "team": "TBL",
           "gp": 26,
           "stats": {
-            "goals": 11,
-            "assists": 23,
+            "goals": 15,
+            "assists": 17,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 32
           }
         },
         {
@@ -3189,15 +3567,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -3206,15 +3584,15 @@
           "pos": "F",
           "group": 8,
           "team": "DAL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
+            "goals": 12,
             "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 29
+            "points": 31
           }
         },
         {
@@ -3240,15 +3618,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -3257,66 +3635,66 @@
           "pos": "F",
           "group": 11,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 13,
-            "assists": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 23
+            "points": 24
           }
         },
         {
-          "id": 8484153,
-          "name": "Leo Carlsson",
+          "id": 8479987,
+          "name": "Morgan Geekie",
           "pos": "F",
           "group": 12,
-          "team": "ANA",
-          "gp": 24,
-          "stats": {
-            "goals": 7,
-            "assists": 22,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 29
-          }
-        },
-        {
-          "id": 8480012,
-          "name": "Elias Pettersson",
-          "pos": "F",
-          "group": 13,
-          "team": "VAN",
-          "gp": 24,
+          "team": "BOS",
+          "gp": 25,
           "stats": {
             "goals": 6,
-            "assists": 17,
+            "assists": 15,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 23
+            "points": 21
           }
         },
         {
-          "id": 8481533,
-          "name": "Trevor Zegras",
+          "id": 8482093,
+          "name": "Seth Jarvis",
           "pos": "F",
-          "group": 14,
-          "team": "PHI",
-          "gp": 28,
+          "group": 13,
+          "team": "CAR",
+          "gp": 15,
           "stats": {
-            "goals": 5,
-            "assists": 10,
+            "goals": 2,
+            "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 11
+          }
+        },
+        {
+          "id": 8471215,
+          "name": "Evgeni Malkin",
+          "pos": "F",
+          "group": 14,
+          "team": "PIT",
+          "gp": 22,
+          "stats": {
+            "goals": 8,
+            "assists": 14,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 22
           }
         },
         {
@@ -3359,7 +3737,7 @@
           "pos": "D",
           "group": 17,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 5,
             "assists": 19,
@@ -3388,70 +3766,70 @@
           }
         },
         {
-          "id": 8476883,
-          "name": "Andrei Vasilevskiy",
+          "id": 8479979,
+          "name": "Jake Oettinger",
           "pos": "G",
           "group": 19,
-          "team": "TBL",
-          "gp": 18,
+          "team": "DAL",
+          "gp": 20,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
-            "shutouts": 0,
+            "wins": 14,
+            "shutouts": 5,
             "otl": 1,
-            "points": 11
+            "points": 24
           }
         },
         {
-          "id": 8475683,
-          "name": "Sergei Bobrovsky",
+          "id": 8480313,
+          "name": "Logan Thompson",
           "pos": "G",
           "group": 20,
-          "team": "TOR",
-          "gp": 14,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "soGoals": 0,
-            "wins": 3,
-            "shutouts": 0,
-            "otl": 2,
-            "points": 3
-          }
-        },
-        {
-          "id": 8480280,
-          "name": "Jeremy Swayman",
-          "pos": "G",
-          "group": 21,
-          "team": "BOS",
-          "gp": 19,
+          "team": "WSH",
+          "gp": 17,
           "stats": {
             "goals": 0,
             "assists": 1,
             "soGoals": 0,
-            "wins": 11,
-            "shutouts": 1,
-            "otl": 1,
-            "points": 14
+            "wins": 8,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 9
+          }
+        },
+        {
+          "id": 8482487,
+          "name": "Jakub Dobes",
+          "pos": "G",
+          "group": 21,
+          "team": "MTL",
+          "gp": 11,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "soGoals": 0,
+            "wins": 4,
+            "shutouts": 0,
+            "otl": 2,
+            "points": 4
           }
         }
       ],
       "formerStats": [],
-      "rank": 9,
-      "previousRank": 6,
-      "pointsDelta": 9
+      "rank": 10,
+      "previousRank": 11,
+      "pointsDelta": 10
     },
     {
       "participantId": "usr_vincent",
       "participantName": "Vincent",
       "teamName": "Les HabsRoller",
-      "totalPoints": 471,
-      "totalGoals": 142,
-      "totalAssists": 285,
-      "goalieWins": 34,
+      "totalPoints": 478,
+      "totalGoals": 144,
+      "totalAssists": 289,
+      "goalieWins": 35,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -3516,15 +3894,15 @@
           "pos": "F",
           "group": 4,
           "team": "MTL",
-          "gp": 20,
+          "gp": 21,
           "stats": {
-            "goals": 9,
+            "goals": 10,
             "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -3533,15 +3911,15 @@
           "pos": "F",
           "group": 5,
           "team": "PIT",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 6,
-            "assists": 9,
+            "assists": 10,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -3550,7 +3928,7 @@
           "pos": "F",
           "group": 6,
           "team": "DAL",
-          "gp": 23,
+          "gp": 24,
           "stats": {
             "goals": 8,
             "assists": 15,
@@ -3567,15 +3945,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -3584,7 +3962,7 @@
           "pos": "F",
           "group": 8,
           "team": "TOR",
-          "gp": 27,
+          "gp": 28,
           "stats": {
             "goals": 11,
             "assists": 14,
@@ -3618,15 +3996,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -3635,15 +4013,15 @@
           "pos": "F",
           "group": 11,
           "team": "UTA",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 7,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -3686,15 +4064,15 @@
           "pos": "F",
           "group": 14,
           "team": "PHI",
-          "gp": 28,
+          "gp": 29,
           "stats": {
             "goals": 5,
-            "assists": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -3737,7 +4115,7 @@
           "pos": "D",
           "group": 17,
           "team": "COL",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 5,
             "assists": 22,
@@ -3771,15 +4149,15 @@
           "pos": "G",
           "group": 19,
           "team": "DAL",
-          "gp": 19,
+          "gp": 20,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 13,
+            "wins": 14,
             "shutouts": 5,
             "otl": 1,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -3818,396 +4196,18 @@
         }
       ],
       "formerStats": [],
-      "rank": 10,
-      "previousRank": 10,
-      "pointsDelta": 6
-    },
-    {
-      "participantId": "usr_eve",
-      "participantName": "Eve",
-      "teamName": "Ève Mcdavid-demidov-bérubé",
-      "totalPoints": 468,
-      "totalGoals": 143,
-      "totalAssists": 290,
-      "goalieWins": 25,
-      "shootoutGoals": 0,
-      "tradesUsed": {
-        "F": 0,
-        "D": 0,
-        "G": 0
-      },
-      "rosterStats": [
-        {
-          "id": 8478402,
-          "name": "Connor McDavid",
-          "pos": "F",
-          "group": 1,
-          "team": "EDM",
-          "gp": 28,
-          "stats": {
-            "goals": 15,
-            "assists": 45,
-            "soGoals": 2,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 60
-          }
-        },
-        {
-          "id": 8484144,
-          "name": "Connor Bedard",
-          "pos": "F",
-          "group": 2,
-          "team": "CHI",
-          "gp": 15,
-          "stats": {
-            "goals": 7,
-            "assists": 11,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 18
-          }
-        },
-        {
-          "id": 8477492,
-          "name": "Nathan MacKinnon",
-          "pos": "F",
-          "group": 3,
-          "team": "COL",
-          "gp": 20,
-          "stats": {
-            "goals": 10,
-            "assists": 20,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 30
-          }
-        },
-        {
-          "id": 8480018,
-          "name": "Nick Suzuki",
-          "pos": "F",
-          "group": 4,
-          "team": "MTL",
-          "gp": 20,
-          "stats": {
-            "goals": 9,
-            "assists": 11,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 20
-          }
-        },
-        {
-          "id": 8478483,
-          "name": "Mitch Marner",
-          "pos": "F",
-          "group": 5,
-          "team": "VGK",
-          "gp": 25,
-          "stats": {
-            "goals": 4,
-            "assists": 26,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 30
-          }
-        },
-        {
-          "id": 8477404,
-          "name": "Jake Guentzel",
-          "pos": "F",
-          "group": 6,
-          "team": "TBL",
-          "gp": 25,
-          "stats": {
-            "goals": 15,
-            "assists": 16,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 31
-          }
-        },
-        {
-          "id": 8481540,
-          "name": "Cole Caufield",
-          "pos": "F",
-          "group": 7,
-          "team": "MTL",
-          "gp": 26,
-          "stats": {
-            "goals": 12,
-            "assists": 8,
-            "soGoals": 1,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 20
-          }
-        },
-        {
-          "id": 8478420,
-          "name": "Mikko Rantanen",
-          "pos": "F",
-          "group": 8,
-          "team": "DAL",
-          "gp": 25,
-          "stats": {
-            "goals": 10,
-            "assists": 19,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 29
-          }
-        },
-        {
-          "id": 8475913,
-          "name": "Mark Stone",
-          "pos": "F",
-          "group": 9,
-          "team": "VGK",
-          "gp": 27,
-          "stats": {
-            "goals": 11,
-            "assists": 12,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 23
-          }
-        },
-        {
-          "id": 8483515,
-          "name": "Juraj Slafkovský",
-          "pos": "F",
-          "group": 10,
-          "team": "MTL",
-          "gp": 26,
-          "stats": {
-            "goals": 2,
-            "assists": 12,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 14
-          }
-        },
-        {
-          "id": 8480830,
-          "name": "Andrei Svechnikov",
-          "pos": "F",
-          "group": 11,
-          "team": "CAR",
-          "gp": 25,
-          "stats": {
-            "goals": 13,
-            "assists": 10,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 23
-          }
-        },
-        {
-          "id": 8479987,
-          "name": "Morgan Geekie",
-          "pos": "F",
-          "group": 12,
-          "team": "BOS",
-          "gp": 25,
-          "stats": {
-            "goals": 6,
-            "assists": 15,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 21
-          }
-        },
-        {
-          "id": 8482093,
-          "name": "Seth Jarvis",
-          "pos": "F",
-          "group": 13,
-          "team": "CAR",
-          "gp": 14,
-          "stats": {
-            "goals": 2,
-            "assists": 9,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 11
-          }
-        },
-        {
-          "id": 8471215,
-          "name": "Evgeni Malkin",
-          "pos": "F",
-          "group": 14,
-          "team": "PIT",
-          "gp": 21,
-          "stats": {
-            "goals": 8,
-            "assists": 14,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 22
-          }
-        },
-        {
-          "id": 8484984,
-          "name": "Ivan Demidov",
-          "pos": "F",
-          "group": 15,
-          "team": "MTL",
-          "gp": 2,
-          "stats": {
-            "goals": 1,
-            "assists": 1,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 2
-          }
-        },
-        {
-          "id": 8480803,
-          "name": "Evan Bouchard",
-          "pos": "D",
-          "group": 16,
-          "team": "EDM",
-          "gp": 28,
-          "stats": {
-            "goals": 12,
-            "assists": 30,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 42
-          }
-        },
-        {
-          "id": 8483457,
-          "name": "Lane Hutson",
-          "pos": "D",
-          "group": 17,
-          "team": "MTL",
-          "gp": 26,
-          "stats": {
-            "goals": 5,
-            "assists": 19,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 24
-          }
-        },
-        {
-          "id": 8479325,
-          "name": "Charlie McAvoy",
-          "pos": "D",
-          "group": 18,
-          "team": "BOS",
-          "gp": 19,
-          "stats": {
-            "goals": 1,
-            "assists": 11,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 12
-          }
-        },
-        {
-          "id": 8479979,
-          "name": "Jake Oettinger",
-          "pos": "G",
-          "group": 19,
-          "team": "DAL",
-          "gp": 19,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "soGoals": 0,
-            "wins": 13,
-            "shutouts": 5,
-            "otl": 1,
-            "points": 23
-          }
-        },
-        {
-          "id": 8480313,
-          "name": "Logan Thompson",
-          "pos": "G",
-          "group": 20,
-          "team": "WSH",
-          "gp": 17,
-          "stats": {
-            "goals": 0,
-            "assists": 1,
-            "soGoals": 0,
-            "wins": 8,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 9
-          }
-        },
-        {
-          "id": 8482487,
-          "name": "Jakub Dobes",
-          "pos": "G",
-          "group": 21,
-          "team": "MTL",
-          "gp": 10,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "soGoals": 0,
-            "wins": 4,
-            "shutouts": 0,
-            "otl": 2,
-            "points": 4
-          }
-        }
-      ],
-      "formerStats": [],
       "rank": 11,
-      "previousRank": 11,
-      "pointsDelta": 8
+      "previousRank": 10,
+      "pointsDelta": 7
     },
     {
       "participantId": "usr_julien_berube",
       "participantName": "Julien Bérubé",
       "teamName": "No Regretzkys",
-      "totalPoints": 464,
-      "totalGoals": 142,
-      "totalAssists": 297,
-      "goalieWins": 23,
+      "totalPoints": 474,
+      "totalGoals": 147,
+      "totalAssists": 300,
+      "goalieWins": 25,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -4238,15 +4238,15 @@
           "pos": "F",
           "group": 2,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 13,
+            "goals": 14,
             "assists": 21,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -4272,7 +4272,7 @@
           "pos": "F",
           "group": 4,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 7,
             "assists": 28,
@@ -4289,15 +4289,15 @@
           "pos": "F",
           "group": 5,
           "team": "PIT",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 6,
-            "assists": 9,
+            "assists": 10,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -4306,15 +4306,15 @@
           "pos": "F",
           "group": 6,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
+            "goals": 12,
             "assists": 23,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -4323,15 +4323,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -4340,15 +4340,15 @@
           "pos": "F",
           "group": 8,
           "team": "DAL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
+            "goals": 12,
             "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 29
+            "points": 31
           }
         },
         {
@@ -4374,15 +4374,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -4391,15 +4391,15 @@
           "pos": "F",
           "group": 11,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 13,
-            "assists": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -4408,7 +4408,7 @@
           "pos": "F",
           "group": 12,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
             "assists": 11,
@@ -4425,7 +4425,7 @@
           "pos": "F",
           "group": 13,
           "team": "CAR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 2,
             "assists": 9,
@@ -4442,7 +4442,7 @@
           "pos": "F",
           "group": 14,
           "team": "WSH",
-          "gp": 23,
+          "gp": 24,
           "stats": {
             "goals": 1,
             "assists": 6,
@@ -4493,7 +4493,7 @@
           "pos": "D",
           "group": 17,
           "team": "COL",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 5,
             "assists": 22,
@@ -4510,7 +4510,7 @@
           "pos": "D",
           "group": 18,
           "team": "DET",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 1,
             "assists": 15,
@@ -4527,15 +4527,15 @@
           "pos": "G",
           "group": 19,
           "team": "TBL",
-          "gp": 18,
+          "gp": 19,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
+            "wins": 12,
             "shutouts": 0,
             "otl": 1,
-            "points": 11
+            "points": 12
           }
         },
         {
@@ -4544,14 +4544,14 @@
           "pos": "G",
           "group": 20,
           "team": "TOR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
             "wins": 3,
             "shutouts": 0,
-            "otl": 2,
+            "otl": 3,
             "points": 3
           }
         },
@@ -4561,31 +4561,409 @@
           "pos": "G",
           "group": 21,
           "team": "NJD",
-          "gp": 11,
+          "gp": 12,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 9,
+            "wins": 10,
             "shutouts": 1,
             "otl": 0,
-            "points": 11
+            "points": 12
           }
         }
       ],
       "formerStats": [],
       "rank": 12,
       "previousRank": 12,
-      "pointsDelta": 11
+      "pointsDelta": 10
+    },
+    {
+      "participantId": "usr_florence",
+      "participantName": "Florence",
+      "teamName": "The Eras Tour: Stanley Cup Edition",
+      "totalPoints": 465,
+      "totalGoals": 145,
+      "totalAssists": 293,
+      "goalieWins": 25,
+      "shootoutGoals": 0,
+      "tradesUsed": {
+        "F": 0,
+        "D": 0,
+        "G": 0
+      },
+      "rosterStats": [
+        {
+          "id": 8484801,
+          "name": "Macklin Celebrini",
+          "pos": "F",
+          "group": 1,
+          "team": "SJS",
+          "gp": 27,
+          "stats": {
+            "goals": 12,
+            "assists": 23,
+            "soGoals": 2,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 35
+          }
+        },
+        {
+          "id": 8484144,
+          "name": "Connor Bedard",
+          "pos": "F",
+          "group": 2,
+          "team": "CHI",
+          "gp": 15,
+          "stats": {
+            "goals": 7,
+            "assists": 11,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 18
+          }
+        },
+        {
+          "id": 8477492,
+          "name": "Nathan MacKinnon",
+          "pos": "F",
+          "group": 3,
+          "team": "COL",
+          "gp": 20,
+          "stats": {
+            "goals": 10,
+            "assists": 20,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 30
+          }
+        },
+        {
+          "id": 8479314,
+          "name": "Matthew Tkachuk",
+          "pos": "F",
+          "group": 4,
+          "team": "FLA",
+          "gp": 27,
+          "stats": {
+            "goals": 7,
+            "assists": 28,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 35
+          }
+        },
+        {
+          "id": 8478483,
+          "name": "Mitch Marner",
+          "pos": "F",
+          "group": 5,
+          "team": "VGK",
+          "gp": 26,
+          "stats": {
+            "goals": 4,
+            "assists": 28,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 32
+          }
+        },
+        {
+          "id": 8481559,
+          "name": "Jack Hughes",
+          "pos": "F",
+          "group": 6,
+          "team": "NJD",
+          "gp": 27,
+          "stats": {
+            "goals": 12,
+            "assists": 23,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 35
+          }
+        },
+        {
+          "id": 8481540,
+          "name": "Cole Caufield",
+          "pos": "F",
+          "group": 7,
+          "team": "MTL",
+          "gp": 27,
+          "stats": {
+            "goals": 12,
+            "assists": 9,
+            "soGoals": 1,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 21
+          }
+        },
+        {
+          "id": 8478420,
+          "name": "Mikko Rantanen",
+          "pos": "F",
+          "group": 8,
+          "team": "DAL",
+          "gp": 26,
+          "stats": {
+            "goals": 12,
+            "assists": 19,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 31
+          }
+        },
+        {
+          "id": 8475913,
+          "name": "Mark Stone",
+          "pos": "F",
+          "group": 9,
+          "team": "VGK",
+          "gp": 27,
+          "stats": {
+            "goals": 11,
+            "assists": 12,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 23
+          }
+        },
+        {
+          "id": 8483515,
+          "name": "Juraj Slafkovský",
+          "pos": "F",
+          "group": 10,
+          "team": "MTL",
+          "gp": 27,
+          "stats": {
+            "goals": 3,
+            "assists": 12,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 15
+          }
+        },
+        {
+          "id": 8480830,
+          "name": "Andrei Svechnikov",
+          "pos": "F",
+          "group": 11,
+          "team": "CAR",
+          "gp": 26,
+          "stats": {
+            "goals": 13,
+            "assists": 11,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 24
+          }
+        },
+        {
+          "id": 8477933,
+          "name": "Sam Reinhart",
+          "pos": "F",
+          "group": 12,
+          "team": "FLA",
+          "gp": 27,
+          "stats": {
+            "goals": 12,
+            "assists": 11,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 23
+          }
+        },
+        {
+          "id": 8482093,
+          "name": "Seth Jarvis",
+          "pos": "F",
+          "group": 13,
+          "team": "CAR",
+          "gp": 15,
+          "stats": {
+            "goals": 2,
+            "assists": 9,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 11
+          }
+        },
+        {
+          "id": 8480801,
+          "name": "Brady Tkachuk",
+          "pos": "F",
+          "group": 14,
+          "team": "FLA",
+          "gp": 27,
+          "stats": {
+            "goals": 11,
+            "assists": 15,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 26
+          }
+        },
+        {
+          "id": 8484984,
+          "name": "Ivan Demidov",
+          "pos": "F",
+          "group": 15,
+          "team": "MTL",
+          "gp": 2,
+          "stats": {
+            "goals": 1,
+            "assists": 1,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 2
+          }
+        },
+        {
+          "id": 8480800,
+          "name": "Quinn Hughes",
+          "pos": "D",
+          "group": 16,
+          "team": "MIN",
+          "gp": 24,
+          "stats": {
+            "goals": 8,
+            "assists": 26,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 34
+          }
+        },
+        {
+          "id": 8480069,
+          "name": "Cale Makar",
+          "pos": "D",
+          "group": 17,
+          "team": "COL",
+          "gp": 22,
+          "stats": {
+            "goals": 5,
+            "assists": 22,
+            "soGoals": 1,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 27
+          }
+        },
+        {
+          "id": 8479345,
+          "name": "Jakob Chychrun",
+          "pos": "D",
+          "group": 18,
+          "team": "WSH",
+          "gp": 24,
+          "stats": {
+            "goals": 3,
+            "assists": 13,
+            "soGoals": 0,
+            "wins": 0,
+            "shutouts": 0,
+            "otl": 0,
+            "points": 16
+          }
+        },
+        {
+          "id": 8476883,
+          "name": "Andrei Vasilevskiy",
+          "pos": "G",
+          "group": 19,
+          "team": "TBL",
+          "gp": 19,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "soGoals": 0,
+            "wins": 12,
+            "shutouts": 0,
+            "otl": 1,
+            "points": 12
+          }
+        },
+        {
+          "id": 8475683,
+          "name": "Sergei Bobrovsky",
+          "pos": "G",
+          "group": 20,
+          "team": "TOR",
+          "gp": 15,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "soGoals": 0,
+            "wins": 3,
+            "shutouts": 0,
+            "otl": 3,
+            "points": 3
+          }
+        },
+        {
+          "id": 8476945,
+          "name": "Connor Hellebuyck",
+          "pos": "G",
+          "group": 21,
+          "team": "NJD",
+          "gp": 12,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "soGoals": 0,
+            "wins": 10,
+            "shutouts": 1,
+            "otl": 0,
+            "points": 12
+          }
+        }
+      ],
+      "formerStats": [],
+      "rank": 13,
+      "previousRank": 14,
+      "pointsDelta": 12
     },
     {
       "participantId": "usr_marjolaine_comeau",
       "participantName": "Marjolaine Comeau",
       "teamName": "mchb",
-      "totalPoints": 454,
-      "totalGoals": 135,
-      "totalAssists": 280,
-      "goalieWins": 27,
+      "totalPoints": 463,
+      "totalGoals": 139,
+      "totalAssists": 284,
+      "goalieWins": 28,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -4650,15 +5028,15 @@
           "pos": "F",
           "group": 4,
           "team": "MTL",
-          "gp": 20,
+          "gp": 21,
           "stats": {
-            "goals": 9,
+            "goals": 10,
             "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -4667,15 +5045,15 @@
           "pos": "F",
           "group": 5,
           "team": "PIT",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 6,
-            "assists": 9,
+            "assists": 10,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -4684,15 +5062,15 @@
           "pos": "F",
           "group": 6,
           "team": "NJD",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
+            "goals": 12,
             "assists": 23,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -4701,15 +5079,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -4718,15 +5096,15 @@
           "pos": "F",
           "group": 8,
           "team": "NYI",
-          "gp": 7,
+          "gp": 8,
           "stats": {
             "goals": 1,
-            "assists": 3,
+            "assists": 4,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 4
+            "points": 5
           }
         },
         {
@@ -4752,15 +5130,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -4769,15 +5147,15 @@
           "pos": "F",
           "group": 11,
           "team": "TOR",
-          "gp": 17,
+          "gp": 18,
           "stats": {
-            "goals": 4,
-            "assists": 6,
+            "goals": 5,
+            "assists": 7,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 10
+            "points": 12
           }
         },
         {
@@ -4820,7 +5198,7 @@
           "pos": "F",
           "group": 14,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 11,
             "assists": 15,
@@ -4871,7 +5249,7 @@
           "pos": "D",
           "group": 17,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 5,
             "assists": 19,
@@ -4905,15 +5283,15 @@
           "pos": "G",
           "group": 19,
           "team": "DAL",
-          "gp": 19,
+          "gp": 20,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 13,
+            "wins": 14,
             "shutouts": 5,
             "otl": 1,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -4922,14 +5300,14 @@
           "pos": "G",
           "group": 20,
           "team": "TOR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
             "wins": 3,
             "shutouts": 0,
-            "otl": 2,
+            "otl": 3,
             "points": 3
           }
         },
@@ -4952,396 +5330,18 @@
         }
       ],
       "formerStats": [],
-      "rank": 13,
-      "previousRank": 13,
-      "pointsDelta": 8
-    },
-    {
-      "participantId": "usr_florence",
-      "participantName": "Florence",
-      "teamName": "The Eras Tour: Stanley Cup Edition",
-      "totalPoints": 453,
-      "totalGoals": 140,
-      "totalAssists": 288,
-      "goalieWins": 23,
-      "shootoutGoals": 0,
-      "tradesUsed": {
-        "F": 0,
-        "D": 0,
-        "G": 0
-      },
-      "rosterStats": [
-        {
-          "id": 8484801,
-          "name": "Macklin Celebrini",
-          "pos": "F",
-          "group": 1,
-          "team": "SJS",
-          "gp": 26,
-          "stats": {
-            "goals": 11,
-            "assists": 22,
-            "soGoals": 2,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 33
-          }
-        },
-        {
-          "id": 8484144,
-          "name": "Connor Bedard",
-          "pos": "F",
-          "group": 2,
-          "team": "CHI",
-          "gp": 15,
-          "stats": {
-            "goals": 7,
-            "assists": 11,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 18
-          }
-        },
-        {
-          "id": 8477492,
-          "name": "Nathan MacKinnon",
-          "pos": "F",
-          "group": 3,
-          "team": "COL",
-          "gp": 20,
-          "stats": {
-            "goals": 10,
-            "assists": 20,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 30
-          }
-        },
-        {
-          "id": 8479314,
-          "name": "Matthew Tkachuk",
-          "pos": "F",
-          "group": 4,
-          "team": "FLA",
-          "gp": 26,
-          "stats": {
-            "goals": 7,
-            "assists": 28,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 35
-          }
-        },
-        {
-          "id": 8478483,
-          "name": "Mitch Marner",
-          "pos": "F",
-          "group": 5,
-          "team": "VGK",
-          "gp": 25,
-          "stats": {
-            "goals": 4,
-            "assists": 26,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 30
-          }
-        },
-        {
-          "id": 8481559,
-          "name": "Jack Hughes",
-          "pos": "F",
-          "group": 6,
-          "team": "NJD",
-          "gp": 26,
-          "stats": {
-            "goals": 11,
-            "assists": 23,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 34
-          }
-        },
-        {
-          "id": 8481540,
-          "name": "Cole Caufield",
-          "pos": "F",
-          "group": 7,
-          "team": "MTL",
-          "gp": 26,
-          "stats": {
-            "goals": 12,
-            "assists": 8,
-            "soGoals": 1,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 20
-          }
-        },
-        {
-          "id": 8478420,
-          "name": "Mikko Rantanen",
-          "pos": "F",
-          "group": 8,
-          "team": "DAL",
-          "gp": 25,
-          "stats": {
-            "goals": 10,
-            "assists": 19,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 29
-          }
-        },
-        {
-          "id": 8475913,
-          "name": "Mark Stone",
-          "pos": "F",
-          "group": 9,
-          "team": "VGK",
-          "gp": 27,
-          "stats": {
-            "goals": 11,
-            "assists": 12,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 23
-          }
-        },
-        {
-          "id": 8483515,
-          "name": "Juraj Slafkovský",
-          "pos": "F",
-          "group": 10,
-          "team": "MTL",
-          "gp": 26,
-          "stats": {
-            "goals": 2,
-            "assists": 12,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 14
-          }
-        },
-        {
-          "id": 8480830,
-          "name": "Andrei Svechnikov",
-          "pos": "F",
-          "group": 11,
-          "team": "CAR",
-          "gp": 25,
-          "stats": {
-            "goals": 13,
-            "assists": 10,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 23
-          }
-        },
-        {
-          "id": 8477933,
-          "name": "Sam Reinhart",
-          "pos": "F",
-          "group": 12,
-          "team": "FLA",
-          "gp": 26,
-          "stats": {
-            "goals": 12,
-            "assists": 11,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 23
-          }
-        },
-        {
-          "id": 8482093,
-          "name": "Seth Jarvis",
-          "pos": "F",
-          "group": 13,
-          "team": "CAR",
-          "gp": 14,
-          "stats": {
-            "goals": 2,
-            "assists": 9,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 11
-          }
-        },
-        {
-          "id": 8480801,
-          "name": "Brady Tkachuk",
-          "pos": "F",
-          "group": 14,
-          "team": "FLA",
-          "gp": 26,
-          "stats": {
-            "goals": 11,
-            "assists": 15,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 26
-          }
-        },
-        {
-          "id": 8484984,
-          "name": "Ivan Demidov",
-          "pos": "F",
-          "group": 15,
-          "team": "MTL",
-          "gp": 2,
-          "stats": {
-            "goals": 1,
-            "assists": 1,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 2
-          }
-        },
-        {
-          "id": 8480800,
-          "name": "Quinn Hughes",
-          "pos": "D",
-          "group": 16,
-          "team": "MIN",
-          "gp": 24,
-          "stats": {
-            "goals": 8,
-            "assists": 26,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 34
-          }
-        },
-        {
-          "id": 8480069,
-          "name": "Cale Makar",
-          "pos": "D",
-          "group": 17,
-          "team": "COL",
-          "gp": 21,
-          "stats": {
-            "goals": 5,
-            "assists": 22,
-            "soGoals": 1,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 27
-          }
-        },
-        {
-          "id": 8479345,
-          "name": "Jakob Chychrun",
-          "pos": "D",
-          "group": 18,
-          "team": "WSH",
-          "gp": 23,
-          "stats": {
-            "goals": 3,
-            "assists": 13,
-            "soGoals": 0,
-            "wins": 0,
-            "shutouts": 0,
-            "otl": 0,
-            "points": 16
-          }
-        },
-        {
-          "id": 8476883,
-          "name": "Andrei Vasilevskiy",
-          "pos": "G",
-          "group": 19,
-          "team": "TBL",
-          "gp": 18,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "soGoals": 0,
-            "wins": 11,
-            "shutouts": 0,
-            "otl": 1,
-            "points": 11
-          }
-        },
-        {
-          "id": 8475683,
-          "name": "Sergei Bobrovsky",
-          "pos": "G",
-          "group": 20,
-          "team": "TOR",
-          "gp": 14,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "soGoals": 0,
-            "wins": 3,
-            "shutouts": 0,
-            "otl": 2,
-            "points": 3
-          }
-        },
-        {
-          "id": 8476945,
-          "name": "Connor Hellebuyck",
-          "pos": "G",
-          "group": 21,
-          "team": "NJD",
-          "gp": 11,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "soGoals": 0,
-            "wins": 9,
-            "shutouts": 1,
-            "otl": 0,
-            "points": 11
-          }
-        }
-      ],
-      "formerStats": [],
       "rank": 14,
-      "previousRank": 14,
-      "pointsDelta": 13
+      "previousRank": 13,
+      "pointsDelta": 9
     },
     {
       "participantId": "usr_jolyne_brossard",
       "participantName": "Jolyne Brossard",
       "teamName": "SkiBum",
-      "totalPoints": 448,
-      "totalGoals": 150,
-      "totalAssists": 268,
-      "goalieWins": 28,
+      "totalPoints": 458,
+      "totalGoals": 152,
+      "totalAssists": 274,
+      "goalieWins": 30,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -5372,7 +5372,7 @@
           "pos": "F",
           "group": 2,
           "team": "FLA",
-          "gp": 4,
+          "gp": 5,
           "stats": {
             "goals": 1,
             "assists": 0,
@@ -5406,7 +5406,7 @@
           "pos": "F",
           "group": 4,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 7,
             "assists": 28,
@@ -5423,15 +5423,15 @@
           "pos": "F",
           "group": 5,
           "team": "VGK",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 4,
-            "assists": 26,
+            "assists": 28,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 30
+            "points": 32
           }
         },
         {
@@ -5440,7 +5440,7 @@
           "pos": "F",
           "group": 6,
           "team": "DAL",
-          "gp": 23,
+          "gp": 24,
           "stats": {
             "goals": 8,
             "assists": 15,
@@ -5457,15 +5457,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -5474,15 +5474,15 @@
           "pos": "F",
           "group": 8,
           "team": "NYI",
-          "gp": 7,
+          "gp": 8,
           "stats": {
             "goals": 1,
-            "assists": 3,
+            "assists": 4,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 4
+            "points": 5
           }
         },
         {
@@ -5491,15 +5491,15 @@
           "pos": "F",
           "group": 9,
           "team": "ANA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 23,
+            "goals": 24,
             "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 32
+            "points": 33
           }
         },
         {
@@ -5508,15 +5508,15 @@
           "pos": "F",
           "group": 10,
           "team": "LAK",
-          "gp": 22,
+          "gp": 23,
           "stats": {
             "goals": 7,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -5525,15 +5525,15 @@
           "pos": "F",
           "group": 11,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 13,
-            "assists": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -5542,7 +5542,7 @@
           "pos": "F",
           "group": 12,
           "team": "FLA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
             "assists": 11,
@@ -5559,15 +5559,15 @@
           "pos": "F",
           "group": 13,
           "team": "NSH",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 12,
+            "goals": 13,
             "assists": 12,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 24
+            "points": 25
           }
         },
         {
@@ -5576,7 +5576,7 @@
           "pos": "F",
           "group": 14,
           "team": "WSH",
-          "gp": 23,
+          "gp": 24,
           "stats": {
             "goals": 1,
             "assists": 6,
@@ -5627,7 +5627,7 @@
           "pos": "D",
           "group": 17,
           "team": "COL",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 5,
             "assists": 22,
@@ -5661,15 +5661,15 @@
           "pos": "G",
           "group": 19,
           "team": "TBL",
-          "gp": 18,
+          "gp": 19,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
+            "wins": 12,
             "shutouts": 0,
             "otl": 1,
-            "points": 11
+            "points": 12
           }
         },
         {
@@ -5695,15 +5695,15 @@
           "pos": "G",
           "group": 21,
           "team": "NJD",
-          "gp": 11,
+          "gp": 12,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 9,
+            "wins": 10,
             "shutouts": 1,
             "otl": 0,
-            "points": 11
+            "points": 12
           }
         }
       ],
@@ -5716,10 +5716,10 @@
       "participantId": "usr_louise_trottier",
       "participantName": "Louise Trottier",
       "teamName": "Les huards",
-      "totalPoints": 444,
-      "totalGoals": 146,
-      "totalAssists": 271,
-      "goalieWins": 23,
+      "totalPoints": 449,
+      "totalGoals": 148,
+      "totalAssists": 273,
+      "goalieWins": 24,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -5784,15 +5784,15 @@
           "pos": "F",
           "group": 4,
           "team": "MTL",
-          "gp": 20,
+          "gp": 21,
           "stats": {
-            "goals": 9,
+            "goals": 10,
             "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -5818,7 +5818,7 @@
           "pos": "F",
           "group": 6,
           "team": "DAL",
-          "gp": 23,
+          "gp": 24,
           "stats": {
             "goals": 8,
             "assists": 15,
@@ -5835,15 +5835,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -5852,7 +5852,7 @@
           "pos": "F",
           "group": 8,
           "team": "TOR",
-          "gp": 27,
+          "gp": 28,
           "stats": {
             "goals": 11,
             "assists": 14,
@@ -5886,15 +5886,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -5903,15 +5903,15 @@
           "pos": "F",
           "group": 11,
           "team": "UTA",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 7,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -5937,7 +5937,7 @@
           "pos": "F",
           "group": 13,
           "team": "CAR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 2,
             "assists": 9,
@@ -6005,7 +6005,7 @@
           "pos": "D",
           "group": 17,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 5,
             "assists": 19,
@@ -6039,15 +6039,15 @@
           "pos": "G",
           "group": 19,
           "team": "TBL",
-          "gp": 18,
+          "gp": 19,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 11,
+            "wins": 12,
             "shutouts": 0,
             "otl": 1,
-            "points": 11
+            "points": 12
           }
         },
         {
@@ -6073,7 +6073,7 @@
           "pos": "G",
           "group": 21,
           "team": "MTL",
-          "gp": 10,
+          "gp": 11,
           "stats": {
             "goals": 0,
             "assists": 0,
@@ -6088,16 +6088,16 @@
       "formerStats": [],
       "rank": 16,
       "previousRank": 16,
-      "pointsDelta": 6
+      "pointsDelta": 5
     },
     {
       "participantId": "usr_vicky",
       "participantName": "Vicky",
       "teamName": "Les PhD fatiguées",
-      "totalPoints": 420,
-      "totalGoals": 132,
-      "totalAssists": 266,
-      "goalieWins": 20,
+      "totalPoints": 435,
+      "totalGoals": 140,
+      "totalAssists": 272,
+      "goalieWins": 21,
       "shootoutGoals": 0,
       "tradesUsed": {
         "F": 0,
@@ -6111,15 +6111,15 @@
           "pos": "F",
           "group": 1,
           "team": "SJS",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 11,
-            "assists": 22,
+            "goals": 12,
+            "assists": 23,
             "soGoals": 2,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 33
+            "points": 35
           }
         },
         {
@@ -6128,15 +6128,15 @@
           "pos": "F",
           "group": 2,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 13,
+            "goals": 14,
             "assists": 21,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -6162,15 +6162,15 @@
           "pos": "F",
           "group": 4,
           "team": "MTL",
-          "gp": 20,
+          "gp": 21,
           "stats": {
-            "goals": 9,
+            "goals": 10,
             "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -6179,15 +6179,15 @@
           "pos": "F",
           "group": 5,
           "team": "VGK",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 4,
-            "assists": 26,
+            "assists": 28,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 30
+            "points": 32
           }
         },
         {
@@ -6196,7 +6196,7 @@
           "pos": "F",
           "group": 6,
           "team": "NYR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 7,
             "assists": 14,
@@ -6213,15 +6213,15 @@
           "pos": "F",
           "group": 7,
           "team": "NSH",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
-            "assists": 17,
+            "goals": 11,
+            "assists": 18,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 27
+            "points": 29
           }
         },
         {
@@ -6230,15 +6230,15 @@
           "pos": "F",
           "group": 8,
           "team": "DAL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 10,
+            "goals": 12,
             "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 29
+            "points": 31
           }
         },
         {
@@ -6247,15 +6247,15 @@
           "pos": "F",
           "group": 9,
           "team": "ANA",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 23,
+            "goals": 24,
             "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 32
+            "points": 33
           }
         },
         {
@@ -6264,15 +6264,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -6281,15 +6281,15 @@
           "pos": "F",
           "group": 11,
           "team": "UTA",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 7,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -6315,7 +6315,7 @@
           "pos": "F",
           "group": 13,
           "team": "CAR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 2,
             "assists": 9,
@@ -6332,7 +6332,7 @@
           "pos": "F",
           "group": 14,
           "team": "PIT",
-          "gp": 21,
+          "gp": 22,
           "stats": {
             "goals": 8,
             "assists": 14,
@@ -6366,15 +6366,15 @@
           "pos": "D",
           "group": 16,
           "team": "PIT",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 3,
-            "assists": 18,
+            "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 21
+            "points": 22
           }
         },
         {
@@ -6383,7 +6383,7 @@
           "pos": "D",
           "group": 17,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 5,
             "assists": 19,
@@ -6417,15 +6417,15 @@
           "pos": "G",
           "group": 19,
           "team": "NYI",
-          "gp": 17,
+          "gp": 18,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
-            "wins": 10,
+            "wins": 11,
             "shutouts": 1,
             "otl": 2,
-            "points": 12
+            "points": 13
           }
         },
         {
@@ -6451,7 +6451,7 @@
           "pos": "G",
           "group": 21,
           "team": "MTL",
-          "gp": 10,
+          "gp": 11,
           "stats": {
             "goals": 0,
             "assists": 0,
@@ -6466,15 +6466,15 @@
       "formerStats": [],
       "rank": 17,
       "previousRank": 17,
-      "pointsDelta": 10
+      "pointsDelta": 15
     },
     {
       "participantId": "usr_maddox_gagnon",
       "participantName": "Maddox Gagnon",
       "teamName": "SK|MADDOXG",
-      "totalPoints": 401,
-      "totalGoals": 137,
-      "totalAssists": 242,
+      "totalPoints": 414,
+      "totalGoals": 144,
+      "totalAssists": 248,
       "goalieWins": 18,
       "shootoutGoals": 0,
       "tradesUsed": {
@@ -6506,15 +6506,15 @@
           "pos": "F",
           "group": 2,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 13,
+            "goals": 14,
             "assists": 21,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 34
+            "points": 35
           }
         },
         {
@@ -6540,15 +6540,15 @@
           "pos": "F",
           "group": 4,
           "team": "MTL",
-          "gp": 20,
+          "gp": 21,
           "stats": {
-            "goals": 9,
+            "goals": 10,
             "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -6557,15 +6557,15 @@
           "pos": "F",
           "group": 5,
           "team": "PIT",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 6,
-            "assists": 9,
+            "assists": 10,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 15
+            "points": 16
           }
         },
         {
@@ -6574,15 +6574,15 @@
           "pos": "F",
           "group": 6,
           "team": "TBL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 15,
-            "assists": 16,
+            "assists": 17,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 31
+            "points": 32
           }
         },
         {
@@ -6591,15 +6591,15 @@
           "pos": "F",
           "group": 7,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 12,
-            "assists": 8,
+            "assists": 9,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 20
+            "points": 21
           }
         },
         {
@@ -6608,7 +6608,7 @@
           "pos": "F",
           "group": 8,
           "team": "NSH",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 9,
             "assists": 15,
@@ -6642,15 +6642,15 @@
           "pos": "F",
           "group": 10,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
-            "goals": 2,
+            "goals": 3,
             "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 14
+            "points": 15
           }
         },
         {
@@ -6659,15 +6659,15 @@
           "pos": "F",
           "group": 11,
           "team": "CAR",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 13,
-            "assists": 10,
+            "assists": 11,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 23
+            "points": 24
           }
         },
         {
@@ -6676,15 +6676,15 @@
           "pos": "F",
           "group": 12,
           "team": "COL",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 8,
-            "assists": 11,
+            "goals": 11,
+            "assists": 12,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 19
+            "points": 23
           }
         },
         {
@@ -6693,15 +6693,15 @@
           "pos": "F",
           "group": 13,
           "team": "NSH",
-          "gp": 25,
+          "gp": 26,
           "stats": {
-            "goals": 12,
+            "goals": 13,
             "assists": 12,
             "soGoals": 1,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 24
+            "points": 25
           }
         },
         {
@@ -6710,7 +6710,7 @@
           "pos": "F",
           "group": 14,
           "team": "WSH",
-          "gp": 23,
+          "gp": 24,
           "stats": {
             "goals": 1,
             "assists": 6,
@@ -6744,15 +6744,15 @@
           "pos": "D",
           "group": 16,
           "team": "PIT",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 3,
-            "assists": 18,
+            "assists": 19,
             "soGoals": 0,
             "wins": 0,
             "shutouts": 0,
             "otl": 0,
-            "points": 21
+            "points": 22
           }
         },
         {
@@ -6761,7 +6761,7 @@
           "pos": "D",
           "group": 17,
           "team": "MTL",
-          "gp": 26,
+          "gp": 27,
           "stats": {
             "goals": 5,
             "assists": 19,
@@ -6778,7 +6778,7 @@
           "pos": "D",
           "group": 18,
           "team": "DET",
-          "gp": 25,
+          "gp": 26,
           "stats": {
             "goals": 1,
             "assists": 15,
@@ -6812,14 +6812,14 @@
           "pos": "G",
           "group": 20,
           "team": "TOR",
-          "gp": 14,
+          "gp": 15,
           "stats": {
             "goals": 0,
             "assists": 0,
             "soGoals": 0,
             "wins": 3,
             "shutouts": 0,
-            "otl": 2,
+            "otl": 3,
             "points": 3
           }
         },
@@ -6829,7 +6829,7 @@
           "pos": "G",
           "group": 21,
           "team": "MTL",
-          "gp": 10,
+          "gp": 11,
           "stats": {
             "goals": 0,
             "assists": 0,
@@ -6844,7 +6844,7 @@
       "formerStats": [],
       "rank": 18,
       "previousRank": 18,
-      "pointsDelta": 7
+      "pointsDelta": 13
     }
   ]
 }
