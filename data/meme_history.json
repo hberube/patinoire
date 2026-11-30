@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-16",
-      "category": "bingo",
-      "format": "classic",
-      "subject": {
-        "kind": "team",
-        "id": "usr_elrick"
-      },
-      "fr": {
-        "top": "MICHAEL SCOFIELD S'ÉVADE AVEC LE BINGO",
-        "bottom": "4 CASES SUFFISENT QUAND LE PLAN EST TATOUÉ SUR TON BRAS"
-      }
-    },
-    {
       "gameDay": "2026-11-17",
       "category": "player",
       "format": "breaking",
@@ -136,6 +123,19 @@
       "fr": {
         "top": "PASTRNAK ET EHLERS : MADDOX SEUL PROPRIO",
         "bottom": "LES 2 OUT LE MÊME SOIR. NOUVEAU 1ER TRIO : UN BALLON NOMMÉ WILSON"
+      }
+    },
+    {
+      "gameDay": "2026-11-29",
+      "category": "bingo",
+      "format": "breaking",
+      "subject": {
+        "kind": "team",
+        "id": "usr_eve"
+      },
+      "fr": {
+        "headline": "ÈVE MCDAVID-DEMIDOV-BÉRUBÉ GAGNE LE BINGO",
+        "ticker": "4 LIGNES SANS DEMIDOV NI MCDAVID · LE BÉRUBÉ A TOUT PORTÉ"
       }
     }
   ]
