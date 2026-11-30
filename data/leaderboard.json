@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-11-29T08:30:04Z",
+  "lastUpdated": "2026-11-30T00:52:52Z",
   "season": "20262027",
   "previousRanks": {
     "usr_guillaume_brossard": 1,
     "usr_sylvianne": 2,
     "usr_michel_bry": 3,
     "usr_alexandre_comeau": 4,
-    "usr_elrick": 5,
-    "usr_etienne": 6,
-    "usr_simon": 7,
-    "usr_jackson_gagnon": 8,
-    "usr_hugo_berube": 9,
-    "usr_vincent": 10,
-    "usr_eve": 11,
+    "usr_etienne": 5,
+    "usr_elrick": 6,
+    "usr_hugo_berube": 7,
+    "usr_simon": 8,
+    "usr_jackson_gagnon": 9,
+    "usr_eve": 10,
+    "usr_vincent": 11,
     "usr_julien_berube": 12,
     "usr_marjolaine_comeau": 13,
     "usr_florence": 14,
@@ -22,24 +22,24 @@
     "usr_maddox_gagnon": 18
   },
   "previousPoints": {
-    "usr_guillaume_brossard": 552,
-    "usr_sylvianne": 541,
-    "usr_michel_bry": 538,
-    "usr_alexandre_comeau": 520,
-    "usr_elrick": 514,
-    "usr_etienne": 509,
-    "usr_simon": 504,
-    "usr_jackson_gagnon": 504,
-    "usr_hugo_berube": 504,
-    "usr_vincent": 471,
-    "usr_eve": 468,
-    "usr_julien_berube": 464,
-    "usr_marjolaine_comeau": 454,
-    "usr_florence": 453,
-    "usr_jolyne_brossard": 448,
-    "usr_louise_trottier": 444,
-    "usr_vicky": 420,
-    "usr_maddox_gagnon": 401
+    "usr_guillaume_brossard": 564,
+    "usr_sylvianne": 557,
+    "usr_michel_bry": 552,
+    "usr_alexandre_comeau": 535,
+    "usr_etienne": 526,
+    "usr_elrick": 524,
+    "usr_hugo_berube": 521,
+    "usr_simon": 519,
+    "usr_jackson_gagnon": 517,
+    "usr_eve": 483,
+    "usr_vincent": 480,
+    "usr_julien_berube": 476,
+    "usr_marjolaine_comeau": 468,
+    "usr_florence": 465,
+    "usr_jolyne_brossard": 463,
+    "usr_louise_trottier": 454,
+    "usr_vicky": 435,
+    "usr_maddox_gagnon": 414
   },
   "standings": [
     {
@@ -165,7 +165,7 @@
           "pos": "F",
           "group": 7,
           "team": "MIN",
-          "gp": 28,
+          "gp": 29,
           "stats": {
             "goals": 14,
             "assists": 19,
@@ -418,7 +418,7 @@
       "formerStats": [],
       "rank": 1,
       "previousRank": 1,
-      "pointsDelta": 12
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_sylvianne",
@@ -796,7 +796,7 @@
       "formerStats": [],
       "rank": 2,
       "previousRank": 2,
-      "pointsDelta": 16
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_michel_bry",
@@ -1174,7 +1174,7 @@
       "formerStats": [],
       "rank": 3,
       "previousRank": 3,
-      "pointsDelta": 14
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_alexandre_comeau",
@@ -1552,7 +1552,7 @@
       "formerStats": [],
       "rank": 4,
       "previousRank": 4,
-      "pointsDelta": 15
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_etienne",
@@ -1929,8 +1929,8 @@
       ],
       "formerStats": [],
       "rank": 5,
-      "previousRank": 6,
-      "pointsDelta": 17
+      "previousRank": 5,
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_elrick",
@@ -2055,7 +2055,7 @@
           "pos": "F",
           "group": 7,
           "team": "MIN",
-          "gp": 28,
+          "gp": 29,
           "stats": {
             "goals": 14,
             "assists": 19,
@@ -2307,8 +2307,8 @@
       ],
       "formerStats": [],
       "rank": 6,
-      "previousRank": 5,
-      "pointsDelta": 10
+      "previousRank": 6,
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_hugo_berube",
@@ -2685,8 +2685,8 @@
       ],
       "formerStats": [],
       "rank": 7,
-      "previousRank": 9,
-      "pointsDelta": 17
+      "previousRank": 7,
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_simon",
@@ -3063,8 +3063,8 @@
       ],
       "formerStats": [],
       "rank": 8,
-      "previousRank": 7,
-      "pointsDelta": 15
+      "previousRank": 8,
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_jackson_gagnon",
@@ -3441,8 +3441,8 @@
       ],
       "formerStats": [],
       "rank": 9,
-      "previousRank": 8,
-      "pointsDelta": 13
+      "previousRank": 9,
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_eve",
@@ -3819,8 +3819,8 @@
       ],
       "formerStats": [],
       "rank": 10,
-      "previousRank": 11,
-      "pointsDelta": 15
+      "previousRank": 10,
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_vincent",
@@ -3877,7 +3877,7 @@
           "pos": "F",
           "group": 3,
           "team": "MIN",
-          "gp": 28,
+          "gp": 29,
           "stats": {
             "goals": 19,
             "assists": 30,
@@ -4197,8 +4197,8 @@
       ],
       "formerStats": [],
       "rank": 11,
-      "previousRank": 10,
-      "pointsDelta": 9
+      "previousRank": 11,
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_julien_berube",
@@ -4576,7 +4576,7 @@
       "formerStats": [],
       "rank": 12,
       "previousRank": 12,
-      "pointsDelta": 12
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_marjolaine_comeau",
@@ -4954,7 +4954,7 @@
       "formerStats": [],
       "rank": 13,
       "previousRank": 13,
-      "pointsDelta": 14
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_florence",
@@ -5332,7 +5332,7 @@
       "formerStats": [],
       "rank": 14,
       "previousRank": 14,
-      "pointsDelta": 12
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_jolyne_brossard",
@@ -5710,7 +5710,7 @@
       "formerStats": [],
       "rank": 15,
       "previousRank": 15,
-      "pointsDelta": 15
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_louise_trottier",
@@ -6088,7 +6088,7 @@
       "formerStats": [],
       "rank": 16,
       "previousRank": 16,
-      "pointsDelta": 10
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_vicky",
@@ -6466,7 +6466,7 @@
       "formerStats": [],
       "rank": 17,
       "previousRank": 17,
-      "pointsDelta": 15
+      "pointsDelta": 0
     },
     {
       "participantId": "usr_maddox_gagnon",
@@ -6844,7 +6844,7 @@
       "formerStats": [],
       "rank": 18,
       "previousRank": 18,
-      "pointsDelta": 13
+      "pointsDelta": 0
     }
   ]
 }
