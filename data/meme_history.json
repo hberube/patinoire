@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-17",
-      "category": "player",
-      "format": "breaking",
-      "subject": {
-        "kind": "player",
-        "id": 8483445
-      },
-      "fr": {
-        "headline": "ST. LOUIS 8, ANAHEIM 6 : LES GARDIENS DISPARUS",
-        "ticker": "GAUTHIER : 3 BUTS · SES 5 POOLERS REFUSENT DE LES RETROUVER"
-      }
-    },
-    {
       "gameDay": "2026-11-18",
       "category": "bingo",
       "format": "classic",
@@ -136,6 +123,19 @@
       "fr": {
         "headline": "ÈVE MCDAVID-DEMIDOV-BÉRUBÉ GAGNE LE BINGO",
         "ticker": "4 LIGNES SANS DEMIDOV NI MCDAVID · LE BÉRUBÉ A TOUT PORTÉ"
+      }
+    },
+    {
+      "gameDay": "2026-11-30",
+      "category": "participant",
+      "format": "classic",
+      "subject": {
+        "kind": "team",
+        "id": "usr_elrick"
+      },
+      "fr": {
+        "top": "ELRICK DÉPASSE ÉTIENNE PAR 1 POINT",
+        "bottom": "MICHAEL SCOFIELD S'ÉVADE DU 6E RANG. ÉTIENNE PREND SA CELLULE"
       }
     }
   ]
