@@ -1,79 +1,256 @@
 {
-  "lastUpdated": "2026-11-30T08:30:48Z",
-  "gameDay": "2026-11-29",
+  "lastUpdated": "2026-12-01T05:16:02Z",
+  "gameDay": "2026-11-30",
   "highlights": [
     {
-      "playerId": 8479987,
-      "name": "Morgan Geekie",
-      "team": "BOS",
-      "opp": "VAN",
-      "period": 4,
-      "time": "02:47",
-      "strength": "pp",
+      "playerId": 8474564,
+      "name": "Steven Stamkos",
+      "team": "NSH",
+      "opp": "OTT",
+      "period": 1,
+      "time": "06:17",
+      "strength": "ev",
       "assists": [
-        "J. Peterka",
-        "C. McAvoy"
+        "R. O'Reilly",
+        "M. Bourque"
       ],
       "poolAssists": [
-        "C. McAvoy"
+        "R. O'Reilly"
       ],
       "scorerOwned": true,
       "owners": 4,
       "ownerIds": [
-        "usr_eve",
-        "usr_louise_trottier",
-        "usr_marjolaine_comeau",
-        "usr_vicky"
+        "usr_sylvianne",
+        "usr_jolyne_brossard",
+        "usr_maddox_gagnon",
+        "usr_elrick"
       ],
-      "clipEn": "https://nhl.com/video/morgan-geekie-with-a-powerplay-goal-vs-vancouver-canucks-6409023110112",
-      "clipFr": "https://nhl.com/fr/video/van-bos-geekie-marque-un-but-en-a-n-contre-leevi-merilainen-6409022533112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479987.png"
+      "clipEn": "https://nhl.com/video/ott-nsh-stamkos-scores-goal-against-linus-ullmark-6409048809112",
+      "clipFr": "https://nhl.com/fr/video/ott-nsh-stamkos-marque-un-but-contre-linus-ullmark-6409049198112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8474564.png"
     },
     {
-      "playerId": 8478401,
-      "name": "Pavel Zacha",
-      "team": "BOS",
-      "opp": "VAN",
-      "period": 1,
-      "time": "02:47",
+      "playerId": 8478427,
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "NYR",
+      "period": 3,
+      "time": "03:52",
       "strength": "pp",
       "assists": [
-        "M. Geekie",
-        "M. Lohrei"
+        "S. Jarvis",
+        "S. Gostisbehere"
       ],
       "poolAssists": [
-        "M. Geekie"
+        "S. Jarvis"
       ],
       "scorerOwned": true,
-      "owners": 1,
+      "owners": 3,
       "ownerIds": [
-        "usr_marjolaine_comeau"
+        "usr_julien_berube",
+        "usr_maddox_gagnon",
+        "usr_vicky"
       ],
-      "clipEn": "https://nhl.com/video/van-bos-zacha-scores-ppg-against-leevi-merilainen-6409018681112",
-      "clipFr": "https://nhl.com/fr/video/van-bos-zacha-marque-un-but-en-a-n-contre-leevi-merilainen-6409017990112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8478401.png"
+      "clipEn": "https://nhl.com/video/car-nyr-aho-scores-ppg-against-joonas-korpisalo-6409067796112",
+      "clipFr": "https://nhl.com/fr/video/car-nyr-aho-marque-un-but-en-a-n-contre-joonas-korpisalo-6409068939112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png"
     },
     {
-      "playerId": 8482175,
-      "name": "JJ Peterka",
-      "team": "BOS",
-      "opp": "VAN",
+      "playerId": 8482720,
+      "name": "Matthew Knies",
+      "team": "CBJ",
+      "opp": "PIT",
+      "period": 3,
+      "time": "12:16",
+      "strength": "pp",
+      "assists": [
+        "Z. Werenski",
+        "A. Fantilli"
+      ],
+      "poolAssists": [],
+      "scorerOwned": true,
+      "owners": 3,
+      "ownerIds": [
+        "usr_alexandre_comeau",
+        "usr_louise_trottier",
+        "usr_michel_bry"
+      ],
+      "clipEn": "https://nhl.com/video/cbj-pit-knies-scores-ppg-against-sergey-murashov-6409067295112",
+      "clipFr": "https://nhl.com/fr/video/cbj-pit-knies-marque-un-but-en-a-n-contre-sergey-murashov-6409067503112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482720.png"
+    },
+    {
+      "playerId": 8471215,
+      "name": "Evgeni Malkin",
+      "team": "PIT",
+      "opp": "CBJ",
       "period": 1,
+      "time": "16:42",
+      "strength": "ev",
+      "assists": [],
+      "poolAssists": [],
+      "scorerOwned": true,
+      "owners": 2,
+      "ownerIds": [
+        "usr_eve",
+        "usr_vicky"
+      ],
+      "clipEn": "https://nhl.com/video/cbj-pit-malkin-scores-goal-against-cam-talbot-6409064396112",
+      "clipFr": "https://nhl.com/fr/video/cbj-pit-malkin-marque-un-but-contre-cam-talbot-6409064590112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471215.png"
+    },
+    {
+      "playerId": 8486067,
+      "name": "Gavin McKenna",
+      "team": "TOR",
+      "opp": "PHI",
+      "period": 3,
+      "time": "02:53",
+      "strength": "pp",
+      "assists": [
+        "A. Matthews",
+        "D. Raddysh"
+      ],
+      "poolAssists": [],
+      "scorerOwned": true,
+      "owners": 2,
+      "ownerIds": [
+        "usr_guillaume_brossard",
+        "usr_michel_bry"
+      ],
+      "clipEn": "https://nhl.com/video/phi-tor-mckenna-scores-ppg-against-dan-vladar-6409069951112",
+      "clipFr": "https://nhl.com/fr/video/phi-tor-mckenna-marque-un-but-en-a-n-contre-dan-vladar-6409069077112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8486067.png"
+    },
+    {
+      "playerId": 8476869,
+      "name": "Brady Skjei",
+      "team": "NSH",
+      "opp": "OTT",
+      "period": 2,
       "time": "08:10",
       "strength": "ev",
       "assists": [
-        "P. Zacha",
-        "N. Zadorov"
+        "S. Stamkos",
+        "M. Bourque"
       ],
       "poolAssists": [
-        "P. Zacha"
+        "S. Stamkos"
       ],
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/van-bos-peterka-scores-goal-against-leevi-merilainen-6409020151112",
-      "clipFr": "https://nhl.com/fr/video/van-bos-peterka-marque-un-but-contre-leevi-merilainen-6409018985112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482175.png"
+      "clipEn": "https://nhl.com/video/ott-nsh-skjei-scores-goal-against-linus-ullmark-6409051013112",
+      "clipFr": "https://nhl.com/fr/video/ott-nsh-skjei-marque-un-but-contre-linus-ullmark-6409052572112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8476869.png"
+    },
+    {
+      "playerId": 8476873,
+      "name": "Mark Jankowski",
+      "team": "CAR",
+      "opp": "NYR",
+      "period": 2,
+      "time": "17:57",
+      "strength": "pp",
+      "assists": [
+        "T. Hall",
+        "S. Jarvis"
+      ],
+      "poolAssists": [
+        "S. Jarvis"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/car-nyr-jankowski-scores-ppg-against-joonas-korpisalo-6409067360112",
+      "clipFr": "https://nhl.com/fr/video/car-nyr-jankowski-marque-un-but-en-a-n-contre-joonas-korpisalo-6409067837112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476873.png"
+    },
+    {
+      "playerId": 8473533,
+      "name": "Jordan Staal",
+      "team": "CAR",
+      "opp": "NYR",
+      "period": 3,
+      "time": "06:14",
+      "strength": "ev",
+      "assists": [
+        "J. Martinook",
+        "S. Jarvis"
+      ],
+      "poolAssists": [
+        "S. Jarvis"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/car-nyr-staal-scores-goal-against-joonas-korpisalo-6409069544112",
+      "clipFr": "https://nhl.com/fr/video/car-nyr-staal-marque-un-but-contre-joonas-korpisalo-6409067207112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8473533.png"
+    },
+    {
+      "playerId": 8479398,
+      "name": "Samuel Girard",
+      "team": "PIT",
+      "opp": "CBJ",
+      "period": 3,
+      "time": "01:13",
+      "strength": "ev",
+      "assists": [
+        "S. Crosby"
+      ],
+      "poolAssists": [
+        "S. Crosby"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/cbj-pit-girard-scores-goal-against-cam-talbot-6409067367112",
+      "clipFr": "https://nhl.com/fr/video/cbj-pit-girard-marque-un-but-contre-cam-talbot-6409067156112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8479398.png"
+    },
+    {
+      "playerId": 8478460,
+      "name": "Zach Werenski",
+      "team": "CBJ",
+      "opp": "PIT",
+      "period": 3,
+      "time": "17:32",
+      "strength": "ev",
+      "assists": [
+        "D. Severson",
+        "M. Knies"
+      ],
+      "poolAssists": [
+        "M. Knies"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/cbj-pit-werenski-scores-goal-against-sergey-murashov-6409068105112",
+      "clipFr": "https://nhl.com/fr/video/cbj-pit-werenski-marque-un-but-contre-sergey-murashov-6409067890112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png"
+    },
+    {
+      "playerId": 8476389,
+      "name": "Vincent Trocheck",
+      "team": "UTA",
+      "opp": "MTL",
+      "period": 4,
+      "time": "03:52",
+      "strength": "ev",
+      "assists": [
+        "D. Guenther"
+      ],
+      "poolAssists": [
+        "D. Guenther"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": null,
+      "clipFr": null,
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8476389.png"
     }
   ],
   "form": {
@@ -83,34 +260,34 @@
       "dry": 3
     },
     "8471215": {
-      "last5": 5,
-      "games": 22,
-      "dry": 1
+      "last5": 6,
+      "games": 23,
+      "dry": 0
     },
     "8471675": {
       "last5": 2,
-      "games": 26,
+      "games": 27,
       "dry": 0
     },
     "8474564": {
-      "last5": 3,
-      "games": 26,
+      "last5": 4,
+      "games": 27,
       "dry": 0
     },
     "8474578": {
       "last5": 3,
-      "games": 26,
-      "dry": 0
-    },
-    "8475158": {
-      "last5": 4,
-      "games": 26,
+      "games": 27,
       "dry": 1
     },
-    "8475166": {
-      "last5": 4,
-      "games": 18,
+    "8475158": {
+      "last5": 5,
+      "games": 27,
       "dry": 0
+    },
+    "8475166": {
+      "last5": 3,
+      "games": 19,
+      "dry": 1
     },
     "8475683": {
       "last5": 0,
@@ -129,8 +306,8 @@
     },
     "8476459": {
       "last5": 2,
-      "games": 26,
-      "dry": 1
+      "games": 27,
+      "dry": 2
     },
     "8476883": {
       "last5": 3,
@@ -138,9 +315,9 @@
       "dry": 0
     },
     "8476887": {
-      "last5": 6,
-      "games": 26,
-      "dry": 0
+      "last5": 5,
+      "games": 27,
+      "dry": 1
     },
     "8476945": {
       "last5": 3,
@@ -149,7 +326,7 @@
     },
     "8476999": {
       "last5": 4,
-      "games": 15,
+      "games": 16,
       "dry": 0
     },
     "8477404": {
@@ -178,9 +355,9 @@
       "dry": 0
     },
     "8477939": {
-      "last5": 3,
-      "games": 28,
-      "dry": 3
+      "last5": 1,
+      "games": 29,
+      "dry": 4
     },
     "8477940": {
       "last5": 8,
@@ -228,8 +405,8 @@
       "dry": 0
     },
     "8478427": {
-      "last5": 6,
-      "games": 26,
+      "last5": 7,
+      "games": 27,
       "dry": 0
     },
     "8478445": {
@@ -344,8 +521,8 @@
     },
     "8480830": {
       "last5": 3,
-      "games": 26,
-      "dry": 0
+      "games": 27,
+      "dry": 1
     },
     "8480839": {
       "last5": 7,
@@ -353,9 +530,9 @@
       "dry": 0
     },
     "8480893": {
-      "last5": 4,
-      "games": 16,
-      "dry": 0
+      "last5": 3,
+      "games": 17,
+      "dry": 1
     },
     "8480981": {
       "last5": 3,
@@ -364,8 +541,8 @@
     },
     "8481533": {
       "last5": 1,
-      "games": 29,
-      "dry": 0
+      "games": 30,
+      "dry": 1
     },
     "8481540": {
       "last5": 2,
@@ -388,9 +565,9 @@
       "dry": 0
     },
     "8482093": {
-      "last5": 2,
-      "games": 15,
-      "dry": 1
+      "last5": 5,
+      "games": 16,
+      "dry": 0
     },
     "8482487": {
       "last5": 2,
@@ -403,9 +580,9 @@
       "dry": 0
     },
     "8482720": {
-      "last5": 5,
-      "games": 24,
-      "dry": 3
+      "last5": 4,
+      "games": 25,
+      "dry": 0
     },
     "8482740": {
       "last5": 4,
@@ -428,8 +605,8 @@
       "dry": 0
     },
     "8483548": {
-      "last5": 4,
-      "games": 10,
+      "last5": 7,
+      "games": 11,
       "dry": 0
     },
     "8484144": {
@@ -453,8 +630,8 @@
       "dry": 0
     },
     "8486067": {
-      "last5": 3,
-      "games": 28,
+      "last5": 4,
+      "games": 29,
       "dry": 0
     }
   },
@@ -565,15 +742,26 @@
       "target": 5
     },
     {
-      "id": 8478427,
-      "name": "Sebastian Aho",
-      "team": "CAR",
+      "id": 8474564,
+      "name": "Steven Stamkos",
+      "team": "NSH",
       "pos": "F",
-      "points": 35,
-      "owners": 3,
+      "points": 27,
+      "owners": 4,
       "stat": "goals",
       "value": 14,
       "target": 15
+    },
+    {
+      "id": 8471215,
+      "name": "Evgeni Malkin",
+      "team": "PIT",
+      "pos": "F",
+      "points": 23,
+      "owners": 2,
+      "stat": "goals",
+      "value": 9,
+      "target": 10
     },
     {
       "id": 8476887,
@@ -607,133 +795,122 @@
       "stat": "goals",
       "value": 4,
       "target": 5
-    },
-    {
-      "id": 8475158,
-      "name": "Ryan O'Reilly",
-      "team": "NSH",
-      "pos": "F",
-      "points": 24,
-      "owners": 1,
-      "stat": "goals",
-      "value": 9,
-      "target": 10
     }
   ],
   "odds": {
-    "asOf": "2026-11-29",
+    "asOf": "2026-11-30",
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 28.4,
-        "podium": 64.9,
-        "projected": 1628
+        "win": 30.6,
+        "podium": 66.6,
+        "projected": 1632
       },
       "usr_sylvianne": {
-        "win": 32.7,
-        "podium": 65.8,
-        "projected": 1631
+        "win": 30.6,
+        "podium": 64.9,
+        "projected": 1632
       },
       "usr_michel_bry": {
-        "win": 15.7,
-        "podium": 50.2,
+        "win": 14.9,
+        "podium": 47.6,
         "projected": 1600
       },
       "usr_alexandre_comeau": {
-        "win": 5.4,
-        "podium": 29.7,
-        "projected": 1565
-      },
-      "usr_etienne": {
-        "win": 5.3,
-        "podium": 20.5,
-        "projected": 1549
+        "win": 7.6,
+        "podium": 35.8,
+        "projected": 1579
       },
       "usr_elrick": {
-        "win": 3.6,
+        "win": 3.5,
         "podium": 22.9,
+        "projected": 1544
+      },
+      "usr_etienne": {
+        "win": 5.5,
+        "podium": 19.5,
+        "projected": 1544
+      },
+      "usr_simon": {
+        "win": 2.3,
+        "podium": 15.1,
         "projected": 1545
       },
       "usr_hugo_berube": {
-        "win": 0.9,
-        "podium": 7.9,
-        "projected": 1517
-      },
-      "usr_simon": {
-        "win": 2.1,
-        "podium": 14.3,
-        "projected": 1542
+        "win": 0.4,
+        "podium": 5.6,
+        "projected": 1509
       },
       "usr_jackson_gagnon": {
-        "win": 2.4,
-        "podium": 10.9,
-        "projected": 1520
+        "win": 1.8,
+        "podium": 9.1,
+        "projected": 1510
       },
       "usr_eve": {
-        "win": 0.7,
-        "podium": 3.8,
-        "projected": 1458
+        "win": 0.8,
+        "podium": 4.2,
+        "projected": 1453
       },
       "usr_vincent": {
-        "win": 0.9,
-        "podium": 2.9,
-        "projected": 1424
+        "win": 0.4,
+        "podium": 2.1,
+        "projected": 1413
       },
       "usr_julien_berube": {
-        "win": 0.8,
-        "podium": 2.7,
-        "projected": 1440
+        "win": 0.5,
+        "podium": 2.6,
+        "projected": 1442
       },
       "usr_marjolaine_comeau": {
-        "win": 0.1,
-        "podium": 0.8,
-        "projected": 1416
+        "win": 0.2,
+        "podium": 0.9,
+        "projected": 1406
       },
       "usr_florence": {
-        "win": 0.5,
-        "podium": 2.0,
-        "projected": 1406
+        "win": 0.3,
+        "podium": 1.8,
+        "projected": 1408
       },
       "usr_jolyne_brossard": {
         "win": 0.1,
         "podium": 0.9,
-        "projected": 1406
+        "projected": 1402
       },
       "usr_louise_trottier": {
         "win": 0.0,
-        "podium": 0.5,
-        "projected": 1384
+        "podium": 0.4,
+        "projected": 1379
       },
       "usr_vicky": {
-        "win": 0.2,
-        "podium": 1.0,
-        "projected": 1348
+        "win": 0.3,
+        "podium": 1.5,
+        "projected": 1349
       },
       "usr_maddox_gagnon": {
         "win": 0.1,
-        "podium": 0.5,
-        "projected": 1310
+        "podium": 0.4,
+        "projected": 1296
       }
     },
     "before": {
-      "usr_guillaume_brossard": 27.9,
-      "usr_sylvianne": 30.8,
-      "usr_michel_bry": 16.7,
-      "usr_alexandre_comeau": 6.3,
-      "usr_etienne": 5.7,
-      "usr_elrick": 4.0,
+      "usr_guillaume_brossard": 28.4,
+      "usr_sylvianne": 32.7,
+      "usr_michel_bry": 15.7,
+      "usr_alexandre_comeau": 5.4,
+      "usr_etienne": 5.3,
+      "usr_elrick": 3.6,
       "usr_hugo_berube": 0.9,
-      "usr_simon": 2.2,
-      "usr_jackson_gagnon": 2.6,
-      "usr_eve": 0.6,
+      "usr_simon": 2.1,
+      "usr_jackson_gagnon": 2.4,
+      "usr_eve": 0.7,
       "usr_vincent": 0.9,
-      "usr_julien_berube": 0.6,
+      "usr_julien_berube": 0.8,
       "usr_marjolaine_comeau": 0.1,
-      "usr_florence": 0.3,
+      "usr_florence": 0.5,
       "usr_jolyne_brossard": 0.1,
       "usr_louise_trottier": 0.0,
       "usr_vicky": 0.2,
-      "usr_maddox_gagnon": 0.2
+      "usr_maddox_gagnon": 0.1
     }
   }
 }

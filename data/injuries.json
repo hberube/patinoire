@@ -1,18 +1,7 @@
 {
-  "updated": "2026-11-30T08:30:47Z",
+  "updated": "2026-12-01T05:16:00Z",
   "source": "ESPN",
   "players": [
-    {
-      "id": 8475810,
-      "name": "Bryan Rust",
-      "team": "PIT",
-      "pos": "F",
-      "status": "ir",
-      "type": "Lower Body",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-11-20",
-      "note": "Rust (lower body) is skating in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports."
-    },
     {
       "id": 8484144,
       "name": "Connor Bedard",
@@ -23,6 +12,17 @@
       "returnDate": "2027-03-23",
       "noteDate": "2026-11-24",
       "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced."
+    },
+    {
+      "id": 8477956,
+      "name": "David Pastrnak",
+      "team": "BOS",
+      "pos": "F",
+      "status": "ir",
+      "type": "Lower Body",
+      "returnDate": "2026-12-05",
+      "noteDate": "2026-11-30",
+      "note": "Pastrnak (lower body) was placed on injured reserve Monday, Belle Fraser of the Bruins' official site reports."
     },
     {
       "id": 8480012,
@@ -36,15 +36,15 @@
       "note": "Pettersson (upper body) was placed on injured reserve Saturday."
     },
     {
-      "id": 8484984,
-      "name": "Ivan Demidov",
-      "team": "MTL",
-      "pos": "F",
+      "id": 8479345,
+      "name": "Jakob Chychrun",
+      "team": "WSH",
+      "pos": "D",
       "status": "ir",
-      "type": "Ankle",
-      "returnDate": "2026-11-30",
-      "noteDate": "2026-11-29",
-      "note": "Demidov (anke) was a full participant in Sunday's practice, Arpon Basu of The Athletic reports."
+      "type": "Upper Body",
+      "returnDate": "2026-12-07",
+      "noteDate": "2026-11-30",
+      "note": "Chychrun (upper body) was placed on injured reserve Monday."
     },
     {
       "id": 8484153,
@@ -56,6 +56,17 @@
       "returnDate": "2026-12-01",
       "noteDate": "2026-11-27",
       "note": "ir"
+    },
+    {
+      "id": 8479410,
+      "name": "Mikhail Sergachev",
+      "team": "UTA",
+      "pos": "D",
+      "status": "ir",
+      "type": "Lower Body",
+      "returnDate": "2026-12-14",
+      "noteDate": "2026-11-30",
+      "note": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site."
     },
     {
       "id": 8477492,
@@ -80,17 +91,6 @@
       "note": "ir"
     },
     {
-      "id": 8481604,
-      "name": "Pavel Dorofeyev",
-      "team": "NYR",
-      "pos": "F",
-      "status": "ir",
-      "type": "Lower Body",
-      "returnDate": "2026-11-30",
-      "noteDate": "2026-11-24",
-      "note": "Dorofeyev (lower body) will join the Rangers for their two-game road trip, Mollie Walker of the New York Post reports Tuesday."
-    },
-    {
       "id": 8480800,
       "name": "Quinn Hughes",
       "team": "MIN",
@@ -102,15 +102,15 @@
       "note": "Hughes (upper body) is doubtful to play Friday versus the Avalanche but is expected to join the wild on their road trip, which begins Sunday in Chicago, Michael Russo of The Athletic reports."
     },
     {
-      "id": 8477956,
-      "name": "David Pastrnak",
-      "team": "BOS",
+      "id": 8477940,
+      "name": "Nikolaj Ehlers",
+      "team": "CAR",
       "pos": "F",
       "status": "out",
       "type": "Lower Body",
-      "returnDate": "2026-12-01",
-      "noteDate": "2026-11-28",
-      "note": "out"
+      "returnDate": "2026-12-03",
+      "noteDate": "2026-11-30",
+      "note": "Ehlers (lower body) is not available for Monday's road matchup against the Rangers, according to Walt Ruff of the Hurricanes' official site."
     },
     {
       "id": 8479542,
@@ -120,28 +120,6 @@
       "status": "dtd",
       "type": "Lower Body",
       "returnDate": "2026-12-02",
-      "noteDate": "2026-11-29",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8479345,
-      "name": "Jakob Chychrun",
-      "team": "WSH",
-      "pos": "D",
-      "status": "dtd",
-      "type": "Upper Body",
-      "returnDate": "2026-12-01",
-      "noteDate": "2026-11-29",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8475913,
-      "name": "Mark Stone",
-      "team": "VGK",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-01",
       "noteDate": "2026-11-29",
       "note": "day-to-day"
     },
@@ -157,17 +135,6 @@
       "note": "day-to-day"
     },
     {
-      "id": 8479410,
-      "name": "Mikhail Sergachev",
-      "team": "UTA",
-      "pos": "D",
-      "status": "dtd",
-      "type": "Lower Body",
-      "returnDate": "2026-11-30",
-      "noteDate": "2026-11-29",
-      "note": "day-to-day"
-    },
-    {
       "id": 8476453,
       "name": "Nikita Kucherov",
       "team": "TBL",
@@ -177,17 +144,6 @@
       "returnDate": "2026-12-02",
       "noteDate": "2026-11-29",
       "note": "Kucherov missed the third period of Saturday's 2-1 win over Florida because of an undisclosed injury, per Eduardo A. Encina of the Tampa Bay Times."
-    },
-    {
-      "id": 8477940,
-      "name": "Nikolaj Ehlers",
-      "team": "CAR",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Lower Body",
-      "returnDate": "2026-11-30",
-      "noteDate": "2026-11-29",
-      "note": "day-to-day"
     },
     {
       "id": 8478449,
