@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:59:20Z",
+  "updated": "2026-12-02T23:25:11Z",
   "source": "ESPN",
   "players": [
     {
@@ -124,17 +124,6 @@
       "note": "out"
     },
     {
-      "id": 8475913,
-      "name": "Mark Stone",
-      "team": "VGK",
-      "pos": "F",
-      "status": "out",
-      "type": "Upper Body",
-      "returnDate": "2026-12-03",
-      "noteDate": "2026-12-02",
-      "note": "out"
-    },
-    {
       "id": 8480039,
       "name": "Martin Necas",
       "team": "COL",
@@ -155,6 +144,17 @@
       "returnDate": "2026-12-05",
       "noteDate": "2026-12-01",
       "note": "out"
+    },
+    {
+      "id": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Upper Body",
+      "returnDate": "2026-12-03",
+      "noteDate": "2026-12-02",
+      "note": "day-to-day"
     },
     {
       "id": 8477940,
