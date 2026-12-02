@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-18",
-      "category": "bingo",
-      "format": "classic",
-      "subject": {
-        "kind": "team",
-        "id": "usr_simon"
-      },
-      "fr": {
-        "top": "MÉCHANTS GRISONNANTS : 0 CASE AU BINGO",
-        "bottom": "LA CARTE EST RESTÉE AUSSI BLANCHE QUE LEURS TEMPES"
-      }
-    },
-    {
       "gameDay": "2026-11-19",
       "category": "player",
       "format": "breaking",
@@ -136,6 +123,23 @@
       "fr": {
         "top": "ELRICK DÉPASSE ÉTIENNE PAR 1 POINT",
         "bottom": "MICHAEL SCOFIELD S'ÉVADE DU 6E RANG. ÉTIENNE PREND SA CELLULE"
+      }
+    },
+    {
+      "gameDay": "2026-12-01",
+      "category": "player",
+      "format": "versus",
+      "subject": {
+        "kind": "player",
+        "id": 8478398
+      },
+      "subject2": {
+        "kind": "player",
+        "id": 8478864
+      },
+      "fr": {
+        "no": "KYLE CONNOR, 38 PTS : 0 PARTICIPANT SUR 18. MÊME PAS PAR ERREUR",
+        "yes": "KAPRIZOV, 50 PTS, UN SEUL PROPRIO : VINCENT A GAGNÉ LA LOTO-HOCKEY"
       }
     }
   ]
