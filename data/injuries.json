@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:30:50Z",
+  "updated": "2026-12-02T10:59:20Z",
   "source": "ESPN",
   "players": [
     {
@@ -53,9 +53,9 @@
       "pos": "F",
       "status": "ir",
       "type": "Upper Body",
-      "returnDate": "2026-12-01",
-      "noteDate": "2026-11-27",
-      "note": "ir"
+      "returnDate": "2026-12-04",
+      "noteDate": "2026-12-01",
+      "note": "Carlsson (upper body) is nearing his return to the lineup, according to Zach Cavanagh of The Sporting Tribune on Tuesday."
     },
     {
       "id": 8479410,
@@ -98,62 +98,73 @@
       "status": "ir",
       "type": "Upper Body",
       "returnDate": "2026-12-03",
-      "noteDate": "2026-11-26",
-      "note": "Hughes (upper body) is doubtful to play Friday versus the Avalanche but is expected to join the wild on their road trip, which begins Sunday in Chicago, Michael Russo of The Athletic reports."
-    },
-    {
-      "id": 8477940,
-      "name": "Nikolaj Ehlers",
-      "team": "CAR",
-      "pos": "F",
-      "status": "out",
-      "type": "Lower Body",
-      "returnDate": "2026-12-03",
-      "noteDate": "2026-11-30",
-      "note": "Ehlers (lower body) is not available for Monday's road matchup against the Rangers, according to Walt Ruff of the Hurricanes' official site."
+      "noteDate": "2026-12-01",
+      "note": "Hughes (upper body) will not play in Tuesday's road clash against the Ducks, per Joe Smith of The Athletic."
     },
     {
       "id": 8479542,
       "name": "Brandon Hagel",
       "team": "TBL",
       "pos": "F",
-      "status": "dtd",
+      "status": "out",
       "type": "Lower Body",
-      "returnDate": "2026-12-02",
-      "noteDate": "2026-11-29",
-      "note": "day-to-day"
+      "returnDate": "2026-12-05",
+      "noteDate": "2026-12-01",
+      "note": "out"
+    },
+    {
+      "id": 8479407,
+      "name": "Jesper Bratt",
+      "team": "NJD",
+      "pos": "F",
+      "status": "out",
+      "type": "Upper Body",
+      "returnDate": "2026-12-05",
+      "noteDate": "2026-12-02",
+      "note": "out"
+    },
+    {
+      "id": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "pos": "F",
+      "status": "out",
+      "type": "Upper Body",
+      "returnDate": "2026-12-03",
+      "noteDate": "2026-12-02",
+      "note": "out"
     },
     {
       "id": 8480039,
       "name": "Martin Necas",
       "team": "COL",
       "pos": "F",
-      "status": "dtd",
+      "status": "out",
       "type": "Upper Body",
-      "returnDate": "2026-12-01",
-      "noteDate": "2026-11-29",
-      "note": "day-to-day"
+      "returnDate": "2026-12-08",
+      "noteDate": "2026-12-01",
+      "note": "out"
     },
     {
       "id": 8476453,
       "name": "Nikita Kucherov",
       "team": "TBL",
       "pos": "F",
-      "status": "dtd",
+      "status": "out",
       "type": "Undisclosed",
-      "returnDate": "2026-12-02",
-      "noteDate": "2026-11-29",
-      "note": "Kucherov missed the third period of Saturday's 2-1 win over Florida because of an undisclosed injury, per Eduardo A. Encina of the Tampa Bay Times."
+      "returnDate": "2026-12-05",
+      "noteDate": "2026-12-01",
+      "note": "out"
     },
     {
-      "id": 8478449,
-      "name": "Roope Hintz",
-      "team": "DAL",
+      "id": 8477940,
+      "name": "Nikolaj Ehlers",
+      "team": "CAR",
       "pos": "F",
       "status": "dtd",
-      "type": "Upper Body",
-      "returnDate": "2026-12-01",
-      "noteDate": "2026-11-29",
+      "type": "Lower Body",
+      "returnDate": "2026-12-03",
+      "noteDate": "2026-12-01",
       "note": "day-to-day"
     }
   ]
