@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-19",
-      "category": "player",
-      "format": "breaking",
-      "subject": {
-        "kind": "player",
-        "id": 8483457
-      },
-      "fr": {
-        "headline": "LANE HUTSON 2, CAROLINE 1 (EN PROLONGATION)",
-        "ticker": "2 BUTS D'UN D · CAUFIELD DEMANDE À JOUER À LA DÉFENSE"
-      }
-    },
-    {
       "gameDay": "2026-11-21",
       "category": "bingo",
       "format": "classic",
@@ -140,6 +127,19 @@
       "fr": {
         "no": "KYLE CONNOR, 38 PTS : 0 PARTICIPANT SUR 18. MÊME PAS PAR ERREUR",
         "yes": "KAPRIZOV, 50 PTS, UN SEUL PROPRIO : VINCENT A GAGNÉ LA LOTO-HOCKEY"
+      }
+    },
+    {
+      "gameDay": "2026-12-02",
+      "category": "bingo",
+      "format": "breaking",
+      "subject": {
+        "kind": "team",
+        "id": "usr_guillaume_brossard"
+      },
+      "fr": {
+        "headline": "LASER KIWIS : PANNE DE COURANT TOTALE",
+        "ticker": "GUILLAUME : 0 PT, 0 CASE · MAMAN GIRAFE ÉTIRE LE COU À 7 PTS"
       }
     }
   ]
