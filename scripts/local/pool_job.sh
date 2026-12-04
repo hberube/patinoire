@@ -31,6 +31,7 @@ sync_main() {  # also clears a rebase or merge an earlier run left half done
 }
 
 push_data() {  # push_data "<commit message>": commit data/ changes, if any, and push them
+  python3 scripts/bundle_data.py || echo "warning: data bundle failed"
   git add -A data
   git diff --staged --quiet && { echo "$1: nothing new"; return 0; }
   git -c user.name="patinoire-bot" -c user.email="patinoire-bot@users.noreply.github.com" commit -qm "$1"

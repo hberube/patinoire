@@ -55,6 +55,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          python scripts/bundle_data.py || echo "warning: data bundle failed"
           git add -A data
           git diff --staged --quiet && exit 0
           git commit -m "Auto-update pool stats (safety net: the PC missed last night)"
