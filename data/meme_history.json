@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-21",
-      "category": "bingo",
-      "format": "classic",
-      "subject": {
-        "kind": "team",
-        "id": "usr_florence"
-      },
-      "fr": {
-        "top": "FLORENCE : 1RE AU POOL, 5 LIGNES AU BINGO",
-        "bottom": "PROCHAINE TOURNÉE : LES 17 AUTRES CHANTENT « SHAKE IT OFF »"
-      }
-    },
-    {
       "gameDay": "2026-11-22",
       "category": "injury",
       "format": "breaking",
@@ -140,6 +127,19 @@
       "fr": {
         "headline": "LASER KIWIS : PANNE DE COURANT TOTALE",
         "ticker": "GUILLAUME : 0 PT, 0 CASE · MAMAN GIRAFE ÉTIRE LE COU À 7 PTS"
+      }
+    },
+    {
+      "gameDay": "2026-12-03",
+      "category": "participant",
+      "format": "classic",
+      "subject": {
+        "kind": "team",
+        "id": "usr_simon"
+      },
+      "fr": {
+        "top": "ÉTIENNE ET SIMON : 559 PTS, 14 HIER CHACUN",
+        "bottom": "LE MÈME DES SPIDER-MAN QUI SE POINTENT, VERSION GRISONNANTE"
       }
     }
   ]
