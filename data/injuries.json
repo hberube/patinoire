@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:30:50Z",
+  "updated": "2026-12-04T05:53:32Z",
   "source": "ESPN",
   "players": [
     {
@@ -31,9 +31,9 @@
       "pos": "F",
       "status": "ir",
       "type": "Upper Body",
-      "returnDate": "2026-12-04",
-      "noteDate": "2026-11-28",
-      "note": "Pettersson (upper body) was placed on injured reserve Saturday."
+      "returnDate": "2026-12-07",
+      "noteDate": "2026-12-03",
+      "note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday."
     },
     {
       "id": 8479345,
@@ -91,25 +91,14 @@
       "note": "ir"
     },
     {
-      "id": 8480800,
-      "name": "Quinn Hughes",
-      "team": "MIN",
-      "pos": "D",
-      "status": "ir",
-      "type": "Upper Body",
-      "returnDate": "2026-12-03",
-      "noteDate": "2026-12-01",
-      "note": "Hughes (upper body) will not play in Tuesday's road clash against the Ducks, per Joe Smith of The Athletic."
-    },
-    {
-      "id": 8479542,
-      "name": "Brandon Hagel",
-      "team": "TBL",
+      "id": 8480830,
+      "name": "Andrei Svechnikov",
+      "team": "CAR",
       "pos": "F",
       "status": "out",
       "type": "Lower Body",
       "returnDate": "2026-12-05",
-      "noteDate": "2026-12-01",
+      "noteDate": "2026-12-03",
       "note": "out"
     },
     {
@@ -118,10 +107,10 @@
       "team": "NJD",
       "pos": "F",
       "status": "out",
-      "type": "Upper Body",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-12-02",
-      "note": "out"
+      "type": "Face",
+      "returnDate": "2026-12-09",
+      "noteDate": "2026-12-03",
+      "note": "Bratt (face) will not play in Thursday's road clash against the Senators and is expected to miss the remainder of the team's road trip."
     },
     {
       "id": 8480039,
@@ -135,36 +124,47 @@
       "note": "out"
     },
     {
-      "id": 8476453,
-      "name": "Nikita Kucherov",
-      "team": "TBL",
-      "pos": "F",
-      "status": "out",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-12-01",
-      "note": "out"
-    },
-    {
-      "id": 8475913,
-      "name": "Mark Stone",
-      "team": "VGK",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Upper Body",
-      "returnDate": "2026-12-03",
-      "noteDate": "2026-12-02",
-      "note": "day-to-day"
-    },
-    {
       "id": 8477940,
       "name": "Nikolaj Ehlers",
       "team": "CAR",
       "pos": "F",
+      "status": "out",
+      "type": "Lower Body",
+      "returnDate": "2026-12-05",
+      "noteDate": "2026-12-03",
+      "note": "Ehlers (lower body) has been ruled out for Thursday's game against the Blue Jackets, Cory Lavalette of the North State Journal reports."
+    },
+    {
+      "id": 8481604,
+      "name": "Pavel Dorofeyev",
+      "team": "NYR",
+      "pos": "F",
+      "status": "out",
+      "type": "Lower Body",
+      "returnDate": "2026-12-05",
+      "noteDate": "2026-12-03",
+      "note": "out"
+    },
+    {
+      "id": 8479542,
+      "name": "Brandon Hagel",
+      "team": "TBL",
+      "pos": "F",
       "status": "dtd",
       "type": "Lower Body",
-      "returnDate": "2026-12-03",
-      "noteDate": "2026-12-01",
+      "returnDate": "2026-12-05",
+      "noteDate": "2026-12-03",
+      "note": "day-to-day"
+    },
+    {
+      "id": 8476453,
+      "name": "Nikita Kucherov",
+      "team": "TBL",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-05",
+      "noteDate": "2026-12-03",
       "note": "day-to-day"
     }
   ]
