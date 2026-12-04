@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T05:53:33Z",
+  "lastUpdated": "2026-12-04T08:30:48Z",
   "gameDay": "2026-12-03",
   "highlights": [
     {
@@ -791,8 +791,8 @@
       "dry": 1
     },
     "8477960": {
-      "last5": 3,
-      "games": 24,
+      "last5": 4,
+      "games": 25,
       "dry": 0
     },
     "8478009": {
@@ -812,7 +812,7 @@
     },
     "8478420": {
       "last5": 6,
-      "games": 27,
+      "games": 28,
       "dry": 0
     },
     "8478427": {
@@ -827,12 +827,12 @@
     },
     "8478483": {
       "last5": 7,
-      "games": 27,
+      "games": 28,
       "dry": 0
     },
     "8478864": {
-      "last5": 5,
-      "games": 30,
+      "last5": 2,
+      "games": 31,
       "dry": 0
     },
     "8478872": {
@@ -871,8 +871,8 @@
       "dry": 0
     },
     "8479979": {
-      "last5": 6,
-      "games": 21,
+      "last5": 5,
+      "games": 22,
       "dry": 0
     },
     "8479987": {
@@ -917,7 +917,7 @@
     },
     "8480800": {
       "last5": 8,
-      "games": 24,
+      "games": 25,
       "dry": 0
     },
     "8480801": {
@@ -966,8 +966,8 @@
       "dry": 3
     },
     "8481557": {
-      "last5": 6,
-      "games": 30,
+      "last5": 4,
+      "games": 31,
       "dry": 0
     },
     "8481559": {
@@ -986,8 +986,8 @@
       "dry": 0
     },
     "8482699": {
-      "last5": 6,
-      "games": 24,
+      "last5": 5,
+      "games": 25,
       "dry": 0
     },
     "8482720": {
@@ -997,7 +997,7 @@
     },
     "8482740": {
       "last5": 6,
-      "games": 25,
+      "games": 26,
       "dry": 0
     },
     "8483445": {
@@ -1052,7 +1052,7 @@
       "name": "Kirill Kaprizov",
       "team": "MIN",
       "pos": "F",
-      "points": 50,
+      "points": 51,
       "owners": 1
     },
     "iceAnchor": {
@@ -1102,7 +1102,7 @@
       "name": "Mitch Marner",
       "team": "VGK",
       "pos": "F",
-      "points": 33,
+      "points": 34,
       "owners": 8,
       "stat": "goals",
       "value": 4,
@@ -1140,6 +1140,17 @@
       "stat": "points",
       "value": 29,
       "target": 30
+    },
+    {
+      "id": 8482699,
+      "name": "Dylan Guenther",
+      "team": "UTA",
+      "pos": "F",
+      "points": 19,
+      "owners": 5,
+      "stat": "points",
+      "value": 19,
+      "target": 20
     },
     {
       "id": 8483445,
@@ -1195,17 +1206,6 @@
       "stat": "goals",
       "value": 4,
       "target": 5
-    },
-    {
-      "id": 8475158,
-      "name": "Ryan O'Reilly",
-      "team": "NSH",
-      "pos": "F",
-      "points": 28,
-      "owners": 1,
-      "stat": "goals",
-      "value": 9,
-      "target": 10
     }
   ],
   "odds": {
@@ -1213,94 +1213,94 @@
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 28.4,
-        "podium": 63.0,
+        "win": 26.2,
+        "podium": 61.6,
         "projected": 1611
       },
       "usr_sylvianne": {
-        "win": 31.2,
+        "win": 32.4,
         "podium": 65.6,
-        "projected": 1614
+        "projected": 1620
       },
       "usr_michel_bry": {
-        "win": 14.6,
-        "podium": 47.9,
-        "projected": 1583
+        "win": 14.7,
+        "podium": 46.2,
+        "projected": 1586
       },
       "usr_alexandre_comeau": {
-        "win": 6.1,
-        "podium": 30.8,
-        "projected": 1556
+        "win": 5.9,
+        "podium": 31.2,
+        "projected": 1562
       },
       "usr_elrick": {
-        "win": 6.0,
-        "podium": 29.3,
-        "projected": 1548
+        "win": 6.8,
+        "podium": 30.5,
+        "projected": 1552
       },
       "usr_etienne": {
-        "win": 6.0,
-        "podium": 21.0,
-        "projected": 1535
+        "win": 5.5,
+        "podium": 20.2,
+        "projected": 1539
       },
       "usr_simon": {
-        "win": 3.2,
-        "podium": 19.6,
-        "projected": 1542
+        "win": 3.6,
+        "podium": 20.6,
+        "projected": 1545
       },
       "usr_hugo_berube": {
-        "win": 0.4,
+        "win": 0.5,
         "podium": 4.0,
-        "projected": 1487
+        "projected": 1492
       },
       "usr_jackson_gagnon": {
-        "win": 1.3,
-        "podium": 7.2,
-        "projected": 1494
+        "win": 1.5,
+        "podium": 7.5,
+        "projected": 1496
       },
       "usr_eve": {
         "win": 0.8,
-        "podium": 4.0,
-        "projected": 1442
+        "podium": 3.9,
+        "projected": 1449
+      },
+      "usr_vincent": {
+        "win": 0.7,
+        "podium": 2.5,
+        "projected": 1410
       },
       "usr_julien_berube": {
         "win": 0.6,
-        "podium": 2.6,
-        "projected": 1427
-      },
-      "usr_vincent": {
-        "win": 0.5,
-        "podium": 2.3,
-        "projected": 1401
+        "podium": 2.9,
+        "projected": 1430
       },
       "usr_jolyne_brossard": {
-        "win": 0.2,
+        "win": 0.0,
         "podium": 1.2,
-        "projected": 1413
+        "projected": 1417
+      },
+      "usr_florence": {
+        "win": 0.4,
+        "podium": 1.7,
+        "projected": 1392
       },
       "usr_marjolaine_comeau": {
         "win": 0.1,
         "podium": 0.4,
-        "projected": 1386
-      },
-      "usr_florence": {
-        "win": 0.3,
-        "podium": 1.4,
-        "projected": 1389
+        "projected": 1387
       },
       "usr_louise_trottier": {
-        "win": 0.1,
-        "podium": 0.4,
-        "projected": 1373
+        "win": 0.0,
+        "podium": 0.5,
+        "projected": 1378
       },
       "usr_vicky": {
-        "win": 0.2,
-        "podium": 0.9,
-        "projected": 1346
+        "win": 0.3,
+        "podium": 1.2,
+        "projected": 1348
       },
       "usr_maddox_gagnon": {
-        "win": 0.1,
-        "podium": 0.5,
-        "projected": 1281
+        "win": 0.0,
+        "podium": 0.3,
+        "projected": 1276
       }
     },
     "before": {
