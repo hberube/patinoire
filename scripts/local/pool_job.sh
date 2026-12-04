@@ -30,8 +30,20 @@ sync_main() {  # also clears a rebase or merge an earlier run left half done
   git fetch -q origin main && git checkout -q -f -B main origin/main && git reset -q --hard origin/main
 }
 
+# Copy of data/all.json for Hugo's Gemini Canvas, on his Google Drive (G: isn't mounted in WSL, so
+# Windows does the copy). Set POOL_DRIVE_DIR="" to turn it off.
+DRIVE_DIR=${POOL_DRIVE_DIR-'G:\My Drive\Hockey-Stats'}
+copy_to_drive() {
+  [ -n "$DRIVE_DIR" ] && [ -f data/all.json ] && command -v powershell.exe >/dev/null || return 0
+  local src; src=$(wslpath -w "$PWD/data/all.json")
+  (cd /mnt/c && timeout 120 powershell.exe -NoProfile -Command \
+    "Copy-Item -LiteralPath '$src' -Destination '$DRIVE_DIR\\all.json' -Force -ErrorAction Stop") \
+    && echo "drive copy: ok" || echo "warning: drive copy to $DRIVE_DIR failed"
+}
+
 push_data() {  # push_data "<commit message>": commit data/ changes, if any, and push them
   python3 scripts/bundle_data.py || echo "warning: data bundle failed"
+  copy_to_drive
   git add -A data
   git diff --staged --quiet && { echo "$1: nothing new"; return 0; }
   git -c user.name="patinoire-bot" -c user.email="patinoire-bot@users.noreply.github.com" commit -qm "$1"
