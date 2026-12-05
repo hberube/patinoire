@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T05:42:54Z",
+  "lastUpdated": "2026-12-05T08:32:04Z",
   "gameDay": "2026-12-04",
   "highlights": [
     {
@@ -189,7 +189,7 @@
       "owners": 0,
       "ownerIds": [],
       "clipEn": "https://nhl.com/video/sea-ana-granlund-scores-ppg-against-joey-daccord-6409307196112",
-      "clipFr": null,
+      "clipFr": "https://nhl.com/fr/video/sea-ana-granlund-marque-un-but-en-a-n-contre-joey-daccord-6409305669112",
       "thumb": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8475798.png"
     }
   ],
@@ -530,9 +530,9 @@
       "dry": 0
     },
     "8483445": {
-      "last5": 3,
-      "games": 28,
-      "dry": 1
+      "last5": 4,
+      "games": 29,
+      "dry": 0
     },
     "8483457": {
       "last5": 1,
@@ -556,7 +556,7 @@
     },
     "8484153": {
       "last5": 3,
-      "games": 24,
+      "games": 25,
       "dry": 0
     },
     "8484801": {
@@ -649,17 +649,6 @@
       "target": 10
     },
     {
-      "id": 8484153,
-      "name": "Leo Carlsson",
-      "team": "ANA",
-      "pos": "F",
-      "points": 29,
-      "owners": 6,
-      "stat": "points",
-      "value": 29,
-      "target": 30
-    },
-    {
       "id": 8480039,
       "name": "Martin Necas",
       "team": "COL",
@@ -680,17 +669,6 @@
       "stat": "points",
       "value": 19,
       "target": 20
-    },
-    {
-      "id": 8483445,
-      "name": "Cutter Gauthier",
-      "team": "ANA",
-      "pos": "F",
-      "points": 33,
-      "owners": 5,
-      "stat": "goals",
-      "value": 24,
-      "target": 25
     },
     {
       "id": 8482487,
@@ -735,6 +713,28 @@
       "stat": "goals",
       "value": 4,
       "target": 5
+    },
+    {
+      "id": 8475158,
+      "name": "Ryan O'Reilly",
+      "team": "NSH",
+      "pos": "F",
+      "points": 28,
+      "owners": 1,
+      "stat": "goals",
+      "value": 9,
+      "target": 10
+    },
+    {
+      "id": 8476459,
+      "name": "Mika Zibanejad",
+      "team": "NYR",
+      "pos": "F",
+      "points": 24,
+      "owners": 1,
+      "stat": "goals",
+      "value": 9,
+      "target": 10
     }
   ],
   "odds": {
@@ -742,92 +742,92 @@
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 27.8,
-        "podium": 62.3,
-        "projected": 1613
-      },
-      "usr_sylvianne": {
-        "win": 30.9,
-        "podium": 65.7,
+        "win": 28.0,
+        "podium": 64.5,
         "projected": 1619
       },
+      "usr_sylvianne": {
+        "win": 32.2,
+        "podium": 66.6,
+        "projected": 1626
+      },
       "usr_michel_bry": {
-        "win": 13.8,
-        "podium": 45.3,
-        "projected": 1585
+        "win": 14.7,
+        "podium": 45.9,
+        "projected": 1589
       },
       "usr_alexandre_comeau": {
-        "win": 7.3,
-        "podium": 33.6,
-        "projected": 1564
+        "win": 6.9,
+        "podium": 32.0,
+        "projected": 1566
       },
       "usr_elrick": {
-        "win": 6.4,
-        "podium": 29.6,
-        "projected": 1550
+        "win": 6.6,
+        "podium": 31.3,
+        "projected": 1553
       },
       "usr_etienne": {
-        "win": 5.1,
-        "podium": 19.5,
-        "projected": 1536
+        "win": 4.5,
+        "podium": 18.6,
+        "projected": 1538
       },
       "usr_simon": {
-        "win": 4.7,
-        "podium": 21.9,
+        "win": 3.8,
+        "podium": 20.3,
         "projected": 1551
       },
       "usr_hugo_berube": {
-        "win": 0.2,
-        "podium": 3.3,
-        "projected": 1489
+        "win": 0.3,
+        "podium": 3.6,
+        "projected": 1490
       },
       "usr_jackson_gagnon": {
-        "win": 1.4,
-        "podium": 7.4,
-        "projected": 1496
+        "win": 0.9,
+        "podium": 6.4,
+        "projected": 1494
       },
       "usr_eve": {
-        "win": 0.8,
-        "podium": 4.2,
-        "projected": 1446
+        "win": 0.5,
+        "podium": 3.5,
+        "projected": 1445
       },
       "usr_vincent": {
-        "win": 0.3,
-        "podium": 1.8,
-        "projected": 1400
-      },
-      "usr_julien_berube": {
-        "win": 0.7,
-        "podium": 2.8,
-        "projected": 1432
+        "win": 0.5,
+        "podium": 2.1,
+        "projected": 1404
       },
       "usr_jolyne_brossard": {
-        "win": 0.1,
-        "podium": 1.2,
-        "projected": 1418
+        "win": 0.2,
+        "podium": 1.5,
+        "projected": 1422
+      },
+      "usr_julien_berube": {
+        "win": 0.5,
+        "podium": 2.1,
+        "projected": 1431
       },
       "usr_marjolaine_comeau": {
-        "win": 0.0,
-        "podium": 0.3,
-        "projected": 1390
+        "win": 0.1,
+        "podium": 0.4,
+        "projected": 1392
       },
       "usr_florence": {
-        "win": 0.5,
-        "podium": 1.7,
+        "win": 0.1,
+        "podium": 1.1,
         "projected": 1392
       },
       "usr_louise_trottier": {
         "win": 0.0,
-        "podium": 0.2,
+        "podium": 0.4,
         "projected": 1378
       },
       "usr_vicky": {
         "win": 0.2,
-        "podium": 0.8,
-        "projected": 1347
+        "podium": 1.0,
+        "projected": 1351
       },
       "usr_maddox_gagnon": {
-        "win": 0.0,
+        "win": 0.1,
         "podium": 0.3,
         "projected": 1285
       }
