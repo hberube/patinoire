@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-05T08:32:02Z",
+  "updated": "2026-12-06T05:37:48Z",
   "source": "ESPN",
   "players": [
+    {
+      "id": 8479542,
+      "name": "Brandon Hagel",
+      "team": "TBL",
+      "pos": "F",
+      "status": "ir",
+      "type": "Lower Body",
+      "returnDate": "2026-12-07",
+      "noteDate": "2026-12-05",
+      "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times."
+    },
     {
       "id": 8484144,
       "name": "Connor Bedard",
@@ -12,17 +23,6 @@
       "returnDate": "2027-03-23",
       "noteDate": "2026-11-24",
       "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced."
-    },
-    {
-      "id": 8477956,
-      "name": "David Pastrnak",
-      "team": "BOS",
-      "pos": "F",
-      "status": "ir",
-      "type": "Lower Body",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-12-04",
-      "note": "Pastrnak (lower body) might be ready to play in Saturday's clash with the Red Wings, Scott McLaughlin of WEEI reports."
     },
     {
       "id": 8480012,
@@ -86,9 +86,42 @@
       "pos": "F",
       "status": "ir",
       "type": "Lower Body",
-      "returnDate": "2026-12-05",
+      "returnDate": "2026-12-10",
       "noteDate": "2026-11-17",
       "note": "ir"
+    },
+    {
+      "id": 8481604,
+      "name": "Pavel Dorofeyev",
+      "team": "NYR",
+      "pos": "F",
+      "status": "ir",
+      "type": "Lower Body",
+      "returnDate": "2026-12-27",
+      "noteDate": "2026-12-05",
+      "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
+    },
+    {
+      "id": 8480830,
+      "name": "Andrei Svechnikov",
+      "team": "CAR",
+      "pos": "F",
+      "status": "out",
+      "type": "Lower Body",
+      "returnDate": "2026-12-08",
+      "noteDate": "2026-12-05",
+      "note": "out"
+    },
+    {
+      "id": 8486067,
+      "name": "Gavin McKenna",
+      "team": "TOR",
+      "pos": "F",
+      "status": "out",
+      "type": "Upper Body",
+      "returnDate": "2026-12-09",
+      "noteDate": "2026-12-05",
+      "note": "McKenna (upper body) won't play against Carolina on Saturday."
     },
     {
       "id": 8475913,
@@ -102,70 +135,26 @@
       "note": "out"
     },
     {
-      "id": 8480039,
-      "name": "Martin Necas",
-      "team": "COL",
-      "pos": "F",
-      "status": "out",
-      "type": "Upper Body",
-      "returnDate": "2026-12-08",
-      "noteDate": "2026-12-01",
-      "note": "out"
-    },
-    {
-      "id": 8480830,
-      "name": "Andrei Svechnikov",
-      "team": "CAR",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Lower Body",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-12-04",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8479542,
-      "name": "Brandon Hagel",
-      "team": "TBL",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Lower Body",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-12-03",
-      "note": "day-to-day"
-    },
-    {
       "id": 8476453,
       "name": "Nikita Kucherov",
       "team": "TBL",
       "pos": "F",
-      "status": "dtd",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-12-03",
-      "note": "day-to-day"
+      "status": "out",
+      "type": "Upper Body",
+      "returnDate": "2026-12-07",
+      "noteDate": "2026-12-05",
+      "note": "Kucherov (undisclosed) is expected to miss Saturday's game against Ottawa, per Gabby Shirley of the Lightning's official site."
     },
     {
       "id": 8477940,
       "name": "Nikolaj Ehlers",
       "team": "CAR",
       "pos": "F",
-      "status": "dtd",
+      "status": "out",
       "type": "Lower Body",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-12-04",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8481604,
-      "name": "Pavel Dorofeyev",
-      "team": "NYR",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Lower Body",
-      "returnDate": "2026-12-05",
-      "noteDate": "2026-12-04",
-      "note": "day-to-day"
+      "returnDate": "2026-12-08",
+      "noteDate": "2026-12-05",
+      "note": "Ehlers (lower body) is slated to miss Saturday's game against Toronto, per Walt Ruff of the Hurricanes' official site."
     }
   ]
 }
