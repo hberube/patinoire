@@ -1,126 +1,6 @@
 {
   "shows": [
     {
-      "gameDay": "2026-11-28",
-      "lines": [
-        {
-          "host": "jean",
-          "line": "[excited] Bonjour la famille, ici les Ondes de la Patinoire! 13 games hier soir. Vegas bat le Canadien 6 à 2. Mais Pittsburgh bat Toronto 3 à 2 en prolongation, pis la Caroline bat Ottawa 3 à 2!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Bonjour, c'est Sylvie. L'autre jour, Jean voulait interdire ça par la Charte. Hier, tout le monde perd ensemble, pis il appelle ça la solidarité nationale."
-        },
-        {
-          "host": "jean",
-          "line": "Le classement! Guillaume mène toujours avec 564, mais Sylvianne fait 16 points pis revient à 7, avec 557!"
-        },
-        {
-          "host": "sylvie",
-          "line": "La girafe voyait Guillaume par-dessus l'épaule. Là, elle lui souffle dans le cou. Michel reste 3e, avec 552."
-        },
-        {
-          "host": "jean",
-          "line": "[gasps] Pis Hugo fait 17 points, la meilleure soirée du pool à égalité avec Étienne! Hugo monte de 2 places, au 7e, avec 521!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Hugo est sorti du trio, mais Simon pis Jackson attendent encore leurs frites. Étienne monte au 5e, Elrick glisse au 6e, pis Maddox ferme la marche avec 414."
-        },
-        {
-          "host": "jean",
-          "line": "[excited] Le bingo! 18 cartes, pis Louise gagne toute seule, 4 lignes sur 6 cases! Marjolaine suit avec 3 lignes, pis Michel avec 2!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Pis Vicky, 4 cases, zéro ligne. 4 cases éparpillées, c'est pas un bingo, c'est une constellation."
-        },
-        {
-          "host": "jean",
-          "line": "Pis Vincent ferme encore la marche: 2 cases, zéro ligne!"
-        },
-        {
-          "host": "sylvie",
-          "line": "[chuckles] Vincent double sa récolte. Le timbre est devenu 2 timbres. Il te manque juste l'enveloppe, Vincent."
-        },
-        {
-          "host": "jean",
-          "line": "La course au prix, après 41 soirées: Louise brise l'égalité! 6 victoires, 77 lignes! Florence pis Étienne restent à 5!"
-        },
-        {
-          "host": "sylvie",
-          "line": "L'autobus est repassé, pis Louise a embarqué toute seule pis fermé la porte. Étienne, cours pas après, c'est gênant."
-        },
-        {
-          "host": "jean",
-          "line": "[sighs] L'infirmerie. Nathan MacKinnon, du Colorado, passe d'absent à la liste des blessés, retour prévu le 13 février. 17 d'entre vous l'ont."
-        },
-        {
-          "host": "sylvie",
-          "line": "17 sur 18. Prompt rétablissement, Nathan. Le pool au complet va passer la Saint-Valentin à t'attendre."
-        },
-        {
-          "host": "jean",
-          "line": "Mark Stone, de Vegas, est absent, raison non dévoilée, prévu le 1er décembre, pour 7 d'entre vous. Pis Brandon Hagel, de Tampa, absent, bas du corps, prévu le 2. 5 d'entre vous."
-        },
-        {
-          "host": "sylvie",
-          "line": "Hagel sortait de l'infirmerie la semaine passée. Il est retourné chercher sa tuque. Elias Pettersson, de Vancouver, passe à la liste des blessés, prévu le 4, pis Jakob Chychrun, de Washington, est incertain. Florence l'a."
-        },
-        {
-          "host": "jean",
-          "line": "Pis Maddox! Pastrnak, de Boston, pis Ehlers, de la Caroline, passent d'incertain à absent tous les 2!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Ehlers fait plus d'allers-retours que la traverse de Lévis. Courage, Maddox."
-        },
-        {
-          "host": "jean",
-          "line": "Les beaux buts! Nick Suzuki marque pour 6 d'entre vous, pis Slafkovský pour 12, servi par Caufield!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Jean ouvre enfin son chocolat bleu-blanc-rouge. Dommage, Vegas a mangé le reste de la boîte."
-        },
-        {
-          "host": "jean",
-          "line": "Pis Rantanen en marque 2 pour 10 d'entre vous! Pis à Seattle, McDavid, Draisaitl pis Bouchard marquent tous les 3!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Pis cette fois, Edmonton gagne en prolongation: les toasts sont parfaits. Brock Nelson en marque 2 juste pour Maddox. Un petit pansement."
-        },
-        {
-          "host": "jean",
-          "line": "[excited] On se retrouve demain matin! Mitch Marner est à 1 but de 5!"
-        },
-        {
-          "host": "sylvie",
-          "line": "[laughs] Un jalon de Vegas, Jean? La garde partagée devient sérieuse. Hugo, merci pour les frites. À demain!"
-        }
-      ],
-      "injured": {
-        "8484144": "ir",
-        "8480012": "ir",
-        "8484984": "ir",
-        "8484153": "ir",
-        "8477492": "ir",
-        "8480800": "ir",
-        "8479542": "out",
-        "8477956": "out",
-        "8475913": "out",
-        "8480039": "out",
-        "8477940": "out",
-        "8479345": "dtd"
-      },
-      "awards": {
-        "goldenPick": 8478864,
-        "iceAnchor": 8483457,
-        "snub": 8478398
-      }
-    },
-    {
       "gameDay": "2026-11-29",
       "lines": [
         {
@@ -813,6 +693,116 @@
         "8480830": "dtd",
         "8479542": "dtd",
         "8477940": "dtd"
+      },
+      "awards": {
+        "goldenPick": 8478864,
+        "iceAnchor": 8477939,
+        "snub": 8478398
+      }
+    },
+    {
+      "gameDay": "2026-12-05",
+      "lines": [
+        {
+          "host": "jean",
+          "line": "[excited] Bonjour la famille, ici les Ondes de la Patinoire! 12 games hier soir, pis le Canadien bat la Floride 4 à 2! Une vraie victoire!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Bonjour, c'est Sylvie. Pas de défaite morale aujourd'hui, Jean. Pis Washington en met 10 à Calgary, les gardiens faisaient du bénévolat."
+        },
+        {
+          "host": "jean",
+          "line": "Le classement! Guillaume fait 12 points pis monte à 612! Michel en fait 11, à 5 de Sylvianne!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Elle en fait 7 pis recule à 11 du sommet. L'ombre de Guillaume a maintenant son ombre."
+        },
+        {
+          "host": "jean",
+          "line": "[gasps] Simon fait 13 points pis dépasse Étienne pour le 6e! Pis Julien en fait 16 pis grimpe au 11e!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Il passe Vincent par 1 point. Pis Vicky fait 19 points, encore la meilleure soirée. Elle prend des habitudes."
+        },
+        {
+          "host": "jean",
+          "line": "Hugo fait 12 points, Jackson 11! Hugo garde le 8e, 558 contre 555! Maddox en fait 14, mais reste dernier!"
+        },
+        {
+          "host": "sylvie",
+          "line": "[chuckles] 3 points d'avance. Hugo l'a faite, sa double boucle."
+        },
+        {
+          "host": "jean",
+          "line": "[excited] Le bingo! 18 cartes, pis Hugo gagne tout seul, 3 lignes sur 5 cases!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Lacets attachés, il court enfin. Pis Maddox finit 2e, 2 lignes sur 5 cases. Les pneus, pis l'auto avec!"
+        },
+        {
+          "host": "jean",
+          "line": "Étienne suit, 2 lignes sur 4 cases! Florence passe proche, 4 cases, zéro ligne! Pis Michel ferme la marche, 1 case!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Michel coule au bingo. La course au prix, après 48 soirées: Sylvianne garde la tête avec 84 lignes, devant Louise à 81 pis Marjolaine à 79, 5 victoires chacune."
+        },
+        {
+          "host": "jean",
+          "line": "[sighs] L'infirmerie. Gavin McKenna, de Toronto, est absent, haut du corps, prévu le 9, pour Guillaume pis Michel."
+        },
+        {
+          "host": "sylvie",
+          "line": "Bon rétablissement, Gavin. Michel, au moins, il fera plus de passes au camp ennemi de Jean."
+        },
+        {
+          "host": "jean",
+          "line": "Brandon Hagel, de Tampa, tombe sur la liste des blessés, prévu le 7, pour 5 d'entre vous! Svechnikov pis Ehlers, de la Caroline, retombent absents, prévus le 8! Svechnikov touche 8 d'entre vous!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Hagel a reperdu ses mitaines. Pis Maddox, ta traverse est retournée s'amarrer au quai."
+        },
+        {
+          "host": "jean",
+          "line": "Mais David Pastrnak, de Boston, pis Martin Necas, du Colorado, reviennent au jeu!"
+        },
+        {
+          "host": "sylvie",
+          "line": "[sarcastic] Pis Pastrnak fait une passe, sur le but de Casey Mittelstadt, que personne a. Il distribue des cadeaux aux étrangers."
+        },
+        {
+          "host": "jean",
+          "line": "Les beaux buts! Jack Hughes en marque 2 pour 10 d'entre vous! Rantanen aussi, 2 pour 10, servi par Wyatt Johnston!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Pis Nick Suzuki marque pour le Canadien, servi par Hutson pis Slafkovský. Jean, respire."
+        },
+        {
+          "host": "jean",
+          "line": "[excited] Un moment historique! On se retrouve demain matin! Cale Makar est à 1 point de 30, pour 10 d'entre vous!"
+        },
+        {
+          "host": "sylvie",
+          "line": "[laughs] Pis Jackson, 3 points d'écart, c'est une clôture à neige. À demain!"
+        }
+      ],
+      "injured": {
+        "8479542": "ir",
+        "8484144": "ir",
+        "8480012": "ir",
+        "8479345": "ir",
+        "8479407": "ir",
+        "8477492": "ir",
+        "8480830": "out",
+        "8486067": "out",
+        "8475913": "out",
+        "8477940": "out"
       },
       "awards": {
         "goldenPick": 8478864,
