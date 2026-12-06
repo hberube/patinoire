@@ -1,23 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-23",
-      "category": "participant",
-      "format": "versus",
-      "subject": {
-        "kind": "team",
-        "id": "usr_hugo_berube"
-      },
-      "subject2": {
-        "kind": "team",
-        "id": "usr_jolyne_brossard"
-      },
-      "fr": {
-        "no": "HUGO, 0 PT : 11E DANS SON PROPRE POOL · VETO REFUSÉ",
-        "yes": "JOLYNE DOUBLE LE PROPRIO PAR 1 PT : SKIBUM REMONTE LA PENTE"
-      }
-    },
-    {
       "gameDay": "2026-11-24",
       "category": "player",
       "format": "classic",
@@ -140,6 +123,19 @@
       "fr": {
         "headline": "MAMAN GIRAFE : 6 CASES, 5 LIGNES, 0 GASPILLAGE",
         "ticker": "ÉGALE LOUISE ET MARJO À 5 GAINS · DESJARDINS VEUT SES TRUCS"
+      }
+    },
+    {
+      "gameDay": "2026-12-05",
+      "category": "participant",
+      "format": "classic",
+      "subject": {
+        "kind": "team",
+        "id": "usr_vicky"
+      },
+      "fr": {
+        "top": "PHD FATIGUÉES : 19 PTS, MEILLEURE SOIRÉE",
+        "bottom": "TOUJOURS 17E. VERDICT DU COMITÉ : « RÉVISIONS MAJEURES »"
       }
     }
   ]
