@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-24",
-      "category": "player",
-      "format": "classic",
-      "subject": {
-        "kind": "player",
-        "id": 8481533
-      },
-      "fr": {
-        "top": "ZEGRAS : 4 MATCHS, 0 POINT",
-        "bottom": "SES 3 POOLERS RÊVAIENT D'UN MICHIGAN. UN RICOCHET FERAIT L'AFFAIRE."
-      }
-    },
-    {
       "gameDay": "2026-11-27",
       "category": "bingo",
       "format": "versus",
@@ -136,6 +123,19 @@
       "fr": {
         "top": "PHD FATIGUÉES : 19 PTS, MEILLEURE SOIRÉE",
         "bottom": "TOUJOURS 17E. VERDICT DU COMITÉ : « RÉVISIONS MAJEURES »"
+      }
+    },
+    {
+      "gameDay": "2026-12-06",
+      "category": "injury",
+      "format": "breaking",
+      "subject": {
+        "kind": "team",
+        "id": "usr_eve"
+      },
+      "fr": {
+        "headline": "DEMIDOV BLESSÉ : ÈVE PERD UN TRAIT D'UNION",
+        "ticker": "NOM TEMPORAIRE : ÈVE MCDAVID-BÉRUBÉ · RETOUR DU TIRET LE 8"
       }
     }
   ]
