@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:30:51Z",
+  "updated": "2026-12-07T03:42:25Z",
   "source": "ESPN",
   "players": [
     {
@@ -102,59 +102,70 @@
       "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
     },
     {
+      "id": 8484984,
+      "name": "Ivan Demidov",
+      "team": "MTL",
+      "pos": "F",
+      "status": "out",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-08",
+      "noteDate": "2026-12-07",
+      "note": "Head coach Martin St-Louis said after Sunday's game against the Senators that Demidov (undisclosed) is dealing with a minor injury and is considered day-to-day, Marco D'Amico of BPM Sports reports."
+    },
+    {
       "id": 8480830,
       "name": "Andrei Svechnikov",
       "team": "CAR",
       "pos": "F",
-      "status": "out",
+      "status": "dtd",
       "type": "Lower Body",
       "returnDate": "2026-12-08",
-      "noteDate": "2026-12-05",
-      "note": "out"
+      "noteDate": "2026-12-06",
+      "note": "day-to-day"
     },
     {
       "id": 8486067,
       "name": "Gavin McKenna",
       "team": "TOR",
       "pos": "F",
-      "status": "out",
+      "status": "dtd",
       "type": "Upper Body",
       "returnDate": "2026-12-09",
-      "noteDate": "2026-12-05",
-      "note": "McKenna (upper body) won't play against Carolina on Saturday."
+      "noteDate": "2026-12-06",
+      "note": "day-to-day"
     },
     {
       "id": 8475913,
       "name": "Mark Stone",
       "team": "VGK",
       "pos": "F",
-      "status": "out",
+      "status": "dtd",
       "type": "Upper Body",
       "returnDate": "2026-12-08",
-      "noteDate": "2026-12-04",
-      "note": "out"
+      "noteDate": "2026-12-06",
+      "note": "day-to-day"
     },
     {
       "id": 8476453,
       "name": "Nikita Kucherov",
       "team": "TBL",
       "pos": "F",
-      "status": "out",
+      "status": "dtd",
       "type": "Upper Body",
       "returnDate": "2026-12-07",
-      "noteDate": "2026-12-05",
-      "note": "Kucherov (undisclosed) is expected to miss Saturday's game against Ottawa, per Gabby Shirley of the Lightning's official site."
+      "noteDate": "2026-12-06",
+      "note": "day-to-day"
     },
     {
       "id": 8477940,
       "name": "Nikolaj Ehlers",
       "team": "CAR",
       "pos": "F",
-      "status": "out",
+      "status": "dtd",
       "type": "Lower Body",
       "returnDate": "2026-12-08",
-      "noteDate": "2026-12-05",
-      "note": "Ehlers (lower body) is slated to miss Saturday's game against Toronto, per Walt Ruff of the Hurricanes' official site."
+      "noteDate": "2026-12-06",
+      "note": "day-to-day"
     }
   ]
 }
