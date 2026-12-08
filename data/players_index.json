@@ -224,6 +224,13 @@
     "points": 31
   },
   {
+    "id": 8478444,
+    "name": "Brock Boeser",
+    "pos": "F",
+    "team": "VAN",
+    "points": 31
+  },
+  {
     "id": 8474600,
     "name": "Roman Josi",
     "pos": "D",
@@ -235,13 +242,6 @@
     "name": "Artturi Lehkonen",
     "pos": "F",
     "team": "COL",
-    "points": 30
-  },
-  {
-    "id": 8478444,
-    "name": "Brock Boeser",
-    "pos": "F",
-    "team": "VAN",
     "points": 30
   },
   {
@@ -329,6 +329,13 @@
     "points": 28
   },
   {
+    "id": 8484873,
+    "name": "Cole Hutson",
+    "pos": "D",
+    "team": "WSH",
+    "points": 28
+  },
+  {
     "id": 8471215,
     "name": "Evgeni Malkin",
     "pos": "F",
@@ -399,18 +406,18 @@
     "points": 27
   },
   {
+    "id": 8484186,
+    "name": "Ryan Leonard",
+    "pos": "F",
+    "team": "WSH",
+    "points": 27
+  },
+  {
     "id": 8477933,
     "name": "Sam Reinhart",
     "pos": "F",
     "team": "FLA",
     "points": 27
-  },
-  {
-    "id": 8484873,
-    "name": "Cole Hutson",
-    "pos": "D",
-    "team": "WSH",
-    "points": 26
   },
   {
     "id": 8474578,
@@ -462,6 +469,13 @@
     "points": 26
   },
   {
+    "id": 8477949,
+    "name": "Alex Tuch",
+    "pos": "F",
+    "team": "WSH",
+    "points": 25
+  },
+  {
     "id": 8479542,
     "name": "Brandon Hagel",
     "pos": "F",
@@ -480,13 +494,6 @@
     "name": "Cole Perfetti",
     "pos": "F",
     "team": "WPG",
-    "points": 25
-  },
-  {
-    "id": 8484186,
-    "name": "Ryan Leonard",
-    "pos": "F",
-    "team": "WSH",
     "points": 25
   },
   {
@@ -595,13 +602,6 @@
     "points": 24
   },
   {
-    "id": 8477949,
-    "name": "Alex Tuch",
-    "pos": "F",
-    "team": "WSH",
-    "points": 23
-  },
-  {
     "id": 8480208,
     "name": "Drake Batherson",
     "pos": "F",
@@ -626,6 +626,13 @@
     "id": 8480012,
     "name": "Elias Pettersson",
     "pos": "F",
+    "team": "VAN",
+    "points": 23
+  },
+  {
+    "id": 8479425,
+    "name": "Filip Hronek",
+    "pos": "D",
     "team": "VAN",
     "points": 23
   },
@@ -711,13 +718,6 @@
     "name": "Elias Lindholm",
     "pos": "F",
     "team": "BOS",
-    "points": 22
-  },
-  {
-    "id": 8479425,
-    "name": "Filip Hronek",
-    "pos": "D",
-    "team": "VAN",
     "points": 22
   },
   {
@@ -1134,6 +1134,13 @@
     "points": 17
   },
   {
+    "id": 8476432,
+    "name": "Boone Jenner",
+    "pos": "F",
+    "team": "WSH",
+    "points": 17
+  },
+  {
     "id": 8482730,
     "name": "Brandt Clarke",
     "pos": "D",
@@ -1253,13 +1260,6 @@
     "points": 16
   },
   {
-    "id": 8476432,
-    "name": "Boone Jenner",
-    "pos": "F",
-    "team": "WSH",
-    "points": 16
-  },
-  {
     "id": 8479999,
     "name": "Casey Mittelstadt",
     "pos": "F",
@@ -1327,6 +1327,20 @@
     "name": "Kasperi Kapanen",
     "pos": "F",
     "team": "EDM",
+    "points": 16
+  },
+  {
+    "id": 8483499,
+    "name": "Liam Ohgren",
+    "pos": "F",
+    "team": "VAN",
+    "points": 16
+  },
+  {
+    "id": 8482079,
+    "name": "Marco Rossi",
+    "pos": "F",
+    "team": "VAN",
     "points": 16
   },
   {
@@ -1400,6 +1414,13 @@
     "points": 16
   },
   {
+    "id": 8481656,
+    "name": "Aliaksei Protas",
+    "pos": "F",
+    "team": "WSH",
+    "points": 15
+  },
+  {
     "id": 8485391,
     "name": "Anton Frondell",
     "pos": "F",
@@ -1456,6 +1477,13 @@
     "points": 15
   },
   {
+    "id": 8484999,
+    "name": "Ilya Protas",
+    "pos": "F",
+    "team": "WSH",
+    "points": 15
+  },
+  {
     "id": 8484170,
     "name": "Jacob Fowler",
     "pos": "G",
@@ -1488,13 +1516,6 @@
     "name": "Kirill Marchenko",
     "pos": "F",
     "team": "TOR",
-    "points": 15
-  },
-  {
-    "id": 8483499,
-    "name": "Liam Ohgren",
-    "pos": "F",
-    "team": "VAN",
     "points": 15
   },
   {
@@ -1596,13 +1617,6 @@
     "points": 14
   },
   {
-    "id": 8481656,
-    "name": "Aliaksei Protas",
-    "pos": "F",
-    "team": "WSH",
-    "points": 14
-  },
-  {
     "id": 8476883,
     "name": "Andrei Vasilevskiy",
     "pos": "G",
@@ -1649,13 +1663,6 @@
     "name": "Evan Rodrigues",
     "pos": "F",
     "team": "NJD",
-    "points": 14
-  },
-  {
-    "id": 8484999,
-    "name": "Ilya Protas",
-    "pos": "F",
-    "team": "WSH",
     "points": 14
   },
   {
@@ -1708,10 +1715,10 @@
     "points": 14
   },
   {
-    "id": 8482079,
-    "name": "Marco Rossi",
-    "pos": "F",
-    "team": "VAN",
+    "id": 8480313,
+    "name": "Logan Thompson",
+    "pos": "G",
+    "team": "WSH",
     "points": 14
   },
   {
@@ -1810,13 +1817,6 @@
     "name": "Kailer Yamamoto",
     "pos": "F",
     "team": "UTA",
-    "points": 13
-  },
-  {
-    "id": 8480313,
-    "name": "Logan Thompson",
-    "pos": "G",
-    "team": "WSH",
     "points": 13
   },
   {
@@ -2695,6 +2695,13 @@
     "points": 9
   },
   {
+    "id": 8482088,
+    "name": "Justin Sourdif",
+    "pos": "F",
+    "team": "WSH",
+    "points": 9
+  },
+  {
     "id": 8475151,
     "name": "Kyle Palmieri",
     "pos": "F",
@@ -3227,13 +3234,6 @@
     "points": 7
   },
   {
-    "id": 8482088,
-    "name": "Justin Sourdif",
-    "pos": "F",
-    "team": "WSH",
-    "points": 7
-  },
-  {
     "id": 8477942,
     "name": "Kevin Fiala",
     "pos": "F",
@@ -3406,6 +3406,13 @@
     "name": "Anton Johansson",
     "pos": "D",
     "team": "DET",
+    "points": 6
+  },
+  {
+    "id": 8483395,
+    "name": "Arshdeep Bains",
+    "pos": "F",
+    "team": "VAN",
     "points": 6
   },
   {
@@ -3742,13 +3749,6 @@
     "name": "Arber Xhekaj",
     "pos": "D",
     "team": "MTL",
-    "points": 5
-  },
-  {
-    "id": 8483395,
-    "name": "Arshdeep Bains",
-    "pos": "F",
-    "team": "VAN",
     "points": 5
   },
   {
@@ -5600,6 +5600,13 @@
     "points": 0
   },
   {
+    "id": 8485385,
+    "name": "Braeden Cootes",
+    "pos": "F",
+    "team": "VAN",
+    "points": 0
+  },
+  {
     "id": 8481167,
     "name": "Brayden Pachal",
     "pos": "D",
@@ -6059,6 +6066,13 @@
     "name": "Pierre Engvall",
     "pos": "F",
     "team": "NYI",
+    "points": 0
+  },
+  {
+    "id": 8480873,
+    "name": "Rasmus Sandin",
+    "pos": "D",
+    "team": "WSH",
     "points": 0
   },
   {
