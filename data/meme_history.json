@@ -1,23 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-27",
-      "category": "bingo",
-      "format": "versus",
-      "subject": {
-        "kind": "team",
-        "id": "usr_guillaume_brossard"
-      },
-      "subject2": {
-        "kind": "team",
-        "id": "usr_simon"
-      },
-      "fr": {
-        "no": "GUILLAUME : 4 CASES, 0 LIGNE. C'EST PAS UN BINGO, C'EST UN POLLOCK",
-        "yes": "SIMON, 0 CASE LE 18 NOV, 4 LIGNES HIER : LES GRIS REPRENNENT COULEUR"
-      }
-    },
-    {
       "gameDay": "2026-11-28",
       "category": "injury",
       "format": "classic",
@@ -136,6 +119,19 @@
       "fr": {
         "headline": "DEMIDOV BLESSÉ : ÈVE PERD UN TRAIT D'UNION",
         "ticker": "NOM TEMPORAIRE : ÈVE MCDAVID-BÉRUBÉ · RETOUR DU TIRET LE 8"
+      }
+    },
+    {
+      "gameDay": "2026-12-07",
+      "category": "bingo",
+      "format": "classic",
+      "subject": {
+        "kind": "team",
+        "id": "usr_florence"
+      },
+      "fr": {
+        "top": "BINGO : ÉTIENNE ET FLORENCE À 6 GAINS CHACUN",
+        "bottom": "ÉTIENNE DEMANDE UN RECOMPTE. FLORENCE : « SHAKE IT OFF »"
       }
     }
   ]
