@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T08:31:55Z",
+  "lastUpdated": "2026-12-08T04:46:06Z",
   "gameDay": "2026-12-06",
   "highlights": [
     {
@@ -455,9 +455,9 @@
       "dry": 0
     },
     "8475754": {
-      "last5": 7,
-      "games": 29,
-      "dry": 0
+      "last5": 6,
+      "games": 30,
+      "dry": 1
     },
     "8475913": {
       "last5": 2,
@@ -466,12 +466,12 @@
     },
     "8476459": {
       "last5": 5,
-      "games": 29,
+      "games": 30,
       "dry": 0
     },
     "8476883": {
       "last5": 3,
-      "games": 21,
+      "games": 22,
       "dry": 0
     },
     "8476887": {
@@ -481,7 +481,7 @@
     },
     "8476945": {
       "last5": 5,
-      "games": 14,
+      "games": 15,
       "dry": 0
     },
     "8476999": {
@@ -491,8 +491,8 @@
     },
     "8477404": {
       "last5": 5,
-      "games": 28,
-      "dry": 1
+      "games": 29,
+      "dry": 0
     },
     "8477492": {
       "last5": 5,
@@ -546,7 +546,7 @@
     },
     "8478009": {
       "last5": 3,
-      "games": 20,
+      "games": 21,
       "dry": 0
     },
     "8478401": {
@@ -571,8 +571,8 @@
     },
     "8478445": {
       "last5": 4,
-      "games": 11,
-      "dry": 0
+      "games": 12,
+      "dry": 1
     },
     "8478483": {
       "last5": 7,
@@ -646,13 +646,13 @@
     },
     "8480039": {
       "last5": 6,
-      "games": 25,
-      "dry": 0
+      "games": 26,
+      "dry": 1
     },
     "8480069": {
       "last5": 3,
-      "games": 25,
-      "dry": 2
+      "games": 26,
+      "dry": 0
     },
     "8480280": {
       "last5": 3,
@@ -720,8 +720,8 @@
       "dry": 0
     },
     "8481559": {
-      "last5": 12,
-      "games": 30,
+      "last5": 10,
+      "games": 31,
       "dry": 0
     },
     "8482093": {
@@ -740,9 +740,9 @@
       "dry": 1
     },
     "8482720": {
-      "last5": 3,
-      "games": 27,
-      "dry": 1
+      "last5": 4,
+      "games": 28,
+      "dry": 0
     },
     "8482740": {
       "last5": 8,
@@ -858,17 +858,6 @@
       "target": 50
     },
     {
-      "id": 8480069,
-      "name": "Cale Makar",
-      "team": "COL",
-      "pos": "D",
-      "points": 29,
-      "owners": 10,
-      "stat": "points",
-      "value": 29,
-      "target": 30
-    },
-    {
       "id": 8471675,
       "name": "Sidney Crosby",
       "team": "PIT",
@@ -955,6 +944,17 @@
       "stat": "goals",
       "value": 4,
       "target": 5
+    },
+    {
+      "id": 8475158,
+      "name": "Ryan O'Reilly",
+      "team": "NSH",
+      "pos": "F",
+      "points": 30,
+      "owners": 1,
+      "stat": "goals",
+      "value": 9,
+      "target": 10
     }
   ],
   "odds": {
@@ -963,93 +963,93 @@
     "teams": {
       "usr_guillaume_brossard": {
         "win": 31.1,
-        "podium": 66.4,
-        "projected": 1620
+        "podium": 66.9,
+        "projected": 1616
       },
       "usr_sylvianne": {
         "win": 28.5,
-        "podium": 63.5,
-        "projected": 1613
+        "podium": 63.9,
+        "projected": 1611
       },
       "usr_michel_bry": {
-        "win": 11.3,
-        "podium": 39.9,
-        "projected": 1576
+        "win": 11.2,
+        "podium": 39.8,
+        "projected": 1571
       },
       "usr_alexandre_comeau": {
         "win": 7.3,
-        "podium": 33.2,
+        "podium": 34.1,
         "projected": 1564
       },
       "usr_elrick": {
-        "win": 7.8,
-        "podium": 34.1,
-        "projected": 1558
+        "win": 7.7,
+        "podium": 32.9,
+        "projected": 1553
       },
       "usr_etienne": {
-        "win": 6.1,
-        "podium": 21.3,
-        "projected": 1541
+        "win": 6.8,
+        "podium": 23.8,
+        "projected": 1544
       },
       "usr_simon": {
-        "win": 4.4,
-        "podium": 21.8,
-        "projected": 1550
+        "win": 3.8,
+        "podium": 20.1,
+        "projected": 1548
       },
       "usr_hugo_berube": {
-        "win": 0.3,
-        "podium": 2.6,
-        "projected": 1481
+        "win": 0.2,
+        "podium": 2.9,
+        "projected": 1484
       },
       "usr_jackson_gagnon": {
-        "win": 0.8,
-        "podium": 5.4,
-        "projected": 1486
+        "win": 0.7,
+        "podium": 4.4,
+        "projected": 1480
       },
       "usr_eve": {
-        "win": 0.8,
-        "podium": 3.9,
-        "projected": 1443
+        "win": 0.7,
+        "podium": 3.8,
+        "projected": 1441
       },
       "usr_julien_berube": {
         "win": 0.5,
-        "podium": 2.3,
-        "projected": 1431
-      },
-      "usr_vincent": {
-        "win": 0.4,
-        "podium": 1.7,
-        "projected": 1397
+        "podium": 2.4,
+        "projected": 1430
       },
       "usr_jolyne_brossard": {
-        "win": 0.1,
-        "podium": 1.5,
-        "projected": 1421
+        "win": 0.3,
+        "podium": 1.6,
+        "projected": 1418
+      },
+      "usr_vincent": {
+        "win": 0.3,
+        "podium": 1.7,
+        "projected": 1396
       },
       "usr_marjolaine_comeau": {
         "win": 0.0,
-        "podium": 0.4,
-        "projected": 1388
+        "podium": 0.3,
+        "projected": 1387
       },
       "usr_florence": {
-        "win": 0.1,
-        "podium": 1.0,
+        "win": 0.2,
+        "podium": 0.9,
         "projected": 1380
-      },
-      "usr_vicky": {
-        "win": 0.4,
-        "podium": 2.2,
-        "projected": 1374
       },
       "usr_louise_trottier": {
         "win": 0.0,
-        "podium": 0.3,
+        "podium": 0.2,
         "projected": 1364
+      },
+      "usr_vicky": {
+        "win": 0.6,
+        "podium": 2.2,
+        "projected": 1374
       },
       "usr_maddox_gagnon": {
         "win": 0.0,
-        "podium": 0.3,
-        "projected": 1285
+        "podium": 0.2,
+        "projected": 1277
       }
     },
     "before": {

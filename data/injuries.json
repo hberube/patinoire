@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:31:53Z",
+  "updated": "2026-12-08T04:46:04Z",
   "source": "ESPN",
   "players": [
     {
@@ -9,7 +9,7 @@
       "pos": "F",
       "status": "ir",
       "type": "Lower Body",
-      "returnDate": "2026-12-07",
+      "returnDate": "2026-12-10",
       "noteDate": "2026-12-05",
       "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times."
     },
@@ -31,9 +31,9 @@
       "pos": "F",
       "status": "ir",
       "type": "Upper Body",
-      "returnDate": "2026-12-07",
-      "noteDate": "2026-12-03",
-      "note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday."
+      "returnDate": "2026-12-26",
+      "noteDate": "2026-12-07",
+      "note": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday."
     },
     {
       "id": 8479345,
@@ -42,7 +42,7 @@
       "pos": "D",
       "status": "ir",
       "type": "Upper Body",
-      "returnDate": "2026-12-07",
+      "returnDate": "2026-12-10",
       "noteDate": "2026-11-30",
       "note": "Chychrun (upper body) was placed on injured reserve Monday."
     },
@@ -102,15 +102,15 @@
       "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
     },
     {
-      "id": 8484984,
-      "name": "Ivan Demidov",
-      "team": "MTL",
+      "id": 8476453,
+      "name": "Nikita Kucherov",
+      "team": "TBL",
       "pos": "F",
       "status": "out",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-08",
+      "type": "Upper Body",
+      "returnDate": "2026-12-10",
       "noteDate": "2026-12-07",
-      "note": "Head coach Martin St-Louis said after Sunday's game against the Senators that Demidov (undisclosed) is dealing with a minor injury and is considered day-to-day, Marco D'Amico of BPM Sports reports."
+      "note": "Kucherov (upper body) will not play in Monday's clash with Columbus, Benjamin Pierce of the Lightning's official site reports."
     },
     {
       "id": 8480830,
@@ -135,6 +135,17 @@
       "note": "day-to-day"
     },
     {
+      "id": 8484984,
+      "name": "Ivan Demidov",
+      "team": "MTL",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-08",
+      "noteDate": "2026-12-07",
+      "note": "day-to-day"
+    },
+    {
       "id": 8475913,
       "name": "Mark Stone",
       "team": "VGK",
@@ -142,17 +153,6 @@
       "status": "dtd",
       "type": "Upper Body",
       "returnDate": "2026-12-08",
-      "noteDate": "2026-12-06",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8476453,
-      "name": "Nikita Kucherov",
-      "team": "TBL",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Upper Body",
-      "returnDate": "2026-12-07",
       "noteDate": "2026-12-06",
       "note": "day-to-day"
     },
