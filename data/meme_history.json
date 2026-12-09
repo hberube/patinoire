@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-28",
-      "category": "injury",
-      "format": "classic",
-      "subject": {
-        "kind": "team",
-        "id": "usr_maddox_gagnon"
-      },
-      "fr": {
-        "top": "PASTRNAK ET EHLERS : MADDOX SEUL PROPRIO",
-        "bottom": "LES 2 OUT LE MÊME SOIR. NOUVEAU 1ER TRIO : UN BALLON NOMMÉ WILSON"
-      }
-    },
-    {
       "gameDay": "2026-11-29",
       "category": "bingo",
       "format": "breaking",
@@ -132,6 +119,23 @@
       "fr": {
         "top": "BINGO : ÉTIENNE ET FLORENCE À 6 GAINS CHACUN",
         "bottom": "ÉTIENNE DEMANDE UN RECOMPTE. FLORENCE : « SHAKE IT OFF »"
+      }
+    },
+    {
+      "gameDay": "2026-12-08",
+      "category": "player",
+      "format": "versus",
+      "subject": {
+        "kind": "player",
+        "id": 8477939
+      },
+      "subject2": {
+        "kind": "player",
+        "id": 8480801
+      },
+      "fr": {
+        "no": "NYLANDER, 6 MATCHS À SEC : SA PHOTO EST SUR LES BERLINGOTS DE LAIT",
+        "yes": "BRADY TKACHUK : 2 BUTS, 1 PASSE DE SON FRÈRE. SOUPER DE NOËL RÉGLÉ"
       }
     }
   ]
