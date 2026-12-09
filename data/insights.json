@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T05:50:01Z",
+  "lastUpdated": "2026-12-09T08:32:10Z",
   "gameDay": "2026-12-08",
   "highlights": [
     {
@@ -698,8 +698,8 @@
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": null,
-      "clipFr": null,
+      "clipEn": "https://nhl.com/video/sea-sjs-stenberg-scores-goal-against-niklas-kokko-6409457983112",
+      "clipFr": "https://nhl.com/fr/video/sea-sjs-stenberg-marque-un-but-contre-niklas-kokko-6409457695112",
       "thumb": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8486103.png"
     },
     {
@@ -720,8 +720,8 @@
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": null,
-      "clipFr": null,
+      "clipEn": "https://nhl.com/video/sea-sjs-smith-scores-goal-against-niklas-kokko-6409459093112",
+      "clipFr": "https://nhl.com/fr/video/sea-sjs-smith-marque-un-but-contre-niklas-kokko-6409458005112",
       "thumb": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484227.png"
     }
   ],
@@ -1092,8 +1092,8 @@
       "dry": 2
     },
     "8484801": {
-      "last5": 8,
-      "games": 31,
+      "last5": 9,
+      "games": 32,
       "dry": 0
     },
     "8484984": {
@@ -1274,92 +1274,92 @@
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 31.9,
-        "podium": 66.2,
-        "projected": 1616
+        "win": 30.6,
+        "podium": 65.2,
+        "projected": 1615
       },
       "usr_sylvianne": {
-        "win": 26.2,
-        "podium": 58.8,
-        "projected": 1603
+        "win": 26.7,
+        "podium": 58.9,
+        "projected": 1607
       },
       "usr_michel_bry": {
-        "win": 11.7,
-        "podium": 41.7,
-        "projected": 1577
+        "win": 12.2,
+        "podium": 41.0,
+        "projected": 1574
       },
       "usr_alexandre_comeau": {
-        "win": 7.3,
-        "podium": 34.1,
+        "win": 7.2,
+        "podium": 34.7,
         "projected": 1564
       },
       "usr_elrick": {
-        "win": 7.2,
-        "podium": 31.7,
-        "projected": 1553
+        "win": 7.7,
+        "podium": 30.9,
+        "projected": 1552
       },
       "usr_etienne": {
-        "win": 7.3,
-        "podium": 24.0,
-        "projected": 1545
+        "win": 7.1,
+        "podium": 25.0,
+        "projected": 1549
       },
       "usr_simon": {
-        "win": 4.0,
-        "podium": 23.1,
-        "projected": 1554
+        "win": 4.5,
+        "podium": 23.4,
+        "projected": 1553
       },
       "usr_hugo_berube": {
-        "win": 0.1,
-        "podium": 2.5,
-        "projected": 1480
+        "win": 0.2,
+        "podium": 2.4,
+        "projected": 1481
       },
       "usr_jackson_gagnon": {
-        "win": 0.9,
-        "podium": 4.4,
-        "projected": 1477
+        "win": 0.7,
+        "podium": 4.1,
+        "projected": 1480
       },
       "usr_eve": {
         "win": 0.9,
-        "podium": 4.0,
-        "projected": 1453
+        "podium": 3.9,
+        "projected": 1449
       },
       "usr_julien_berube": {
-        "win": 0.7,
-        "podium": 3.5,
+        "win": 0.8,
+        "podium": 3.6,
         "projected": 1442
       },
       "usr_jolyne_brossard": {
-        "win": 0.2,
-        "podium": 1.8,
-        "projected": 1427
-      },
-      "usr_vincent": {
-        "win": 0.5,
-        "podium": 1.7,
-        "projected": 1391
+        "win": 0.1,
+        "podium": 1.5,
+        "projected": 1429
       },
       "usr_florence": {
         "win": 0.4,
-        "podium": 1.8,
-        "projected": 1404
+        "podium": 2.2,
+        "projected": 1409
+      },
+      "usr_vincent": {
+        "win": 0.2,
+        "podium": 1.3,
+        "projected": 1391
       },
       "usr_marjolaine_comeau": {
         "win": 0.1,
-        "podium": 0.5,
-        "projected": 1391
+        "podium": 0.7,
+        "projected": 1392
       },
       "usr_vicky": {
-        "win": 0.5,
-        "podium": 1.9,
-        "projected": 1374
+        "win": 0.6,
+        "podium": 2.3,
+        "projected": 1380
       },
       "usr_louise_trottier": {
-        "win": 0.0,
-        "podium": 0.2,
-        "projected": 1369
+        "win": 0.1,
+        "podium": 0.3,
+        "projected": 1368
       },
       "usr_maddox_gagnon": {
-        "win": 0.1,
+        "win": 0.0,
         "podium": 0.2,
         "projected": 1276
       }
