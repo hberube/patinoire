@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:31:30Z",
+  "updated": "2026-12-09T05:49:59Z",
   "source": "ESPN",
   "players": [
     {
@@ -36,6 +36,17 @@
       "note": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday."
     },
     {
+      "id": 8486067,
+      "name": "Gavin McKenna",
+      "team": "TOR",
+      "pos": "F",
+      "status": "ir",
+      "type": "Upper Body",
+      "returnDate": "2026-12-12",
+      "noteDate": "2026-12-08",
+      "note": "ir"
+    },
+    {
       "id": 8479345,
       "name": "Jakob Chychrun",
       "team": "WSH",
@@ -56,6 +67,17 @@
       "returnDate": "2026-12-09",
       "noteDate": "2026-12-04",
       "note": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1."
+    },
+    {
+      "id": 8476459,
+      "name": "Mika Zibanejad",
+      "team": "NYR",
+      "pos": "F",
+      "status": "ir",
+      "type": "Personal",
+      "returnDate": "2026-12-11",
+      "noteDate": "2026-12-08",
+      "note": "ir-nr"
     },
     {
       "id": 8479410,
@@ -87,8 +109,8 @@
       "status": "ir",
       "type": "Lower Body",
       "returnDate": "2026-12-10",
-      "noteDate": "2026-11-17",
-      "note": "ir"
+      "noteDate": "2026-12-08",
+      "note": "Schmaltz (lower body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News."
     },
     {
       "id": 8481604,
@@ -102,58 +124,25 @@
       "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
     },
     {
-      "id": 8476453,
-      "name": "Nikita Kucherov",
-      "team": "TBL",
-      "pos": "F",
-      "status": "out",
-      "type": "Upper Body",
-      "returnDate": "2026-12-10",
-      "noteDate": "2026-12-07",
-      "note": "Kucherov (upper body) will not play in Monday's clash with Columbus, Benjamin Pierce of the Lightning's official site reports."
-    },
-    {
-      "id": 8480830,
-      "name": "Andrei Svechnikov",
-      "team": "CAR",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Lower Body",
-      "returnDate": "2026-12-08",
-      "noteDate": "2026-12-06",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8486067,
-      "name": "Gavin McKenna",
-      "team": "TOR",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Upper Body",
-      "returnDate": "2026-12-09",
-      "noteDate": "2026-12-06",
-      "note": "day-to-day"
-    },
-    {
       "id": 8484984,
       "name": "Ivan Demidov",
       "team": "MTL",
       "pos": "F",
       "status": "dtd",
       "type": "Undisclosed",
-      "returnDate": "2026-12-08",
-      "noteDate": "2026-12-07",
+      "returnDate": "2026-12-10",
+      "noteDate": "2026-12-09",
       "note": "day-to-day"
     },
     {
-      "id": 8475913,
-      "name": "Mark Stone",
-      "team": "VGK",
+      "id": 8476453,
+      "name": "Nikita Kucherov",
+      "team": "TBL",
       "pos": "F",
       "status": "dtd",
       "type": "Upper Body",
-      "returnDate": "2026-12-08",
-      "noteDate": "2026-12-06",
+      "returnDate": "2026-12-10",
+      "noteDate": "2026-12-08",
       "note": "day-to-day"
     },
     {
@@ -163,8 +152,19 @@
       "pos": "F",
       "status": "dtd",
       "type": "Lower Body",
-      "returnDate": "2026-12-08",
-      "noteDate": "2026-12-06",
+      "returnDate": "2026-12-11",
+      "noteDate": "2026-12-09",
+      "note": "day-to-day"
+    },
+    {
+      "id": 8485406,
+      "name": "Porter Martone",
+      "team": "PHI",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Illness",
+      "returnDate": "2026-12-11",
+      "noteDate": "2026-12-09",
       "note": "day-to-day"
     }
   ]
