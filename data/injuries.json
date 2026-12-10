@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:32:09Z",
+  "updated": "2026-12-10T05:52:21Z",
   "source": "ESPN",
   "players": [
     {
@@ -9,7 +9,7 @@
       "pos": "F",
       "status": "ir",
       "type": "Lower Body",
-      "returnDate": "2026-12-10",
+      "returnDate": "2026-12-12",
       "noteDate": "2026-12-05",
       "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times."
     },
@@ -23,6 +23,17 @@
       "returnDate": "2027-03-23",
       "noteDate": "2026-11-24",
       "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced."
+    },
+    {
+      "id": 8477956,
+      "name": "David Pastrnak",
+      "team": "BOS",
+      "pos": "F",
+      "status": "ir",
+      "type": "Lower Body",
+      "returnDate": "2026-12-17",
+      "noteDate": "2026-12-09",
+      "note": "ir"
     },
     {
       "id": 8480012,
@@ -64,7 +75,7 @@
       "pos": "F",
       "status": "ir",
       "type": "Face",
-      "returnDate": "2026-12-09",
+      "returnDate": "2026-12-15",
       "noteDate": "2026-12-04",
       "note": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1."
     },
@@ -98,8 +109,8 @@
       "status": "ir",
       "type": "Lower Body",
       "returnDate": "2027-02-13",
-      "noteDate": "2026-11-28",
-      "note": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site."
+      "noteDate": "2026-12-09",
+      "note": "MacKinnon (lower body) has begun skating without any gear, Evan Rawal of the Denver Gazette reports Wednesday."
     },
     {
       "id": 8477951,
@@ -124,6 +135,17 @@
       "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
     },
     {
+      "id": 8476453,
+      "name": "Nikita Kucherov",
+      "team": "TBL",
+      "pos": "F",
+      "status": "out",
+      "type": "Upper Body",
+      "returnDate": "2026-12-12",
+      "noteDate": "2026-12-09",
+      "note": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times."
+    },
+    {
       "id": 8484984,
       "name": "Ivan Demidov",
       "team": "MTL",
@@ -132,17 +154,6 @@
       "type": "Undisclosed",
       "returnDate": "2026-12-10",
       "noteDate": "2026-12-09",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8476453,
-      "name": "Nikita Kucherov",
-      "team": "TBL",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Upper Body",
-      "returnDate": "2026-12-10",
-      "noteDate": "2026-12-08",
       "note": "day-to-day"
     },
     {
@@ -166,6 +177,17 @@
       "returnDate": "2026-12-11",
       "noteDate": "2026-12-09",
       "note": "day-to-day"
+    },
+    {
+      "id": 8475809,
+      "name": "Scott Wedgewood",
+      "team": "COL",
+      "pos": "G",
+      "status": "dtd",
+      "type": "Lower Body",
+      "returnDate": "2026-12-12",
+      "noteDate": "2026-12-09",
+      "note": "Head coach Jared Bednar said Wednesday that Wedgewood is considered day-to-day due to a lower-body injury, Evan Rawal of the Denver Gazette reports."
     }
   ]
 }
