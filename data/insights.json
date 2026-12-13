@@ -1,84 +1,167 @@
 {
-  "lastUpdated": "2026-12-10T05:52:26Z",
-  "gameDay": "2026-12-09",
+  "lastUpdated": "2026-12-13T04:39:26Z",
+  "gameDay": "2026-12-11",
   "highlights": [
     {
-      "playerId": 8480002,
-      "name": "Nico Hischier",
-      "team": "NJD",
-      "opp": "DET",
+      "playerId": 8480830,
+      "name": "Andrei Svechnikov",
+      "team": "CAR",
+      "opp": "NYI",
       "period": 1,
-      "time": "09:49",
+      "time": "01:31",
       "strength": "pp",
       "assists": [
-        "C. Brown",
-        "J. Hughes"
+        "J. Blake",
+        "S. Gostisbehere"
       ],
-      "poolAssists": [
-        "J. Hughes"
+      "poolAssists": [],
+      "scorerOwned": true,
+      "owners": 8,
+      "ownerIds": [
+        "usr_eve",
+        "usr_hugo_berube",
+        "usr_etienne",
+        "usr_florence",
+        "usr_julien_berube",
+        "usr_jolyne_brossard",
+        "usr_jackson_gagnon",
+        "usr_maddox_gagnon"
       ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/det-njd-hischier-scores-ppg-against-daniil-tarasov-6409490095112",
-      "clipFr": "https://nhl.com/fr/video/det-njd-hischier-marque-un-but-en-a-n-contre-daniil-tarasov-6409492235112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8480002.png"
+      "clipEn": "https://nhl.com/video/andrei-svechnikov-with-a-powerplay-goal-vs-new-york-islanders-6409591034112",
+      "clipFr": "https://nhl.com/fr/video/andrei-svechnikov-with-a-powerplay-goal-vs-les-islanders-de-new-york-6409590656112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480830.png"
     },
     {
-      "playerId": 8478414,
-      "name": "Timo Meier",
-      "team": "NJD",
+      "playerId": 8482093,
+      "name": "Seth Jarvis",
+      "team": "CAR",
+      "opp": "NYI",
+      "period": 3,
+      "time": "01:28",
+      "strength": "sh",
+      "assists": [
+        "S. Aho"
+      ],
+      "poolAssists": [
+        "S. Aho"
+      ],
+      "scorerOwned": true,
+      "owners": 8,
+      "ownerIds": [
+        "usr_eve",
+        "usr_alexandre_comeau",
+        "usr_simon",
+        "usr_florence",
+        "usr_julien_berube",
+        "usr_louise_trottier",
+        "usr_guillaume_brossard",
+        "usr_vicky"
+      ],
+      "clipEn": "https://nhl.com/video/nyi-car-jarvis-scores-shg-against-semyon-varlamov-6409594112112",
+      "clipFr": "https://nhl.com/fr/video/nyi-car-jarvis-marque-un-but-en-i-n-contre-semyon-varlamov-6409594519112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482093.png"
+    },
+    {
+      "playerId": 8478427,
+      "name": "Sebastian Aho",
+      "team": "CAR",
+      "opp": "NYI",
+      "period": 4,
+      "time": "00:56",
+      "strength": "ev",
+      "assists": [
+        "S. Jarvis",
+        "S. Gostisbehere"
+      ],
+      "poolAssists": [
+        "S. Jarvis"
+      ],
+      "scorerOwned": true,
+      "owners": 3,
+      "ownerIds": [
+        "usr_julien_berube",
+        "usr_maddox_gagnon",
+        "usr_vicky"
+      ],
+      "clipEn": "https://nhl.com/video/nyi-car-aho-scores-goal-against-semyon-varlamov-6409599439112",
+      "clipFr": "https://nhl.com/fr/video/nyi-car-aho-marque-un-but-contre-semyon-varlamov-6409599339112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png"
+    },
+    {
+      "playerId": 8476459,
+      "name": "Mika Zibanejad",
+      "team": "NYR",
       "opp": "DET",
-      "period": 1,
-      "time": "19:20",
-      "strength": "ev",
-      "assists": [
-        "C. Brown",
-        "J. Hughes"
-      ],
-      "poolAssists": [
-        "J. Hughes"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/det-njd-meier-scores-goal-against-daniil-tarasov-6409492852112",
-      "clipFr": "https://nhl.com/fr/video/det-njd-meier-marque-un-but-contre-daniil-tarasov-6409493541112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478414.png"
-    },
-    {
-      "playerId": 8480878,
-      "name": "Nils Lundkvist",
-      "team": "DAL",
-      "opp": "TOR",
       "period": 2,
-      "time": "15:00",
+      "time": "08:15",
+      "strength": "pp",
+      "assists": [
+        "A. Lafrenière",
+        "J. Miller"
+      ],
+      "poolAssists": [],
+      "scorerOwned": true,
+      "owners": 1,
+      "ownerIds": [
+        "usr_vicky"
+      ],
+      "clipEn": "https://nhl.com/video/nyr-det-zibanejad-scores-ppg-against-daniil-tarasov-6409592502112",
+      "clipFr": "https://nhl.com/fr/video/nyr-det-zibanejad-marque-un-but-en-a-n-contre-daniil-tarasov-6409593835112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png"
+    },
+    {
+      "playerId": 8477456,
+      "name": "J.T. Compher",
+      "team": "DET",
+      "opp": "NYR",
+      "period": 2,
+      "time": "09:34",
       "strength": "ev",
       "assists": [
-        "M. Rantanen",
-        "W. Johnston"
+        "M. Kasper",
+        "M. Seider"
       ],
       "poolAssists": [
-        "M. Rantanen",
-        "W. Johnston"
+        "M. Seider"
       ],
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/tor-dal-lundkvist-scores-goal-against-sergei-bobrovsky-6409494199112",
-      "clipFr": "https://nhl.com/fr/video/tor-dal-lundkvist-marque-un-but-contre-sergei-bobrovsky-6409495656112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480878.png"
+      "clipEn": "https://nhl.com/video/nyr-det-compher-scores-goal-against-joonas-korpisalo-6409593772112",
+      "clipFr": "https://nhl.com/fr/video/nyr-det-compher-marque-un-but-contre-joonas-korpisalo-6409593386112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477456.png"
     },
     {
-      "playerId": 8486103,
-      "name": "Ivar Stenberg",
+      "playerId": 8475753,
+      "name": "Justin Faulk",
+      "team": "DET",
+      "opp": "NYR",
+      "period": 3,
+      "time": "19:21",
+      "strength": "ev",
+      "assists": [
+        "M. Seider",
+        "L. Raymond"
+      ],
+      "poolAssists": [
+        "M. Seider"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/nyr-det-faulk-scores-goal-against-joonas-korpisalo-6409597746112",
+      "clipFr": "https://nhl.com/fr/video/nyr-det-faulk-marque-un-but-contre-joonas-korpisalo-6409598979112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475753.png"
+    },
+    {
+      "playerId": 8484806,
+      "name": "Sam Dickinson",
       "team": "SJS",
       "opp": "LAK",
       "period": 1,
-      "time": "01:46",
-      "strength": "pp",
+      "time": "03:49",
+      "strength": "ev",
       "assists": [
-        "T. Toffoli",
         "M. Celebrini"
       ],
       "poolAssists": [
@@ -87,21 +170,21 @@
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/sjs-lak-stenberg-scores-ppg-against-darcy-kuemper-6409494911112",
-      "clipFr": "https://nhl.com/fr/video/sjs-lak-stenberg-marque-un-but-en-a-n-contre-darcy-kuemper-6409495117112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8486103.png"
+      "clipEn": "https://nhl.com/video/lak-sjs-dickinson-scores-goal-against-darcy-kuemper-6409602616112",
+      "clipFr": "https://nhl.com/fr/video/lak-sjs-dickinson-marque-un-but-contre-darcy-kuemper-6409602718112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484806.png"
     },
     {
-      "playerId": 8482124,
-      "name": "Quinton Byfield",
+      "playerId": 8482155,
+      "name": "Alex Laferriere",
       "team": "LAK",
       "opp": "SJS",
-      "period": 2,
-      "time": "16:13",
-      "strength": "pp",
+      "period": 1,
+      "time": "11:06",
+      "strength": "ev",
       "assists": [
-        "A. Kempe",
-        "A. Laferriere"
+        "A. Panarin",
+        "A. Kempe"
       ],
       "poolAssists": [
         "A. Kempe"
@@ -109,46 +192,112 @@
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/sjs-lak-byfield-scores-ppg-against-yaroslav-askarov-6409497432112",
-      "clipFr": "https://nhl.com/fr/video/sjs-lak-byfield-marque-un-but-en-a-n-contre-yaroslav-askarov-6409498899112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png"
+      "clipEn": "https://nhl.com/video/lak-sjs-laferriere-scores-goal-against-alex-nedeljkovic-6409601376112",
+      "clipFr": "https://nhl.com/fr/video/lak-sjs-laferriere-marque-un-but-contre-alex-nedeljkovic-6409601154112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png"
+    },
+    {
+      "playerId": 8484227,
+      "name": "Will Smith",
+      "team": "SJS",
+      "opp": "LAK",
+      "period": 2,
+      "time": "07:57",
+      "strength": "ev",
+      "assists": [
+        "M. Celebrini",
+        "I. Stenberg"
+      ],
+      "poolAssists": [
+        "M. Celebrini"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/lak-sjs-smith-scores-goal-against-darcy-kuemper-6409603464112",
+      "clipFr": "https://nhl.com/fr/video/lak-sjs-smith-marque-un-but-contre-darcy-kuemper-6409603380112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484227.png"
+    },
+    {
+      "playerId": 8478550,
+      "name": "Artemi Panarin",
+      "team": "LAK",
+      "opp": "SJS",
+      "period": 2,
+      "time": "08:08",
+      "strength": "ev",
+      "assists": [
+        "A. Laferriere",
+        "A. Kempe"
+      ],
+      "poolAssists": [
+        "A. Kempe"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/lak-sjs-panarin-scores-goal-against-alex-nedeljkovic-6409603570112",
+      "clipFr": "https://nhl.com/fr/video/lak-sjs-panarin-marque-un-but-contre-alex-nedeljkovic-6409603263112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png"
+    },
+    {
+      "playerId": 8476885,
+      "name": "Jacob Trouba",
+      "team": "SJS",
+      "opp": "LAK",
+      "period": 3,
+      "time": "11:00",
+      "strength": "ev",
+      "assists": [
+        "S. Dickinson",
+        "M. Celebrini"
+      ],
+      "poolAssists": [
+        "M. Celebrini"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/lak-sjs-trouba-scores-goal-against-darcy-kuemper-6409605575112",
+      "clipFr": "https://nhl.com/fr/video/lak-sjs-trouba-marque-un-but-contre-darcy-kuemper-6409604373112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8476885.png"
     }
   ],
   "form": {
     "8471214": {
-      "last5": 2,
-      "games": 28,
-      "dry": 1
-    },
-    "8471215": {
-      "last5": 7,
-      "games": 27,
+      "last5": 3,
+      "games": 29,
       "dry": 0
     },
+    "8471215": {
+      "last5": 4,
+      "games": 29,
+      "dry": 2
+    },
     "8471675": {
-      "last5": 5,
-      "games": 31,
-      "dry": 1
+      "last5": 4,
+      "games": 33,
+      "dry": 0
     },
     "8474564": {
-      "last5": 8,
-      "games": 31,
+      "last5": 9,
+      "games": 32,
       "dry": 0
     },
     "8474578": {
       "last5": 4,
-      "games": 31,
-      "dry": 1
+      "games": 33,
+      "dry": 0
     },
     "8475158": {
-      "last5": 6,
-      "games": 31,
-      "dry": 1
+      "last5": 8,
+      "games": 32,
+      "dry": 0
     },
     "8475166": {
       "last5": 2,
-      "games": 22,
-      "dry": 4
+      "games": 23,
+      "dry": 0
     },
     "8475683": {
       "last5": 0,
@@ -161,39 +310,39 @@
       "dry": 0
     },
     "8475913": {
-      "last5": 5,
-      "games": 28,
-      "dry": 0
-    },
-    "8476459": {
-      "last5": 5,
+      "last5": 6,
       "games": 30,
       "dry": 0
     },
+    "8476459": {
+      "last5": 6,
+      "games": 31,
+      "dry": 0
+    },
     "8476883": {
-      "last5": 3,
-      "games": 22,
+      "last5": 2,
+      "games": 24,
       "dry": 0
     },
     "8476887": {
       "last5": 7,
-      "games": 31,
-      "dry": 0
+      "games": 32,
+      "dry": 1
     },
     "8476945": {
       "last5": 5,
-      "games": 16,
+      "games": 17,
       "dry": 0
     },
     "8476999": {
-      "last5": 6,
-      "games": 19,
+      "last5": 5,
+      "games": 21,
       "dry": 0
     },
     "8477404": {
-      "last5": 5,
-      "games": 29,
-      "dry": 0
+      "last5": 2,
+      "games": 31,
+      "dry": 2
     },
     "8477492": {
       "last5": 5,
@@ -201,24 +350,24 @@
       "dry": 2
     },
     "8477493": {
-      "last5": 5,
-      "games": 9,
+      "last5": 6,
+      "games": 11,
       "dry": 0
     },
     "8477933": {
-      "last5": 7,
-      "games": 31,
-      "dry": 0
-    },
-    "8477934": {
-      "last5": 9,
+      "last5": 5,
       "games": 33,
       "dry": 0
     },
+    "8477934": {
+      "last5": 8,
+      "games": 35,
+      "dry": 1
+    },
     "8477939": {
-      "last5": 0,
-      "games": 32,
-      "dry": 7
+      "last5": 1,
+      "games": 33,
+      "dry": 0
     },
     "8477940": {
       "last5": 8,
@@ -226,14 +375,14 @@
       "dry": 0
     },
     "8477946": {
-      "last5": 1,
-      "games": 18,
+      "last5": 3,
+      "games": 20,
       "dry": 0
     },
     "8477949": {
       "last5": 5,
-      "games": 28,
-      "dry": 0
+      "games": 29,
+      "dry": 1
     },
     "8477956": {
       "last5": 5,
@@ -241,63 +390,63 @@
       "dry": 1
     },
     "8477960": {
-      "last5": 5,
-      "games": 26,
+      "last5": 6,
+      "games": 28,
       "dry": 0
     },
     "8478009": {
-      "last5": 3,
-      "games": 21,
+      "last5": 2,
+      "games": 22,
       "dry": 0
     },
     "8478401": {
       "last5": 3,
-      "games": 28,
+      "games": 30,
       "dry": 0
     },
     "8478402": {
       "last5": 10,
-      "games": 33,
+      "games": 35,
       "dry": 0
     },
     "8478420": {
-      "last5": 9,
-      "games": 30,
-      "dry": 0
-    },
-    "8478427": {
-      "last5": 7,
-      "games": 30,
-      "dry": 0
-    },
-    "8478445": {
-      "last5": 4,
-      "games": 12,
-      "dry": 1
-    },
-    "8478483": {
-      "last5": 8,
-      "games": 30,
-      "dry": 0
-    },
-    "8478864": {
-      "last5": 2,
-      "games": 33,
-      "dry": 2
-    },
-    "8478872": {
-      "last5": 6,
-      "games": 21,
-      "dry": 0
-    },
-    "8479314": {
-      "last5": 5,
+      "last5": 10,
       "games": 31,
       "dry": 0
     },
-    "8479325": {
+    "8478427": {
+      "last5": 8,
+      "games": 31,
+      "dry": 0
+    },
+    "8478445": {
       "last5": 3,
+      "games": 14,
+      "dry": 1
+    },
+    "8478483": {
+      "last5": 5,
+      "games": 32,
+      "dry": 2
+    },
+    "8478864": {
+      "last5": 3,
+      "games": 34,
+      "dry": 0
+    },
+    "8478872": {
+      "last5": 6,
       "games": 23,
+      "dry": 0
+    },
+    "8479314": {
+      "last5": 4,
+      "games": 33,
+      "dry": 2
+    },
+    "8479325": {
+      "last5": 5,
+      "games": 25,
       "dry": 0
     },
     "8479345": {
@@ -311,9 +460,9 @@
       "dry": 0
     },
     "8479420": {
-      "last5": 2,
-      "games": 30,
-      "dry": 2
+      "last5": 4,
+      "games": 32,
+      "dry": 0
     },
     "8479542": {
       "last5": 7,
@@ -322,13 +471,13 @@
     },
     "8479979": {
       "last5": 6,
-      "games": 24,
+      "games": 25,
       "dry": 0
     },
     "8479987": {
-      "last5": 6,
-      "games": 29,
-      "dry": 1
+      "last5": 8,
+      "games": 31,
+      "dry": 0
     },
     "8480012": {
       "last5": 4,
@@ -336,14 +485,14 @@
       "dry": 2
     },
     "8480018": {
-      "last5": 5,
-      "games": 26,
+      "last5": 9,
+      "games": 28,
       "dry": 0
     },
     "8480023": {
       "last5": 7,
-      "games": 31,
-      "dry": 0
+      "games": 32,
+      "dry": 1
     },
     "8480039": {
       "last5": 7,
@@ -357,117 +506,117 @@
     },
     "8480280": {
       "last5": 1,
-      "games": 22,
+      "games": 23,
       "dry": 0
     },
     "8480313": {
-      "last5": 5,
-      "games": 21,
+      "last5": 6,
+      "games": 22,
       "dry": 0
     },
     "8480800": {
-      "last5": 6,
-      "games": 27,
-      "dry": 1
-    },
-    "8480801": {
-      "last5": 5,
-      "games": 31,
+      "last5": 3,
+      "games": 29,
       "dry": 0
     },
-    "8480803": {
-      "last5": 7,
+    "8480801": {
+      "last5": 3,
       "games": 33,
-      "dry": 1
+      "dry": 2
+    },
+    "8480803": {
+      "last5": 5,
+      "games": 35,
+      "dry": 0
     },
     "8480830": {
-      "last5": 2,
-      "games": 28,
+      "last5": 3,
+      "games": 29,
       "dry": 0
     },
     "8480839": {
       "last5": 4,
-      "games": 27,
-      "dry": 1
+      "games": 29,
+      "dry": 0
     },
     "8480893": {
-      "last5": 1,
-      "games": 20,
-      "dry": 4
+      "last5": 2,
+      "games": 21,
+      "dry": 0
     },
     "8480981": {
-      "last5": 5,
-      "games": 22,
+      "last5": 4,
+      "games": 24,
       "dry": 0
     },
     "8481533": {
-      "last5": 1,
-      "games": 33,
-      "dry": 4
+      "last5": 0,
+      "games": 34,
+      "dry": 5
     },
     "8481540": {
-      "last5": 1,
-      "games": 32,
+      "last5": 2,
+      "games": 34,
       "dry": 0
     },
     "8481542": {
-      "last5": 1,
-      "games": 30,
-      "dry": 1
-    },
-    "8481557": {
       "last5": 4,
-      "games": 33,
-      "dry": 1
-    },
-    "8481559": {
-      "last5": 11,
       "games": 32,
       "dry": 0
     },
+    "8481557": {
+      "last5": 3,
+      "games": 35,
+      "dry": 1
+    },
+    "8481559": {
+      "last5": 12,
+      "games": 33,
+      "dry": 0
+    },
     "8482093": {
-      "last5": 6,
-      "games": 19,
+      "last5": 8,
+      "games": 20,
       "dry": 0
     },
     "8482487": {
-      "last5": 1,
-      "games": 12,
+      "last5": 2,
+      "games": 13,
       "dry": 0
     },
     "8482699": {
       "last5": 4,
-      "games": 26,
-      "dry": 1
+      "games": 28,
+      "dry": 0
     },
     "8482720": {
-      "last5": 4,
-      "games": 28,
+      "last5": 3,
+      "games": 30,
       "dry": 0
     },
     "8482740": {
-      "last5": 8,
-      "games": 28,
+      "last5": 11,
+      "games": 29,
       "dry": 0
     },
     "8483445": {
-      "last5": 5,
-      "games": 31,
-      "dry": 1
+      "last5": 6,
+      "games": 33,
+      "dry": 0
     },
     "8483457": {
-      "last5": 3,
-      "games": 32,
+      "last5": 7,
+      "games": 34,
       "dry": 0
     },
     "8483515": {
-      "last5": 4,
-      "games": 32,
+      "last5": 6,
+      "games": 34,
       "dry": 0
     },
     "8483548": {
       "last5": 7,
-      "games": 12,
+      "games": 13,
       "dry": 0
     },
     "8484144": {
@@ -477,12 +626,12 @@
     },
     "8484153": {
       "last5": 2,
-      "games": 27,
-      "dry": 2
+      "games": 29,
+      "dry": 0
     },
     "8484801": {
-      "last5": 9,
-      "games": 32,
+      "last5": 10,
+      "games": 34,
       "dry": 0
     },
     "8484984": {
@@ -492,7 +641,7 @@
     },
     "8486067": {
       "last5": 5,
-      "games": 30,
+      "games": 31,
       "dry": 0
     }
   },
@@ -502,276 +651,276 @@
       "name": "Kirill Kaprizov",
       "team": "MIN",
       "pos": "F",
-      "points": 51,
+      "points": 52,
       "owners": 1
     },
     "iceAnchor": {
-      "id": 8477939,
-      "name": "William Nylander",
-      "team": "TOR",
+      "id": 8481533,
+      "name": "Trevor Zegras",
+      "team": "PHI",
       "pos": "F",
-      "points": 25,
-      "owners": 5,
-      "dry": 7
+      "points": 16,
+      "owners": 3,
+      "dry": 5
     },
     "snub": {
-      "id": 8478403,
-      "name": "Jack Eichel",
-      "team": "VGK",
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "team": "WPG",
       "pos": "F",
-      "points": 41,
+      "points": 44,
       "owners": 0,
-      "group": 3
+      "group": 2
     }
   },
   "milestones": [
     {
-      "id": 8478402,
-      "name": "Connor McDavid",
+      "id": 8477934,
+      "name": "Leon Draisaitl",
       "team": "EDM",
       "pos": "F",
-      "points": 70,
-      "owners": 15,
+      "points": 59,
+      "owners": 9,
       "stat": "goals",
-      "value": 19,
-      "target": 20
+      "value": 29,
+      "target": 30
     },
     {
-      "id": 8483515,
-      "name": "Juraj Slafkovský",
-      "team": "MTL",
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "team": "EDM",
+      "pos": "F",
+      "points": 59,
+      "owners": 9,
+      "stat": "points",
+      "value": 59,
+      "target": 60
+    },
+    {
+      "id": 8482093,
+      "name": "Seth Jarvis",
+      "team": "CAR",
       "pos": "F",
       "points": 19,
-      "owners": 12,
+      "owners": 8,
       "stat": "goals",
       "value": 4,
       "target": 5
     },
     {
-      "id": 8483515,
-      "name": "Juraj Slafkovský",
-      "team": "MTL",
+      "id": 8482093,
+      "name": "Seth Jarvis",
+      "team": "CAR",
       "pos": "F",
       "points": 19,
-      "owners": 12,
+      "owners": 8,
       "stat": "points",
       "value": 19,
       "target": 20
     },
     {
-      "id": 8480803,
-      "name": "Evan Bouchard",
-      "team": "EDM",
-      "pos": "D",
-      "points": 49,
-      "owners": 10,
+      "id": 8475913,
+      "name": "Mark Stone",
+      "team": "VGK",
+      "pos": "F",
+      "points": 29,
+      "owners": 7,
       "stat": "points",
-      "value": 49,
-      "target": 50
+      "value": 29,
+      "target": 30
     },
     {
-      "id": 8480830,
-      "name": "Andrei Svechnikov",
-      "team": "CAR",
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "team": "FLA",
       "pos": "F",
-      "points": 25,
-      "owners": 8,
+      "points": 31,
+      "owners": 7,
       "stat": "goals",
       "value": 14,
       "target": 15
-    },
-    {
-      "id": 8471675,
-      "name": "Sidney Crosby",
-      "team": "PIT",
-      "pos": "F",
-      "points": 21,
-      "owners": 7,
-      "stat": "goals",
-      "value": 9,
-      "target": 10
-    },
-    {
-      "id": 8477960,
-      "name": "Adrian Kempe",
-      "team": "LAK",
-      "pos": "F",
-      "points": 19,
-      "owners": 5,
-      "stat": "points",
-      "value": 19,
-      "target": 20
     },
     {
       "id": 8482699,
       "name": "Dylan Guenther",
       "team": "UTA",
       "pos": "F",
-      "points": 19,
+      "points": 21,
       "owners": 5,
-      "stat": "points",
-      "value": 19,
-      "target": 20
-    },
-    {
-      "id": 8476945,
-      "name": "Connor Hellebuyck",
-      "team": "NJD",
-      "pos": "G",
-      "points": 16,
-      "owners": 5,
-      "stat": "wins",
-      "value": 14,
-      "target": 15
-    },
-    {
-      "id": 8479987,
-      "name": "Morgan Geekie",
-      "team": "BOS",
-      "pos": "F",
-      "points": 27,
-      "owners": 4,
       "stat": "goals",
       "value": 9,
       "target": 10
     },
     {
-      "id": 8482487,
-      "name": "Jakub Dobes",
-      "team": "MTL",
-      "pos": "G",
-      "points": 4,
-      "owners": 4,
-      "stat": "wins",
-      "value": 4,
-      "target": 5
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "team": "ANA",
+      "pos": "F",
+      "points": 39,
+      "owners": 5,
+      "stat": "points",
+      "value": 39,
+      "target": 40
     },
     {
-      "id": 8471214,
-      "name": "Alex Ovechkin",
-      "team": "WSH",
+      "id": 8482720,
+      "name": "Matthew Knies",
+      "team": "CBJ",
       "pos": "F",
-      "points": 9,
+      "points": 19,
+      "owners": 3,
+      "stat": "goals",
+      "value": 9,
+      "target": 10
+    },
+    {
+      "id": 8482720,
+      "name": "Matthew Knies",
+      "team": "CBJ",
+      "pos": "F",
+      "points": 19,
       "owners": 3,
       "stat": "points",
+      "value": 19,
+      "target": 20
+    },
+    {
+      "id": 8471215,
+      "name": "Evgeni Malkin",
+      "team": "PIT",
+      "pos": "F",
+      "points": 29,
+      "owners": 2,
+      "stat": "points",
+      "value": 29,
+      "target": 30
+    },
+    {
+      "id": 8483548,
+      "name": "Brandon Bussi",
+      "team": "CAR",
+      "pos": "G",
+      "points": 11,
+      "owners": 2,
+      "stat": "wins",
       "value": 9,
       "target": 10
     }
   ],
   "odds": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-11",
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 32.3,
-        "podium": 67.3,
-        "projected": 1615
+        "win": 30.3,
+        "podium": 64.7,
+        "projected": 1613
       },
       "usr_sylvianne": {
-        "win": 24.4,
-        "podium": 57.6,
-        "projected": 1601
+        "win": 26.2,
+        "podium": 59.7,
+        "projected": 1605
       },
       "usr_michel_bry": {
-        "win": 11.2,
-        "podium": 39.7,
-        "projected": 1572
+        "win": 11.8,
+        "podium": 40.6,
+        "projected": 1574
       },
       "usr_alexandre_comeau": {
-        "win": 9.7,
-        "podium": 38.0,
-        "projected": 1571
-      },
-      "usr_etienne": {
-        "win": 6.9,
-        "podium": 23.8,
-        "projected": 1544
+        "win": 9.2,
+        "podium": 37.2,
+        "projected": 1569
       },
       "usr_elrick": {
-        "win": 6.3,
-        "podium": 29.6,
+        "win": 6.8,
+        "podium": 28.1,
+        "projected": 1547
+      },
+      "usr_etienne": {
+        "win": 6.4,
+        "podium": 22.9,
         "projected": 1546
       },
       "usr_simon": {
-        "win": 4.5,
-        "podium": 22.3,
-        "projected": 1548
+        "win": 4.2,
+        "podium": 22.0,
+        "projected": 1550
       },
       "usr_hugo_berube": {
-        "win": 0.1,
-        "podium": 2.9,
-        "projected": 1481
+        "win": 0.2,
+        "podium": 2.8,
+        "projected": 1486
       },
       "usr_jackson_gagnon": {
-        "win": 0.8,
-        "podium": 4.4,
-        "projected": 1482
+        "win": 0.5,
+        "podium": 3.9,
+        "projected": 1480
       },
       "usr_eve": {
-        "win": 1.2,
-        "podium": 4.9,
-        "projected": 1456
+        "win": 1.4,
+        "podium": 7.5,
+        "projected": 1473
       },
       "usr_julien_berube": {
         "win": 0.7,
-        "podium": 3.2,
-        "projected": 1443
-      },
-      "usr_jolyne_brossard": {
-        "win": 0.2,
-        "podium": 1.6,
-        "projected": 1425
-      },
-      "usr_florence": {
-        "win": 0.4,
-        "podium": 2.1,
-        "projected": 1407
-      },
-      "usr_vincent": {
-        "win": 0.3,
-        "podium": 1.5,
-        "projected": 1396
+        "podium": 3.5,
+        "projected": 1449
       },
       "usr_marjolaine_comeau": {
         "win": 0.1,
-        "podium": 0.6,
-        "projected": 1395
+        "podium": 0.9,
+        "projected": 1417
       },
-      "usr_vicky": {
-        "win": 0.7,
-        "podium": 2.1,
-        "projected": 1375
+      "usr_jolyne_brossard": {
+        "win": 0.3,
+        "podium": 1.8,
+        "projected": 1436
+      },
+      "usr_vincent": {
+        "win": 0.3,
+        "podium": 1.1,
+        "projected": 1397
       },
       "usr_louise_trottier": {
-        "win": 0.0,
-        "podium": 0.2,
-        "projected": 1364
+        "win": 0.1,
+        "podium": 0.9,
+        "projected": 1403
+      },
+      "usr_florence": {
+        "win": 0.4,
+        "podium": 1.4,
+        "projected": 1401
+      },
+      "usr_vicky": {
+        "win": 1.0,
+        "podium": 3.2,
+        "projected": 1402
       },
       "usr_maddox_gagnon": {
-        "win": 0.1,
-        "podium": 0.2,
-        "projected": 1275
+        "win": 0.0,
+        "podium": 0.1,
+        "projected": 1289
       }
     },
     "before": {
-      "usr_guillaume_brossard": 30.6,
-      "usr_sylvianne": 26.7,
-      "usr_michel_bry": 12.2,
-      "usr_alexandre_comeau": 7.2,
-      "usr_elrick": 7.7,
-      "usr_etienne": 7.1,
+      "usr_guillaume_brossard": 32.3,
+      "usr_sylvianne": 24.4,
+      "usr_michel_bry": 11.2,
+      "usr_alexandre_comeau": 9.7,
+      "usr_etienne": 6.9,
+      "usr_elrick": 6.3,
       "usr_simon": 4.5,
-      "usr_hugo_berube": 0.2,
-      "usr_jackson_gagnon": 0.7,
-      "usr_eve": 0.9,
-      "usr_julien_berube": 0.8,
-      "usr_jolyne_brossard": 0.1,
+      "usr_hugo_berube": 0.1,
+      "usr_jackson_gagnon": 0.8,
+      "usr_eve": 1.2,
+      "usr_julien_berube": 0.7,
+      "usr_jolyne_brossard": 0.2,
       "usr_florence": 0.4,
-      "usr_vincent": 0.2,
+      "usr_vincent": 0.3,
       "usr_marjolaine_comeau": 0.1,
-      "usr_vicky": 0.6,
-      "usr_louise_trottier": 0.1,
-      "usr_maddox_gagnon": 0.0
+      "usr_vicky": 0.7,
+      "usr_louise_trottier": 0.0,
+      "usr_maddox_gagnon": 0.1
     }
   }
 }

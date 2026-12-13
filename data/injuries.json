@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:52:21Z",
+  "updated": "2026-12-13T04:39:25Z",
   "source": "ESPN",
   "players": [
     {
@@ -9,7 +9,7 @@
       "pos": "F",
       "status": "ir",
       "type": "Lower Body",
-      "returnDate": "2026-12-12",
+      "returnDate": "2026-12-15",
       "noteDate": "2026-12-05",
       "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times."
     },
@@ -36,35 +36,13 @@
       "note": "ir"
     },
     {
-      "id": 8480012,
-      "name": "Elias Pettersson",
-      "team": "VAN",
-      "pos": "F",
-      "status": "ir",
-      "type": "Upper Body",
-      "returnDate": "2026-12-26",
-      "noteDate": "2026-12-07",
-      "note": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday."
-    },
-    {
-      "id": 8486067,
-      "name": "Gavin McKenna",
-      "team": "TOR",
-      "pos": "F",
-      "status": "ir",
-      "type": "Upper Body",
-      "returnDate": "2026-12-12",
-      "noteDate": "2026-12-08",
-      "note": "ir"
-    },
-    {
       "id": 8479345,
       "name": "Jakob Chychrun",
       "team": "WSH",
       "pos": "D",
       "status": "ir",
       "type": "Upper Body",
-      "returnDate": "2026-12-10",
+      "returnDate": "2026-12-15",
       "noteDate": "2026-11-30",
       "note": "Chychrun (upper body) was placed on injured reserve Monday."
     },
@@ -80,15 +58,15 @@
       "note": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1."
     },
     {
-      "id": 8476459,
-      "name": "Mika Zibanejad",
-      "team": "NYR",
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
       "pos": "F",
       "status": "ir",
-      "type": "Personal",
-      "returnDate": "2026-12-11",
-      "noteDate": "2026-12-08",
-      "note": "ir-nr"
+      "type": "Lower Body",
+      "returnDate": "2026-12-19",
+      "noteDate": "2026-12-12",
+      "note": "Kaprizov (lower body) is expected to be unavailable for the next 7-14 days."
     },
     {
       "id": 8479410,
@@ -108,20 +86,9 @@
       "pos": "F",
       "status": "ir",
       "type": "Lower Body",
-      "returnDate": "2027-02-13",
-      "noteDate": "2026-12-09",
-      "note": "MacKinnon (lower body) has begun skating without any gear, Evan Rawal of the Denver Gazette reports Wednesday."
-    },
-    {
-      "id": 8477951,
-      "name": "Nick Schmaltz",
-      "team": "UTA",
-      "pos": "F",
-      "status": "ir",
-      "type": "Lower Body",
-      "returnDate": "2026-12-10",
-      "noteDate": "2026-12-08",
-      "note": "Schmaltz (lower body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News."
+      "returnDate": "2026-12-31",
+      "noteDate": "2026-12-12",
+      "note": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturday."
     },
     {
       "id": 8481604,
@@ -135,25 +102,58 @@
       "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
     },
     {
+      "id": 8484984,
+      "name": "Ivan Demidov",
+      "team": "MTL",
+      "pos": "F",
+      "status": "out",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-14",
+      "noteDate": "2026-12-11",
+      "note": "out"
+    },
+    {
+      "id": 8476434,
+      "name": "John Gibson",
+      "team": "DET",
+      "pos": "G",
+      "status": "out",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-15",
+      "noteDate": "2026-12-12",
+      "note": "Gibson (undisclosed) is not available Saturday versus the Panthers, Ansar Khan of MLive.com reports."
+    },
+    {
       "id": 8476453,
       "name": "Nikita Kucherov",
       "team": "TBL",
       "pos": "F",
       "status": "out",
       "type": "Upper Body",
-      "returnDate": "2026-12-12",
-      "noteDate": "2026-12-09",
-      "note": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times."
+      "returnDate": "2026-12-15",
+      "noteDate": "2026-12-13",
+      "note": "Kucherov (upper body) is not expected to return to the lineup Sunday versus the Blues, Benjamin Pierce of the Lightning's official site reports."
     },
     {
-      "id": 8484984,
-      "name": "Ivan Demidov",
-      "team": "MTL",
+      "id": 8480023,
+      "name": "Robert Thomas",
+      "team": "STL",
+      "pos": "F",
+      "status": "out",
+      "type": "Lower Body",
+      "returnDate": "2026-12-13",
+      "noteDate": "2026-12-12",
+      "note": "Thomas (lower body) will not play in Saturday's road contest against the Stars, per Elise Butler of the Blues' official site."
+    },
+    {
+      "id": 8479314,
+      "name": "Matthew Tkachuk",
+      "team": "FLA",
       "pos": "F",
       "status": "dtd",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-10",
-      "noteDate": "2026-12-09",
+      "type": "Upper Body",
+      "returnDate": "2026-12-14",
+      "noteDate": "2026-12-13",
       "note": "day-to-day"
     },
     {
@@ -163,8 +163,8 @@
       "pos": "F",
       "status": "dtd",
       "type": "Lower Body",
-      "returnDate": "2026-12-11",
-      "noteDate": "2026-12-09",
+      "returnDate": "2026-12-13",
+      "noteDate": "2026-12-12",
       "note": "day-to-day"
     },
     {
@@ -174,20 +174,9 @@
       "pos": "F",
       "status": "dtd",
       "type": "Illness",
-      "returnDate": "2026-12-11",
-      "noteDate": "2026-12-09",
+      "returnDate": "2026-12-14",
+      "noteDate": "2026-12-12",
       "note": "day-to-day"
-    },
-    {
-      "id": 8475809,
-      "name": "Scott Wedgewood",
-      "team": "COL",
-      "pos": "G",
-      "status": "dtd",
-      "type": "Lower Body",
-      "returnDate": "2026-12-12",
-      "noteDate": "2026-12-09",
-      "note": "Head coach Jared Bednar said Wednesday that Wedgewood is considered day-to-day due to a lower-body injury, Evan Rawal of the Denver Gazette reports."
     }
   ]
 }
