@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:00:50Z",
+  "lastUpdated": "2026-12-13T21:30:50Z",
   "gameDay": "2026-12-12",
   "highlights": [
     {
@@ -953,9 +953,9 @@
       "dry": 0
     },
     "8477940": {
-      "last5": 8,
-      "games": 23,
-      "dry": 0
+      "last5": 7,
+      "games": 24,
+      "dry": 1
     },
     "8477946": {
       "last5": 3,
@@ -984,8 +984,8 @@
     },
     "8478401": {
       "last5": 3,
-      "games": 30,
-      "dry": 0
+      "games": 31,
+      "dry": 1
     },
     "8478402": {
       "last5": 10,
@@ -999,7 +999,7 @@
     },
     "8478427": {
       "last5": 8,
-      "games": 31,
+      "games": 32,
       "dry": 0
     },
     "8478445": {
@@ -1028,9 +1028,9 @@
       "dry": 2
     },
     "8479325": {
-      "last5": 5,
-      "games": 25,
-      "dry": 0
+      "last5": 4,
+      "games": 26,
+      "dry": 1
     },
     "8479345": {
       "last5": 3,
@@ -1058,9 +1058,9 @@
       "dry": 0
     },
     "8479987": {
-      "last5": 8,
-      "games": 31,
-      "dry": 0
+      "last5": 7,
+      "games": 32,
+      "dry": 1
     },
     "8480012": {
       "last5": 4,
@@ -1113,8 +1113,8 @@
       "dry": 0
     },
     "8480830": {
-      "last5": 3,
-      "games": 29,
+      "last5": 4,
+      "games": 30,
       "dry": 0
     },
     "8480839": {
@@ -1158,9 +1158,9 @@
       "dry": 0
     },
     "8482093": {
-      "last5": 8,
-      "games": 20,
-      "dry": 0
+      "last5": 5,
+      "games": 21,
+      "dry": 1
     },
     "8482487": {
       "last5": 2,
@@ -1395,94 +1395,94 @@
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 30.9,
+        "win": 31.1,
         "podium": 65.4,
-        "projected": 1612
+        "projected": 1609
       },
       "usr_sylvianne": {
-        "win": 25.7,
-        "podium": 59.3,
-        "projected": 1601
+        "win": 26.4,
+        "podium": 58.3,
+        "projected": 1598
       },
       "usr_michel_bry": {
-        "win": 11.2,
+        "win": 10.6,
         "podium": 38.9,
         "projected": 1569
       },
       "usr_alexandre_comeau": {
-        "win": 8.4,
-        "podium": 35.9,
-        "projected": 1562
+        "win": 8.2,
+        "podium": 36.5,
+        "projected": 1563
       },
       "usr_elrick": {
-        "win": 8.4,
-        "podium": 32.4,
-        "projected": 1551
+        "win": 7.5,
+        "podium": 30.7,
+        "projected": 1548
       },
       "usr_etienne": {
-        "win": 6.3,
-        "podium": 23.1,
+        "win": 6.8,
+        "podium": 23.8,
         "projected": 1540
       },
       "usr_simon": {
-        "win": 4.9,
-        "podium": 24.2,
-        "projected": 1550
+        "win": 4.3,
+        "podium": 23.5,
+        "projected": 1548
       },
       "usr_hugo_berube": {
-        "win": 0.1,
-        "podium": 2.1,
-        "projected": 1478
+        "win": 0.2,
+        "podium": 2.4,
+        "projected": 1480
       },
       "usr_jackson_gagnon": {
-        "win": 0.5,
-        "podium": 3.5,
-        "projected": 1472
+        "win": 0.4,
+        "podium": 3.4,
+        "projected": 1475
       },
       "usr_eve": {
-        "win": 1.7,
-        "podium": 6.3,
-        "projected": 1468
+        "win": 1.5,
+        "podium": 6.7,
+        "projected": 1473
       },
       "usr_jolyne_brossard": {
         "win": 0.3,
-        "podium": 2.3,
-        "projected": 1435
+        "podium": 2.7,
+        "projected": 1442
       },
       "usr_julien_berube": {
-        "win": 0.4,
-        "podium": 2.3,
-        "projected": 1436
+        "win": 0.7,
+        "podium": 2.8,
+        "projected": 1439
       },
       "usr_marjolaine_comeau": {
-        "win": 0.1,
-        "podium": 0.4,
-        "projected": 1408
+        "win": 0.2,
+        "podium": 0.6,
+        "projected": 1413
       },
       "usr_vincent": {
-        "win": 0.2,
-        "podium": 1.6,
-        "projected": 1397
+        "win": 0.3,
+        "podium": 1.4,
+        "projected": 1398
       },
       "usr_louise_trottier": {
-        "win": 0.0,
-        "podium": 0.7,
-        "projected": 1391
-      },
-      "usr_florence": {
         "win": 0.1,
         "podium": 0.8,
+        "projected": 1396
+      },
+      "usr_florence": {
+        "win": 0.2,
+        "podium": 1.3,
         "projected": 1394
       },
       "usr_vicky": {
-        "win": 0.9,
-        "podium": 3.0,
-        "projected": 1394
+        "win": 1.2,
+        "podium": 3.2,
+        "projected": 1398
       },
       "usr_maddox_gagnon": {
         "win": 0.0,
-        "podium": 0.2,
-        "projected": 1273
+        "podium": 0.1,
+        "projected": 1279
       }
     },
     "before": {
