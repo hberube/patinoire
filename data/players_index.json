@@ -119,10 +119,24 @@
     "points": 38
   },
   {
+    "id": 8474564,
+    "name": "Steven Stamkos",
+    "pos": "F",
+    "team": "NSH",
+    "points": 38
+  },
+  {
     "id": 8479318,
     "name": "Auston Matthews",
     "pos": "F",
     "team": "TOR",
+    "points": 37
+  },
+  {
+    "id": 8476887,
+    "name": "Filip Forsberg",
+    "pos": "F",
+    "team": "NSH",
     "points": 37
   },
   {
@@ -154,24 +168,10 @@
     "points": 36
   },
   {
-    "id": 8476887,
-    "name": "Filip Forsberg",
-    "pos": "F",
-    "team": "NSH",
-    "points": 36
-  },
-  {
     "id": 8483431,
     "name": "Logan Cooley",
     "pos": "F",
     "team": "UTA",
-    "points": 36
-  },
-  {
-    "id": 8474564,
-    "name": "Steven Stamkos",
-    "pos": "F",
-    "team": "NSH",
     "points": 36
   },
   {
@@ -224,6 +224,13 @@
     "points": 33
   },
   {
+    "id": 8478550,
+    "name": "Artemi Panarin",
+    "pos": "F",
+    "team": "LAK",
+    "points": 33
+  },
+  {
     "id": 8477956,
     "name": "David Pastrnak",
     "pos": "F",
@@ -250,13 +257,6 @@
     "pos": "F",
     "team": "NSH",
     "points": 33
-  },
-  {
-    "id": 8478550,
-    "name": "Artemi Panarin",
-    "pos": "F",
-    "team": "LAK",
-    "points": 32
   },
   {
     "id": 8483457,
@@ -301,6 +301,13 @@
     "points": 31
   },
   {
+    "id": 8484873,
+    "name": "Cole Hutson",
+    "pos": "D",
+    "team": "WSH",
+    "points": 31
+  },
+  {
     "id": 8482809,
     "name": "Jackson Blake",
     "pos": "F",
@@ -340,13 +347,6 @@
     "name": "Arseny Gritsyuk",
     "pos": "F",
     "team": "NJD",
-    "points": 30
-  },
-  {
-    "id": 8484873,
-    "name": "Cole Hutson",
-    "pos": "D",
-    "team": "WSH",
     "points": 30
   },
   {
@@ -432,6 +432,13 @@
     "pos": "F",
     "team": "VGK",
     "points": 29
+  },
+  {
+    "id": 8482155,
+    "name": "Alex Laferriere",
+    "pos": "F",
+    "team": "LAK",
+    "points": 28
   },
   {
     "id": 8484186,
@@ -525,13 +532,6 @@
     "points": 27
   },
   {
-    "id": 8482155,
-    "name": "Alex Laferriere",
-    "pos": "F",
-    "team": "LAK",
-    "points": 26
-  },
-  {
     "id": 8480830,
     "name": "Andrei Svechnikov",
     "pos": "F",
@@ -616,6 +616,13 @@
     "points": 25
   },
   {
+    "id": 8478440,
+    "name": "Dylan Strome",
+    "pos": "F",
+    "team": "WSH",
+    "points": 25
+  },
+  {
     "id": 8480014,
     "name": "Gabriel Vilardi",
     "pos": "F",
@@ -651,6 +658,13 @@
     "points": 25
   },
   {
+    "id": 8477960,
+    "name": "Adrian Kempe",
+    "pos": "F",
+    "team": "LAK",
+    "points": 24
+  },
+  {
     "id": 8478038,
     "name": "Devon Toews",
     "pos": "D",
@@ -672,10 +686,10 @@
     "points": 24
   },
   {
-    "id": 8478440,
-    "name": "Dylan Strome",
+    "id": 8480012,
+    "name": "Elias Pettersson",
     "pos": "F",
-    "team": "WSH",
+    "team": "VAN",
     "points": 24
   },
   {
@@ -763,13 +777,6 @@
     "points": 23
   },
   {
-    "id": 8480012,
-    "name": "Elias Pettersson",
-    "pos": "F",
-    "team": "VAN",
-    "points": 23
-  },
-  {
     "id": 8483476,
     "name": "Jonathan Lekkerimaki",
     "pos": "F",
@@ -817,13 +824,6 @@
     "pos": "F",
     "team": "VGK",
     "points": 23
-  },
-  {
-    "id": 8477960,
-    "name": "Adrian Kempe",
-    "pos": "F",
-    "team": "LAK",
-    "points": 22
   },
   {
     "id": 8479337,
@@ -952,6 +952,13 @@
     "points": 21
   },
   {
+    "id": 8474586,
+    "name": "Jordan Eberle",
+    "pos": "F",
+    "team": "SEA",
+    "points": 21
+  },
+  {
     "id": 8482679,
     "name": "Matt Coronato",
     "pos": "F",
@@ -1026,13 +1033,6 @@
     "name": "Joel Hofer",
     "pos": "G",
     "team": "STL",
-    "points": 20
-  },
-  {
-    "id": 8474586,
-    "name": "Jordan Eberle",
-    "pos": "F",
-    "team": "SEA",
     "points": 20
   },
   {
@@ -1253,6 +1253,13 @@
     "points": 18
   },
   {
+    "id": 8480313,
+    "name": "Logan Thompson",
+    "pos": "G",
+    "team": "WSH",
+    "points": 18
+  },
+  {
     "id": 8478406,
     "name": "Mackenzie Blackwood",
     "pos": "G",
@@ -1292,6 +1299,13 @@
     "name": "Tyson Foerster",
     "pos": "F",
     "team": "PHI",
+    "points": 18
+  },
+  {
+    "id": 8478407,
+    "name": "Vince Dunn",
+    "pos": "D",
+    "team": "SEA",
     "points": 18
   },
   {
@@ -1348,6 +1362,13 @@
     "name": "Kirill Marchenko",
     "pos": "F",
     "team": "TOR",
+    "points": 17
+  },
+  {
+    "id": 8482079,
+    "name": "Marco Rossi",
+    "pos": "F",
+    "team": "VAN",
     "points": 17
   },
   {
@@ -1421,13 +1442,6 @@
     "points": 17
   },
   {
-    "id": 8478407,
-    "name": "Vince Dunn",
-    "pos": "D",
-    "team": "SEA",
-    "points": 17
-  },
-  {
     "id": 8481656,
     "name": "Aliaksei Protas",
     "pos": "F",
@@ -1491,6 +1505,13 @@
     "points": 16
   },
   {
+    "id": 8484999,
+    "name": "Ilya Protas",
+    "pos": "F",
+    "team": "WSH",
+    "points": 16
+  },
+  {
     "id": 8475768,
     "name": "Jaden Schwartz",
     "pos": "F",
@@ -1505,15 +1526,15 @@
     "points": 16
   },
   {
-    "id": 8483499,
-    "name": "Liam Ohgren",
-    "pos": "F",
-    "team": "VAN",
+    "id": 8477424,
+    "name": "Juuse Saros",
+    "pos": "G",
+    "team": "NSH",
     "points": 16
   },
   {
-    "id": 8482079,
-    "name": "Marco Rossi",
+    "id": 8483499,
+    "name": "Liam Ohgren",
     "pos": "F",
     "team": "VAN",
     "points": 16
@@ -1638,13 +1659,6 @@
     "points": 15
   },
   {
-    "id": 8484999,
-    "name": "Ilya Protas",
-    "pos": "F",
-    "team": "WSH",
-    "points": 15
-  },
-  {
     "id": 8484170,
     "name": "Jacob Fowler",
     "pos": "G",
@@ -1680,13 +1694,6 @@
     "points": 15
   },
   {
-    "id": 8477424,
-    "name": "Juuse Saros",
-    "pos": "G",
-    "team": "NSH",
-    "points": 15
-  },
-  {
     "id": 8481527,
     "name": "Kaedan Korczak",
     "pos": "D",
@@ -1701,10 +1708,10 @@
     "points": 15
   },
   {
-    "id": 8480313,
-    "name": "Logan Thompson",
-    "pos": "G",
-    "team": "WSH",
+    "id": 8482145,
+    "name": "Mavrik Bourque",
+    "pos": "F",
+    "team": "NSH",
     "points": 15
   },
   {
@@ -1754,6 +1761,13 @@
     "name": "Adam Lowry",
     "pos": "F",
     "team": "WPG",
+    "points": 14
+  },
+  {
+    "id": 8482482,
+    "name": "Adam Wilsby",
+    "pos": "D",
+    "team": "NSH",
     "points": 14
   },
   {
@@ -1834,10 +1848,10 @@
     "points": 14
   },
   {
-    "id": 8482145,
-    "name": "Mavrik Bourque",
+    "id": 8484241,
+    "name": "Matthew Wood",
     "pos": "F",
-    "team": "NSH",
+    "team": "SEA",
     "points": 14
   },
   {
@@ -1995,17 +2009,17 @@
     "points": 13
   },
   {
+    "id": 8481024,
+    "name": "Linus Karlsson",
+    "pos": "F",
+    "team": "VAN",
+    "points": 13
+  },
+  {
     "id": 8481028,
     "name": "Martin Pospisil",
     "pos": "F",
     "team": "CGY",
-    "points": 13
-  },
-  {
-    "id": 8484241,
-    "name": "Matthew Wood",
-    "pos": "F",
-    "team": "SEA",
     "points": 13
   },
   {
@@ -2044,6 +2058,13 @@
     "points": 13
   },
   {
+    "id": 8476880,
+    "name": "Tom Wilson",
+    "pos": "F",
+    "team": "WSH",
+    "points": 13
+  },
+  {
     "id": 8475794,
     "name": "Tyler Seguin",
     "pos": "F",
@@ -2056,13 +2077,6 @@
     "pos": "D",
     "team": "CGY",
     "points": 13
-  },
-  {
-    "id": 8482482,
-    "name": "Adam Wilsby",
-    "pos": "D",
-    "team": "NSH",
-    "points": 12
   },
   {
     "id": 8477505,
@@ -2156,13 +2170,6 @@
     "points": 12
   },
   {
-    "id": 8481024,
-    "name": "Linus Karlsson",
-    "pos": "F",
-    "team": "VAN",
-    "points": 12
-  },
-  {
     "id": 8474150,
     "name": "Mikael Backlund",
     "pos": "F",
@@ -2205,17 +2212,17 @@
     "points": 12
   },
   {
+    "id": 8482751,
+    "name": "Ryan Winterton",
+    "pos": "F",
+    "team": "SEA",
+    "points": 12
+  },
+  {
     "id": 8484859,
     "name": "Stian Solberg",
     "pos": "D",
     "team": "ANA",
-    "points": 12
-  },
-  {
-    "id": 8476880,
-    "name": "Tom Wilson",
-    "pos": "F",
-    "team": "WSH",
     "points": 12
   },
   {
@@ -2231,6 +2238,13 @@
     "pos": "G",
     "team": "BUF",
     "points": 12
+  },
+  {
+    "id": 8477021,
+    "name": "Alexander Kerfoot",
+    "pos": "F",
+    "team": "NSH",
+    "points": 11
   },
   {
     "id": 8477407,
@@ -2436,13 +2450,6 @@
     "points": 11
   },
   {
-    "id": 8482751,
-    "name": "Ryan Winterton",
-    "pos": "F",
-    "team": "SEA",
-    "points": 11
-  },
-  {
     "id": 8482858,
     "name": "Ryker Evans",
     "pos": "D",
@@ -2534,17 +2541,17 @@
     "points": 10
   },
   {
-    "id": 8477021,
-    "name": "Alexander Kerfoot",
-    "pos": "F",
-    "team": "NSH",
-    "points": 10
-  },
-  {
     "id": 8477511,
     "name": "Anthony Mantha",
     "pos": "F",
     "team": "NJD",
+    "points": 10
+  },
+  {
+    "id": 8482259,
+    "name": "Bobby McMann",
+    "pos": "F",
+    "team": "SEA",
     "points": 10
   },
   {
@@ -2594,6 +2601,13 @@
     "name": "Eetu Luostarinen",
     "pos": "F",
     "team": "FLA",
+    "points": 10
+  },
+  {
+    "id": 8476467,
+    "name": "Jamie Oleksiak",
+    "pos": "D",
+    "team": "VAN",
     "points": 10
   },
   {
@@ -2709,6 +2723,13 @@
     "points": 10
   },
   {
+    "id": 8483524,
+    "name": "Shane Wright",
+    "pos": "F",
+    "team": "NSH",
+    "points": 10
+  },
+  {
     "id": 8481519,
     "name": "Spencer Knight",
     "pos": "G",
@@ -2769,13 +2790,6 @@
     "name": "Blake Lizotte",
     "pos": "F",
     "team": "PIT",
-    "points": 9
-  },
-  {
-    "id": 8482259,
-    "name": "Bobby McMann",
-    "pos": "F",
-    "team": "SEA",
     "points": 9
   },
   {
@@ -2870,13 +2884,6 @@
     "points": 9
   },
   {
-    "id": 8476467,
-    "name": "Jamie Oleksiak",
-    "pos": "D",
-    "team": "VAN",
-    "points": 9
-  },
-  {
     "id": 8481593,
     "name": "Jayden Struble",
     "pos": "D",
@@ -2968,13 +2975,6 @@
     "points": 9
   },
   {
-    "id": 8483524,
-    "name": "Shane Wright",
-    "pos": "F",
-    "team": "NSH",
-    "points": 9
-  },
-  {
     "id": 8479973,
     "name": "Stuart Skinner",
     "pos": "G",
@@ -3056,6 +3056,13 @@
     "name": "Devin Cooley",
     "pos": "G",
     "team": "CGY",
+    "points": 8
+  },
+  {
+    "id": 8482055,
+    "name": "Drew O'Connor",
+    "pos": "F",
+    "team": "VAN",
     "points": 8
   },
   {
@@ -3367,13 +3374,6 @@
     "points": 7
   },
   {
-    "id": 8482055,
-    "name": "Drew O'Connor",
-    "pos": "F",
-    "team": "VAN",
-    "points": 7
-  },
-  {
     "id": 8481692,
     "name": "Dustin Wolf",
     "pos": "G",
@@ -3511,6 +3511,13 @@
     "name": "Nick Robertson",
     "pos": "F",
     "team": "PIT",
+    "points": 7
+  },
+  {
+    "id": 8479980,
+    "name": "Nicolas Hague",
+    "pos": "D",
+    "team": "NSH",
     "points": 7
   },
   {
@@ -3731,17 +3738,17 @@
     "points": 6
   },
   {
+    "id": 8479998,
+    "name": "Mikey Anderson",
+    "pos": "D",
+    "team": "LAK",
+    "points": 6
+  },
+  {
     "id": 8475343,
     "name": "Nic Dowd",
     "pos": "F",
     "team": "VGK",
-    "points": 6
-  },
-  {
-    "id": 8479980,
-    "name": "Nicolas Hague",
-    "pos": "D",
-    "team": "NSH",
     "points": 6
   },
   {
@@ -3927,6 +3934,13 @@
     "points": 5
   },
   {
+    "id": 8483678,
+    "name": "Elias Pettersson",
+    "pos": "D",
+    "team": "VAN",
+    "points": 5
+  },
+  {
     "id": 8483510,
     "name": "Elias Salomonsson",
     "pos": "D",
@@ -4050,13 +4064,6 @@
     "name": "Mike Matheson",
     "pos": "D",
     "team": "MTL",
-    "points": 5
-  },
-  {
-    "id": 8479998,
-    "name": "Mikey Anderson",
-    "pos": "D",
-    "team": "LAK",
     "points": 5
   },
   {
@@ -4186,13 +4193,6 @@
     "points": 4
   },
   {
-    "id": 8483678,
-    "name": "Elias Pettersson",
-    "pos": "D",
-    "team": "VAN",
-    "points": 4
-  },
-  {
     "id": 8482807,
     "name": "Ethan Del Mastro",
     "pos": "D",
@@ -4225,6 +4225,13 @@
     "name": "Ivan Miroshnichenko",
     "pos": "F",
     "team": "WSH",
+    "points": 4
+  },
+  {
+    "id": 8483442,
+    "name": "Jagger Firkus",
+    "pos": "F",
+    "team": "SEA",
     "points": 4
   },
   {
@@ -4393,6 +4400,13 @@
     "name": "Troy Terry",
     "pos": "F",
     "team": "ANA",
+    "points": 4
+  },
+  {
+    "id": 8484406,
+    "name": "Ty Mueller",
+    "pos": "F",
+    "team": "VAN",
     "points": 4
   },
   {
@@ -4610,13 +4624,6 @@
     "name": "Jacob Quillan",
     "pos": "F",
     "team": "VAN",
-    "points": 3
-  },
-  {
-    "id": 8483442,
-    "name": "Jagger Firkus",
-    "pos": "F",
-    "team": "SEA",
     "points": 3
   },
   {
@@ -4942,6 +4949,13 @@
     "points": 2
   },
   {
+    "id": 8480947,
+    "name": "Kevin Lankinen",
+    "pos": "G",
+    "team": "VAN",
+    "points": 2
+  },
+  {
     "id": 8481806,
     "name": "Louis Crevier",
     "pos": "D",
@@ -5044,13 +5058,6 @@
     "name": "Ty Emberson",
     "pos": "D",
     "team": "EDM",
-    "points": 2
-  },
-  {
-    "id": 8484406,
-    "name": "Ty Mueller",
-    "pos": "F",
-    "team": "VAN",
     "points": 2
   },
   {
@@ -5348,13 +5355,6 @@
     "points": 1
   },
   {
-    "id": 8480947,
-    "name": "Kevin Lankinen",
-    "pos": "G",
-    "team": "VAN",
-    "points": 1
-  },
-  {
     "id": 8477070,
     "name": "Liam O'Brien",
     "pos": "F",
@@ -5436,6 +5436,13 @@
     "name": "Radko Gudas",
     "pos": "D",
     "team": "FLA",
+    "points": 1
+  },
+  {
+    "id": 8480873,
+    "name": "Rasmus Sandin",
+    "pos": "D",
+    "team": "WSH",
     "points": 1
   },
   {
@@ -6055,6 +6062,13 @@
     "points": 0
   },
   {
+    "id": 8484497,
+    "name": "Maros Jedlicka",
+    "pos": "F",
+    "team": "COL",
+    "points": 0
+  },
+  {
     "id": 8482160,
     "name": "Martin Chromiak",
     "pos": "F",
@@ -6164,13 +6178,6 @@
     "name": "Quinn Finley",
     "pos": "F",
     "team": "NYI",
-    "points": 0
-  },
-  {
-    "id": 8480873,
-    "name": "Rasmus Sandin",
-    "pos": "D",
-    "team": "WSH",
     "points": 0
   },
   {

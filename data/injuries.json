@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:39:25Z",
+  "updated": "2026-12-13T17:30:53Z",
   "source": "ESPN",
   "players": [
     {
@@ -102,28 +102,6 @@
       "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
     },
     {
-      "id": 8484984,
-      "name": "Ivan Demidov",
-      "team": "MTL",
-      "pos": "F",
-      "status": "out",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-14",
-      "noteDate": "2026-12-11",
-      "note": "out"
-    },
-    {
-      "id": 8476434,
-      "name": "John Gibson",
-      "team": "DET",
-      "pos": "G",
-      "status": "out",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-15",
-      "noteDate": "2026-12-12",
-      "note": "Gibson (undisclosed) is not available Saturday versus the Panthers, Ansar Khan of MLive.com reports."
-    },
-    {
       "id": 8476453,
       "name": "Nikita Kucherov",
       "team": "TBL",
@@ -135,15 +113,37 @@
       "note": "Kucherov (upper body) is not expected to return to the lineup Sunday versus the Blues, Benjamin Pierce of the Lightning's official site reports."
     },
     {
-      "id": 8480023,
-      "name": "Robert Thomas",
-      "team": "STL",
+      "id": 8475754,
+      "name": "Brock Nelson",
+      "team": "COL",
       "pos": "F",
-      "status": "out",
-      "type": "Lower Body",
-      "returnDate": "2026-12-13",
-      "noteDate": "2026-12-12",
-      "note": "Thomas (lower body) will not play in Saturday's road contest against the Stars, per Elise Butler of the Blues' official site."
+      "status": "dtd",
+      "type": "Upper Body",
+      "returnDate": "2026-12-14",
+      "noteDate": "2026-12-13",
+      "note": "day-to-day"
+    },
+    {
+      "id": 8484984,
+      "name": "Ivan Demidov",
+      "team": "MTL",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-14",
+      "noteDate": "2026-12-13",
+      "note": "day-to-day"
+    },
+    {
+      "id": 8476434,
+      "name": "John Gibson",
+      "team": "DET",
+      "pos": "G",
+      "status": "dtd",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-15",
+      "noteDate": "2026-12-13",
+      "note": "day-to-day"
     },
     {
       "id": 8479314,
@@ -157,17 +157,6 @@
       "note": "day-to-day"
     },
     {
-      "id": 8477940,
-      "name": "Nikolaj Ehlers",
-      "team": "CAR",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Lower Body",
-      "returnDate": "2026-12-13",
-      "noteDate": "2026-12-12",
-      "note": "day-to-day"
-    },
-    {
       "id": 8485406,
       "name": "Porter Martone",
       "team": "PHI",
@@ -176,6 +165,17 @@
       "type": "Illness",
       "returnDate": "2026-12-14",
       "noteDate": "2026-12-12",
+      "note": "day-to-day"
+    },
+    {
+      "id": 8480023,
+      "name": "Robert Thomas",
+      "team": "STL",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Lower Body",
+      "returnDate": "2026-12-13",
+      "noteDate": "2026-12-13",
       "note": "day-to-day"
     }
   ]
