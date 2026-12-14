@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-11-29",
-      "category": "bingo",
-      "format": "breaking",
-      "subject": {
-        "kind": "team",
-        "id": "usr_eve"
-      },
-      "fr": {
-        "headline": "ÈVE MCDAVID-DEMIDOV-BÉRUBÉ GAGNE LE BINGO",
-        "ticker": "4 LIGNES SANS DEMIDOV NI MCDAVID · LE BÉRUBÉ A TOUT PORTÉ"
-      }
-    },
-    {
       "gameDay": "2026-11-30",
       "category": "participant",
       "format": "classic",
@@ -136,6 +123,19 @@
       "fr": {
         "no": "NYLANDER, 6 MATCHS À SEC : SA PHOTO EST SUR LES BERLINGOTS DE LAIT",
         "yes": "BRADY TKACHUK : 2 BUTS, 1 PASSE DE SON FRÈRE. SOUPER DE NOËL RÉGLÉ"
+      }
+    },
+    {
+      "gameDay": "2026-12-13",
+      "category": "injury",
+      "format": "classic",
+      "subject": {
+        "kind": "team",
+        "id": "usr_vincent"
+      },
+      "fr": {
+        "top": "KAPRIZOV BLESSÉ. SEUL PROPRIO : VINCENT",
+        "bottom": "LE BILLET DE 6/49 GAGNANT A PASSÉ DANS LA LAVEUSE. SÉCHAGE : LE 19"
       }
     }
   ]
