@@ -1,267 +1,71 @@
 {
-  "lastUpdated": "2026-12-14T04:30:52Z",
-  "gameDay": "2026-12-12",
+  "lastUpdated": "2026-12-14T08:30:52Z",
+  "gameDay": "2026-12-13",
   "highlights": [
     {
-      "playerId": 8481540,
-      "name": "Cole Caufield",
-      "team": "MTL",
-      "opp": "CBJ",
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "opp": "TOR",
       "period": 1,
-      "time": "05:37",
-      "strength": "pp",
-      "assists": [
-        "N. Suzuki",
-        "L. Hutson"
-      ],
-      "poolAssists": [
-        "N. Suzuki",
-        "L. Hutson"
-      ],
-      "scorerOwned": true,
-      "owners": 14,
-      "ownerIds": [
-        "usr_eve",
-        "usr_alexandre_comeau",
-        "usr_hugo_berube",
-        "usr_simon",
-        "usr_sylvianne",
-        "usr_florence",
-        "usr_julien_berube",
-        "usr_louise_trottier",
-        "usr_jolyne_brossard",
-        "usr_jackson_gagnon",
-        "usr_maddox_gagnon",
-        "usr_michel_bry",
-        "usr_marjolaine_comeau",
-        "usr_vincent"
-      ],
-      "clipEn": "https://nhl.com/video/mtl-cbj-caufield-scores-ppg-against-cam-talbot-6409622376112",
-      "clipFr": "https://nhl.com/fr/video/mtl-cbj-caufield-marque-un-but-en-a-n-contre-cam-talbot-6409623249112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8481540.png"
-    },
-    {
-      "playerId": 8483515,
-      "name": "Juraj Slafkovský",
-      "team": "MTL",
-      "opp": "CBJ",
-      "period": 1,
-      "time": "11:01",
-      "strength": "ev",
-      "assists": [
-        "L. Hutson",
-        "N. Suzuki"
-      ],
-      "poolAssists": [
-        "L. Hutson",
-        "N. Suzuki"
-      ],
-      "scorerOwned": true,
-      "owners": 12,
-      "ownerIds": [
-        "usr_eve",
-        "usr_alexandre_comeau",
-        "usr_hugo_berube",
-        "usr_florence",
-        "usr_julien_berube",
-        "usr_louise_trottier",
-        "usr_jackson_gagnon",
-        "usr_maddox_gagnon",
-        "usr_michel_bry",
-        "usr_marjolaine_comeau",
-        "usr_vicky",
-        "usr_vincent"
-      ],
-      "clipEn": "https://nhl.com/video/mtl-cbj-slafkovsky-scores-goal-against-cam-talbot-6409622684112",
-      "clipFr": "https://nhl.com/fr/video/mtl-cbj-slafkovsky-marque-un-but-contre-cam-talbot-6409623287112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483515.png"
-    },
-    {
-      "playerId": 8481559,
-      "name": "Jack Hughes",
-      "team": "NJD",
-      "opp": "BOS",
-      "period": 2,
-      "time": "04:59",
+      "time": "19:34",
       "strength": "ev",
       "assists": [],
       "poolAssists": [],
       "scorerOwned": true,
-      "owners": 10,
+      "owners": 6,
       "ownerIds": [
         "usr_alexandre_comeau",
         "usr_hugo_berube",
-        "usr_simon",
-        "usr_etienne",
-        "usr_florence",
-        "usr_julien_berube",
-        "usr_jackson_gagnon",
+        "usr_sylvianne",
         "usr_guillaume_brossard",
         "usr_michel_bry",
-        "usr_marjolaine_comeau"
-      ],
-      "clipEn": "https://nhl.com/video/njd-bos-hughes-scores-goal-against-jeremy-swayman-6409624692112",
-      "clipFr": "https://nhl.com/fr/video/njd-bos-hughes-marque-un-but-contre-jeremy-swayman-6409626048112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481559.png"
-    },
-    {
-      "playerId": 8478420,
-      "name": "Mikko Rantanen",
-      "team": "DAL",
-      "opp": "STL",
-      "period": 3,
-      "time": "07:58",
-      "strength": "ev",
-      "assists": [
-        "E. Lindell"
-      ],
-      "poolAssists": [],
-      "scorerOwned": true,
-      "owners": 10,
-      "ownerIds": [
-        "usr_eve",
-        "usr_alexandre_comeau",
-        "usr_hugo_berube",
-        "usr_simon",
-        "usr_sylvianne",
-        "usr_etienne",
-        "usr_florence",
-        "usr_julien_berube",
-        "usr_jackson_gagnon",
-        "usr_vicky"
-      ],
-      "clipEn": "https://nhl.com/video/stl-dal-rantanen-scores-goal-against-joel-hofer-6409642510112",
-      "clipFr": "https://nhl.com/fr/video/stl-dal-rantanen-marque-un-but-contre-joel-hofer-6409641556112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8478420.png"
-    },
-    {
-      "playerId": 8471675,
-      "name": "Sidney Crosby",
-      "team": "PIT",
-      "opp": "TBL",
-      "period": 2,
-      "time": "14:23",
-      "strength": "pp",
-      "assists": [
-        "B. Rust",
-        "E. Karlsson"
-      ],
-      "poolAssists": [
-        "E. Karlsson"
-      ],
-      "scorerOwned": true,
-      "owners": 7,
-      "ownerIds": [
-        "usr_simon",
-        "usr_etienne",
-        "usr_julien_berube",
-        "usr_maddox_gagnon",
-        "usr_marjolaine_comeau",
-        "usr_elrick",
         "usr_vincent"
       ],
-      "clipEn": "https://nhl.com/video/sidney-crosby-with-a-powerplay-goal-vs-tampa-bay-lightning-6409631708112",
-      "clipFr": "https://nhl.com/fr/video/sidney-crosby-with-a-powerplay-goal-vs-le-lightning-de-tampa-bay-6409631311112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471675.png"
+      "clipEn": "https://nhl.com/video/ana-tor-carlsson-scores-goal-against-sergei-bobrovsky-6409666813112",
+      "clipFr": "https://nhl.com/fr/video/ana-tor-carlsson-marque-un-but-contre-sergei-bobrovsky-6409665129112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484153.png"
     },
     {
-      "playerId": 8475913,
-      "name": "Mark Stone",
-      "team": "VGK",
+      "playerId": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
       "opp": "TOR",
-      "period": 2,
-      "time": "17:28",
-      "strength": "pp",
-      "assists": [
-        "J. Eichel",
-        "T. Hertl"
-      ],
-      "poolAssists": [],
-      "scorerOwned": true,
-      "owners": 7,
-      "ownerIds": [
-        "usr_eve",
-        "usr_hugo_berube",
-        "usr_etienne",
-        "usr_florence",
-        "usr_louise_trottier",
-        "usr_michel_bry",
-        "usr_marjolaine_comeau"
-      ],
-      "clipEn": "https://nhl.com/video/vgk-tor-stone-scores-goal-against-anthony-stolarz-6409637694112",
-      "clipFr": "https://nhl.com/fr/video/vgk-tor-stone-marque-un-but-contre-anthony-stolarz-6409637128112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8475913.png"
-    },
-    {
-      "playerId": 8477933,
-      "name": "Sam Reinhart",
-      "team": "FLA",
-      "opp": "DET",
-      "period": 1,
-      "time": "10:12",
+      "period": 3,
+      "time": "13:51",
       "strength": "ev",
       "assists": [
-        "A. Barkov",
-        "G. Forsling"
+        "J. LaCombe",
+        "C. Gauthier"
       ],
       "poolAssists": [
-        "A. Barkov"
-      ],
-      "scorerOwned": true,
-      "owners": 7,
-      "ownerIds": [
-        "usr_simon",
-        "usr_etienne",
-        "usr_florence",
-        "usr_julien_berube",
-        "usr_jolyne_brossard",
-        "usr_jackson_gagnon",
-        "usr_elrick"
-      ],
-      "clipEn": "https://nhl.com/video/fla-det-reinhart-scores-goal-against-daniil-tarasov-6409635457112",
-      "clipFr": "https://nhl.com/fr/video/fla-det-reinhart-marque-un-but-contre-daniil-tarasov-6409634774112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477933.png"
-    },
-    {
-      "playerId": 8479325,
-      "name": "Charlie McAvoy",
-      "team": "BOS",
-      "opp": "NJD",
-      "period": 1,
-      "time": "07:19",
-      "strength": "pp",
-      "assists": [
-        "M. Geekie",
-        "J. Peterka"
-      ],
-      "poolAssists": [
-        "M. Geekie"
+        "C. Gauthier"
       ],
       "scorerOwned": true,
       "owners": 6,
       "ownerIds": [
-        "usr_eve",
+        "usr_alexandre_comeau",
         "usr_hugo_berube",
-        "usr_louise_trottier",
-        "usr_marjolaine_comeau",
-        "usr_vicky",
+        "usr_sylvianne",
+        "usr_guillaume_brossard",
+        "usr_michel_bry",
         "usr_vincent"
       ],
-      "clipEn": "https://nhl.com/video/njd-bos-mcavoy-scores-ppg-against-connor-hellebuyck-6409623927112",
-      "clipFr": "https://nhl.com/fr/video/njd-bos-mcavoy-marque-un-but-en-a-n-contre-connor-hellebuyck-6409623171112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479325.png"
+      "clipEn": "https://nhl.com/video/ana-tor-carlsson-scores-goal-against-sergei-bobrovsky-6409669153112",
+      "clipFr": "https://nhl.com/fr/video/ana-tor-carlsson-marque-un-but-contre-sergei-bobrovsky-6409668253112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484153.png"
     },
     {
       "playerId": 8483445,
       "name": "Cutter Gauthier",
       "team": "ANA",
-      "opp": "BUF",
-      "period": 1,
-      "time": "14:14",
-      "strength": "ev",
+      "opp": "TOR",
+      "period": 2,
+      "time": "18:26",
+      "strength": "pp",
       "assists": [
         "L. Carlsson",
-        "S. Solberg"
+        "J. LaCombe"
       ],
       "poolAssists": [
         "L. Carlsson"
@@ -275,575 +79,191 @@
         "usr_vicky",
         "usr_elrick"
       ],
-      "clipEn": "https://nhl.com/video/ana-buf-gauthier-scores-goal-against-ukko-pekka-luukkonen-6409635961112",
-      "clipFr": "https://nhl.com/fr/video/ana-buf-gauthier-marque-un-but-contre-ukko-pekka-luukkonen-6409634795112",
+      "clipEn": "https://nhl.com/video/ana-tor-gauthier-scores-ppg-against-sergei-bobrovsky-6409667529112",
+      "clipFr": "https://nhl.com/fr/video/ana-tor-gauthier-marque-un-but-en-a-n-contre-sergei-bobrovsky-6409668501112",
       "thumb": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8483445.png"
     },
     {
-      "playerId": 8477939,
-      "name": "William Nylander",
-      "team": "TOR",
-      "opp": "VGK",
-      "period": 2,
-      "time": "06:46",
-      "strength": "ev",
-      "assists": [
-        "J. Tavares",
-        "N. Paul"
-      ],
-      "poolAssists": [
-        "J. Tavares"
-      ],
-      "scorerOwned": true,
-      "owners": 5,
-      "ownerIds": [
-        "usr_louise_trottier",
-        "usr_guillaume_brossard",
-        "usr_michel_bry",
-        "usr_elrick",
-        "usr_vincent"
-      ],
-      "clipEn": "https://nhl.com/video/vgk-tor-nylander-scores-goal-against-adin-hill-6409636893112",
-      "clipFr": "https://nhl.com/fr/video/vgk-tor-nylander-marque-un-but-contre-adin-hill-6409637467112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477939.png"
-    },
-    {
-      "playerId": 8482699,
-      "name": "Dylan Guenther",
-      "team": "UTA",
-      "opp": "CHI",
-      "period": 3,
-      "time": "03:34",
-      "strength": "ev",
-      "assists": [
-        "L. Cooley",
-        "A. Lee"
-      ],
-      "poolAssists": [],
-      "scorerOwned": true,
-      "owners": 5,
-      "ownerIds": [
-        "usr_simon",
-        "usr_louise_trottier",
-        "usr_vicky",
-        "usr_elrick",
-        "usr_vincent"
-      ],
-      "clipEn": "https://nhl.com/video/uta-chi-guenther-scores-goal-against-spencer-knight-6409637816112",
-      "clipFr": "https://nhl.com/fr/video/uta-chi-guenther-marque-un-but-contre-spencer-knight-6409637898112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8482699.png"
-    },
-    {
-      "playerId": 8477960,
-      "name": "Adrian Kempe",
-      "team": "LAK",
-      "opp": "VAN",
-      "period": 2,
-      "time": "16:59",
-      "strength": "pp",
-      "assists": [
-        "A. Laferriere",
-        "A. Panarin"
-      ],
-      "poolAssists": [],
-      "scorerOwned": true,
-      "owners": 5,
-      "ownerIds": [
-        "usr_simon",
-        "usr_sylvianne",
-        "usr_etienne",
-        "usr_jolyne_brossard",
-        "usr_elrick"
-      ],
-      "clipEn": "https://nhl.com/video/van-lak-kempe-scores-ppg-against-kevin-lankinen-6409644150112",
-      "clipFr": "https://nhl.com/fr/video/van-lak-kempe-marque-un-but-en-a-n-contre-kevin-lankinen-6409643877112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477960.png"
-    },
-    {
-      "playerId": 8479987,
-      "name": "Morgan Geekie",
-      "team": "BOS",
-      "opp": "NJD",
-      "period": 3,
-      "time": "03:34",
-      "strength": "ev",
-      "assists": [
-        "P. Zacha",
-        "C. McAvoy"
-      ],
-      "poolAssists": [
-        "P. Zacha",
-        "C. McAvoy"
-      ],
-      "scorerOwned": true,
-      "owners": 4,
-      "ownerIds": [
-        "usr_eve",
-        "usr_louise_trottier",
-        "usr_marjolaine_comeau",
-        "usr_vicky"
-      ],
-      "clipEn": "https://nhl.com/video/njd-bos-geekie-scores-goal-against-connor-hellebuyck-6409627605112",
-      "clipFr": "https://nhl.com/fr/video/njd-bos-geekie-marque-un-but-contre-connor-hellebuyck-6409628471112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479987.png"
-    },
-    {
-      "playerId": 8482740,
-      "name": "Wyatt Johnston",
-      "team": "DAL",
+      "playerId": 8477404,
+      "name": "Jake Guentzel",
+      "team": "TBL",
       "opp": "STL",
-      "period": 2,
-      "time": "13:51",
-      "strength": "ev",
-      "assists": [
-        "M. Rantanen",
-        "J. Hryckowian"
-      ],
-      "poolAssists": [
-        "M. Rantanen"
-      ],
-      "scorerOwned": true,
-      "owners": 4,
-      "ownerIds": [
-        "usr_louise_trottier",
-        "usr_jolyne_brossard",
-        "usr_elrick",
-        "usr_vincent"
-      ],
-      "clipEn": "https://nhl.com/video/stl-dal-johnston-scores-goal-against-joel-hofer-6409639165112",
-      "clipFr": "https://nhl.com/fr/video/stl-dal-johnston-marque-un-but-contre-joel-hofer-6409639424112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8482740.png"
-    },
-    {
-      "playerId": 8482740,
-      "name": "Wyatt Johnston",
-      "team": "DAL",
-      "opp": "STL",
-      "period": 3,
-      "time": "12:31",
-      "strength": "pp",
-      "assists": [
-        "M. Rantanen",
-        "R. Hintz"
-      ],
-      "poolAssists": [
-        "M. Rantanen"
-      ],
-      "scorerOwned": true,
-      "owners": 4,
-      "ownerIds": [
-        "usr_louise_trottier",
-        "usr_jolyne_brossard",
-        "usr_elrick",
-        "usr_vincent"
-      ],
-      "clipEn": "https://nhl.com/video/stl-dal-johnston-scores-ppg-against-jordan-binnington-6409642834112",
-      "clipFr": "https://nhl.com/fr/video/stl-dal-johnston-marque-un-but-en-a-n-contre-jordan-binnington-6409641858112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8482740.png"
-    },
-    {
-      "playerId": 8482720,
-      "name": "Matthew Knies",
-      "team": "CBJ",
-      "opp": "MTL",
       "period": 1,
-      "time": "09:06",
+      "time": "00:58",
       "strength": "ev",
       "assists": [
-        "L. Del Bel Belluz",
-        "J. Christiansen"
+        "E. Cernak",
+        "G. Goncalves"
       ],
       "poolAssists": [],
       "scorerOwned": true,
       "owners": 3,
       "ownerIds": [
-        "usr_alexandre_comeau",
-        "usr_louise_trottier",
+        "usr_eve",
+        "usr_sylvianne",
+        "usr_maddox_gagnon"
+      ],
+      "clipEn": "https://nhl.com/video/tbl-stl-guentzel-scores-goal-against-jordan-binnington-6409667586112",
+      "clipFr": "https://nhl.com/fr/video/tbl-stl-guentzel-marque-un-but-contre-jordan-binnington-6409668365112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8477404.png"
+    },
+    {
+      "playerId": 8486067,
+      "name": "Gavin McKenna",
+      "team": "TOR",
+      "opp": "ANA",
+      "period": 3,
+      "time": "07:43",
+      "strength": "ev",
+      "assists": [
+        "J. Tavares",
+        "B. Danford"
+      ],
+      "poolAssists": [
+        "J. Tavares"
+      ],
+      "scorerOwned": true,
+      "owners": 2,
+      "ownerIds": [
+        "usr_guillaume_brossard",
         "usr_michel_bry"
       ],
-      "clipEn": "https://nhl.com/video/mtl-cbj-knies-scores-goal-against-jakub-dobes-6409622200112",
-      "clipFr": "https://nhl.com/fr/video/mtl-cbj-knies-marque-un-but-contre-jakub-dobes-6409623566112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482720.png"
+      "clipEn": "https://nhl.com/video/ana-tor-mckenna-scores-goal-against-ville-husso-6409669130112",
+      "clipFr": "https://nhl.com/fr/video/ana-tor-mckenna-marque-un-but-contre-ville-husso-6409668230112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8486067.png"
     },
     {
-      "playerId": 8477946,
-      "name": "Dylan Larkin",
-      "team": "MTL",
-      "opp": "CBJ",
-      "period": 3,
-      "time": "09:22",
-      "strength": "ev",
-      "assists": [
-        "O. Kapanen",
-        "A. Newhook"
-      ],
-      "poolAssists": [],
-      "scorerOwned": true,
-      "owners": 2,
-      "ownerIds": [
-        "usr_sylvianne",
-        "usr_guillaume_brossard"
-      ],
-      "clipEn": "https://nhl.com/video/mtl-cbj-larkin-scores-goal-against-cam-talbot-6409627801112",
-      "clipFr": "https://nhl.com/fr/video/mtl-cbj-larkin-marque-un-but-contre-cam-talbot-6409627215112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8477946.png"
-    },
-    {
-      "playerId": 8479420,
-      "name": "Tage Thompson",
-      "team": "BUF",
-      "opp": "ANA",
-      "period": 3,
-      "time": "05:53",
-      "strength": "ev",
-      "assists": [
-        "Z. Benson"
-      ],
-      "poolAssists": [],
-      "scorerOwned": true,
-      "owners": 2,
-      "ownerIds": [
-        "usr_sylvianne",
-        "usr_louise_trottier"
-      ],
-      "clipEn": "https://nhl.com/video/ana-buf-thompson-scores-goal-against-ville-husso-6409637034112",
-      "clipFr": "https://nhl.com/fr/video/ana-buf-thompson-marque-un-but-contre-ville-husso-6409637818112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8479420.png"
-    },
-    {
-      "playerId": 8475166,
-      "name": "John Tavares",
-      "team": "TOR",
-      "opp": "VGK",
-      "period": 4,
-      "time": "03:51",
-      "strength": "ev",
-      "assists": [
-        "D. Raddysh",
-        "K. Marchenko"
-      ],
-      "poolAssists": [
-        "K. Marchenko"
-      ],
-      "scorerOwned": true,
-      "owners": 1,
-      "ownerIds": [
-        "usr_marjolaine_comeau"
-      ],
-      "clipEn": "https://nhl.com/video/vgk-tor-tavares-scores-goal-against-adin-hill-6409640833112",
-      "clipFr": "https://nhl.com/fr/video/vgk-tor-tavares-marque-un-but-contre-adin-hill-6409639869112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475166.png"
-    },
-    {
-      "playerId": 8478414,
-      "name": "Timo Meier",
-      "team": "NJD",
+      "playerId": 8477478,
+      "name": "William Carrier",
+      "team": "CAR",
       "opp": "BOS",
       "period": 2,
-      "time": "16:41",
-      "strength": "pp",
+      "time": "06:03",
+      "strength": "ev",
       "assists": [
-        "L. Hughes",
-        "J. Hughes"
+        "S. Aho",
+        "A. Svechnikov"
       ],
       "poolAssists": [
-        "J. Hughes"
+        "S. Aho",
+        "A. Svechnikov"
       ],
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/njd-bos-meier-scores-ppg-against-jeremy-swayman-6409626375112",
-      "clipFr": "https://nhl.com/fr/video/njd-bos-meier-marque-un-but-en-a-n-contre-jeremy-swayman-6409625024112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478414.png"
+      "clipEn": "https://nhl.com/video/bos-car-carrier-scores-goal-against-michael-dipietro-6409659045112",
+      "clipFr": "https://nhl.com/fr/video/bos-car-carrier-marque-un-but-contre-michael-dipietro-6409659728112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8477478.png"
     },
     {
-      "playerId": 8482737,
-      "name": "Zachary Bolduc",
-      "team": "MTL",
+      "playerId": 8483432,
+      "name": "Luca Del Bel Belluz",
+      "team": "CBJ",
+      "opp": "NYR",
+      "period": 1,
+      "time": "04:36",
+      "strength": "pp",
+      "assists": [
+        "M. Knies",
+        "C. Coyle"
+      ],
+      "poolAssists": [
+        "M. Knies"
+      ],
+      "scorerOwned": false,
+      "owners": 0,
+      "ownerIds": [],
+      "clipEn": "https://nhl.com/video/cbj-nyr-del-bel-belluz-scores-ppg-against-dylan-garand-6409664485112",
+      "clipFr": "https://nhl.com/fr/video/cbj-nyr-del-bel-belluz-marque-un-but-en-a-n-contre-dylan-garand-6409664867112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8483432.png"
+    },
+    {
+      "playerId": 8475765,
+      "name": "Vladimir Tarasenko",
+      "team": "NYR",
       "opp": "CBJ",
       "period": 3,
-      "time": "04:50",
+      "time": "13:18",
       "strength": "ev",
       "assists": [
-        "L. Hutson",
-        "D. Reinbacher"
+        "M. Zibanejad",
+        "A. Lafrenière"
       ],
       "poolAssists": [
-        "L. Hutson"
+        "M. Zibanejad"
       ],
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/mtl-cbj-bolduc-scores-goal-against-cam-talbot-6409626793112",
-      "clipFr": "https://nhl.com/fr/video/mtl-cbj-bolduc-marque-un-but-contre-cam-talbot-6409626714112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482737.png"
+      "clipEn": "https://nhl.com/video/vladimir-tarasenko-with-a-goal-vs-columbus-blue-jackets-6409667909112",
+      "clipFr": "https://nhl.com/fr/video/vladimir-tarasenko-with-a-but-vs-les-blue-jackets-de-columbus-6409667612112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png"
     },
     {
-      "playerId": 8485702,
-      "name": "Maxim Shabanov",
-      "team": "MIN",
-      "opp": "WPG",
-      "period": 1,
-      "time": "11:44",
-      "strength": "ev",
-      "assists": [
-        "B. Brink",
-        "Q. Hughes"
-      ],
-      "poolAssists": [
-        "Q. Hughes"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/wpg-min-shabanov-scores-goal-against-nicolas-daws-6409628556112",
-      "clipFr": "https://nhl.com/fr/video/wpg-min-shabanov-marque-un-but-contre-nicolas-daws-6409628836112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8485702.png"
-    },
-    {
-      "playerId": 8482671,
-      "name": "Owen Power",
-      "team": "BUF",
-      "opp": "ANA",
-      "period": 4,
-      "time": "00:48",
-      "strength": "ev",
-      "assists": [
-        "T. Thompson",
-        "R. Dahlin"
-      ],
-      "poolAssists": [
-        "T. Thompson",
-        "R. Dahlin"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/ana-buf-power-scores-goal-against-ville-husso-6409639917112",
-      "clipFr": "https://nhl.com/fr/video/ana-buf-power-marque-un-but-contre-ville-husso-6409639916112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482671.png"
-    },
-    {
-      "playerId": 8476925,
-      "name": "Colton Sissons",
+      "playerId": 8478458,
+      "name": "Jack Roslovic",
       "team": "TOR",
-      "opp": "VGK",
-      "period": 2,
-      "time": "00:29",
-      "strength": "ev",
-      "assists": [
-        "K. Marchenko",
-        "G. McKenna"
-      ],
-      "poolAssists": [
-        "K. Marchenko",
-        "G. McKenna"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/vgk-tor-sissons-scores-goal-against-adin-hill-6409635201112",
-      "clipFr": "https://nhl.com/fr/video/vgk-tor-sissons-marque-un-but-contre-adin-hill-6409634729112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476925.png"
-    },
-    {
-      "playerId": 8478397,
-      "name": "Rasmus Andersson",
-      "team": "VGK",
-      "opp": "TOR",
+      "opp": "ANA",
       "period": 3,
-      "time": "18:56",
-      "strength": "pp",
-      "assists": [
-        "V. Olofsson",
-        "M. Stone"
-      ],
-      "poolAssists": [
-        "M. Stone"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/vgk-tor-andersson-scores-ppg-against-anthony-stolarz-6409640348112",
-      "clipFr": "https://nhl.com/fr/video/vgk-tor-andersson-marque-un-but-en-a-n-contre-anthony-stolarz-6409639471112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8478397.png"
-    },
-    {
-      "playerId": 8476454,
-      "name": "Ryan Nugent-Hopkins",
-      "team": "EDM",
-      "opp": "OTT",
-      "period": 4,
-      "time": "01:07",
+      "time": "09:35",
       "strength": "ev",
       "assists": [
-        "E. Bouchard",
-        "C. McDavid"
+        "T. Stecher",
+        "J. Tavares"
       ],
       "poolAssists": [
-        "E. Bouchard",
-        "C. McDavid"
+        "J. Tavares"
       ],
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/edm-ott-nugent-hopkins-scores-goal-against-linus-ullmark-6409639735112",
-      "clipFr": "https://nhl.com/fr/video/edm-ott-nugent-hopkins-scores-goal-6409639052112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8476454.png"
+      "clipEn": "https://nhl.com/video/ana-tor-roslovic-scores-goal-against-ville-husso-6409669521112",
+      "clipFr": "https://nhl.com/fr/video/ana-tor-roslovic-marque-un-but-contre-ville-husso-6409669524112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478458.png"
     },
     {
-      "playerId": 8477429,
-      "name": "Andrew Copp",
-      "team": "DET",
-      "opp": "FLA",
-      "period": 3,
-      "time": "18:11",
-      "strength": "ev",
-      "assists": [
-        "V. Arvidsson",
-        "M. Seider"
-      ],
-      "poolAssists": [
-        "M. Seider"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/fla-det-copp-scores-goal-against-jacob-markstrom-6409640700112",
-      "clipFr": "https://nhl.com/fr/video/fla-det-copp-marque-un-but-contre-jacob-markstrom-6409639347112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477429.png"
-    },
-    {
-      "playerId": 8484938,
-      "name": "Arttu Hyry",
-      "team": "DAL",
-      "opp": "STL",
-      "period": 3,
-      "time": "06:18",
-      "strength": "ev",
-      "assists": [
-        "J. Hryckowian",
-        "W. Johnston"
-      ],
-      "poolAssists": [
-        "W. Johnston"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/stl-dal-hyry-scores-goal-against-joel-hofer-6409642029112",
-      "clipFr": "https://nhl.com/fr/video/stl-dal-hyry-marque-un-but-contre-joel-hofer-6409641551112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484938.png"
-    },
-    {
-      "playerId": 8482155,
-      "name": "Alex Laferriere",
-      "team": "LAK",
-      "opp": "VAN",
-      "period": 2,
-      "time": "00:42",
-      "strength": "ev",
-      "assists": [
-        "A. Kempe",
-        "M. Anderson"
-      ],
-      "poolAssists": [
-        "A. Kempe"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/van-lak-laferriere-scores-goal-against-kevin-lankinen-6409643061112",
-      "clipFr": "https://nhl.com/fr/video/van-lak-laferriere-marque-un-but-contre-kevin-lankinen-6409642775112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png"
-    },
-    {
-      "playerId": 8483678,
-      "name": "Elias Pettersson",
-      "team": "VAN",
-      "opp": "LAK",
-      "period": 2,
-      "time": "06:28",
-      "strength": "sh",
-      "assists": [
-        "E. Pettersson",
-        "T. Mueller"
-      ],
-      "poolAssists": [
-        "E. Pettersson"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/van-lak-pettersson-d-scores-shg-against-anton-forsberg-6409643563112",
-      "clipFr": "https://nhl.com/fr/video/van-lak-pettersson-d-marque-un-but-en-i-n-contre-anton-forsberg-6409644237112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483678.png"
-    },
-    {
-      "playerId": 8482145,
-      "name": "Mavrik Bourque",
-      "team": "NSH",
-      "opp": "SEA",
+      "playerId": 8483516,
+      "name": "Jimmy Snuggerud",
+      "team": "STL",
+      "opp": "TBL",
       "period": 1,
-      "time": "06:46",
+      "time": "02:25",
       "strength": "ev",
       "assists": [
-        "S. Stamkos",
-        "A. Wilsby"
+        "J. Barron",
+        "R. Thomas"
       ],
       "poolAssists": [
-        "S. Stamkos"
+        "R. Thomas"
       ],
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/nsh-sea-bourque-scores-goal-against-philipp-grubauer-6409641464112",
-      "clipFr": "https://nhl.com/fr/video/nsh-sea-bourque-marque-un-but-contre-philipp-grubauer-6409643015112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8482145.png"
+      "clipEn": "https://nhl.com/video/tbl-stl-snuggerud-scores-goal-against-dennis-hildeby-6409668168112",
+      "clipFr": "https://nhl.com/fr/video/tbl-stl-snuggerud-marque-un-but-contre-dennis-hildeby-6409668372112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/STL/8483516.png"
     },
     {
-      "playerId": 8483524,
-      "name": "Shane Wright",
-      "team": "NSH",
-      "opp": "SEA",
-      "period": 3,
-      "time": "16:38",
+      "playerId": 8474590,
+      "name": "John Carlson",
+      "team": "TBL",
+      "opp": "STL",
+      "period": 2,
+      "time": "01:53",
       "strength": "ev",
       "assists": [
-        "F. Forsberg",
-        "N. Hague"
+        "J. Guentzel",
+        "B. Point"
       ],
       "poolAssists": [
-        "F. Forsberg"
+        "J. Guentzel"
       ],
       "scorerOwned": false,
       "owners": 0,
       "ownerIds": [],
-      "clipEn": "https://nhl.com/video/nsh-sea-wright-scores-goal-against-philipp-grubauer-6409646356112",
-      "clipFr": "https://nhl.com/fr/video/nsh-sea-wright-marque-un-but-contre-philipp-grubauer-6409644804112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8483524.png"
-    },
-    {
-      "playerId": 8477021,
-      "name": "Alexander Kerfoot",
-      "team": "NSH",
-      "opp": "SEA",
-      "period": 4,
-      "time": "01:10",
-      "strength": "ev",
-      "assists": [
-        "A. Wilsby",
-        "S. Stamkos"
-      ],
-      "poolAssists": [
-        "S. Stamkos"
-      ],
-      "scorerOwned": false,
-      "owners": 0,
-      "ownerIds": [],
-      "clipEn": "https://nhl.com/video/nsh-sea-kerfoot-scores-goal-against-philipp-grubauer-6409646282112",
-      "clipFr": "https://nhl.com/fr/video/nsh-sea-kerfoot-marque-un-but-contre-philipp-grubauer-6409645496112",
-      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8477021.png"
+      "clipEn": "https://nhl.com/video/tbl-stl-carlson-scores-goal-against-jordan-binnington-6409668222112",
+      "clipFr": "https://nhl.com/fr/video/tbl-stl-carlson-marque-un-but-contre-jordan-binnington-6409670181112",
+      "thumb": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8474590.png"
     }
   ],
   "form": {
@@ -1391,118 +811,118 @@
     }
   ],
   "odds": {
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 30.2,
-        "podium": 65.8,
-        "projected": 1610
+        "win": 31.9,
+        "podium": 66.1,
+        "projected": 1611
       },
       "usr_sylvianne": {
-        "win": 29.4,
-        "podium": 63.2,
-        "projected": 1608
+        "win": 27.3,
+        "podium": 61.7,
+        "projected": 1605
       },
       "usr_michel_bry": {
-        "win": 10.5,
-        "podium": 38.9,
-        "projected": 1571
+        "win": 11.0,
+        "podium": 39.1,
+        "projected": 1570
       },
       "usr_alexandre_comeau": {
-        "win": 8.4,
-        "podium": 36.2,
-        "projected": 1568
+        "win": 8.7,
+        "podium": 35.8,
+        "projected": 1566
       },
       "usr_elrick": {
-        "win": 7.4,
-        "podium": 30.5,
-        "projected": 1545
+        "win": 6.7,
+        "podium": 31.3,
+        "projected": 1548
       },
       "usr_etienne": {
-        "win": 6.2,
-        "podium": 21.6,
+        "win": 6.3,
+        "podium": 22.5,
         "projected": 1540
       },
       "usr_simon": {
-        "win": 3.4,
-        "podium": 20.7,
-        "projected": 1547
+        "win": 3.7,
+        "podium": 20.3,
+        "projected": 1545
       },
       "usr_hugo_berube": {
-        "win": 0.2,
-        "podium": 2.5,
-        "projected": 1485
+        "win": 0.1,
+        "podium": 2.4,
+        "projected": 1484
       },
       "usr_jackson_gagnon": {
         "win": 0.3,
-        "podium": 3.3,
-        "projected": 1474
+        "podium": 3.1,
+        "projected": 1470
       },
       "usr_eve": {
-        "win": 1.8,
-        "podium": 7.5,
+        "win": 1.7,
+        "podium": 7.6,
         "projected": 1475
       },
       "usr_jolyne_brossard": {
-        "win": 0.3,
-        "podium": 2.2,
+        "win": 0.4,
+        "podium": 2.9,
         "projected": 1439
       },
       "usr_julien_berube": {
-        "win": 0.4,
-        "podium": 2.5,
+        "win": 0.5,
+        "podium": 2.3,
         "projected": 1434
       },
       "usr_marjolaine_comeau": {
         "win": 0.1,
-        "podium": 1.0,
-        "projected": 1412
+        "podium": 0.7,
+        "projected": 1413
       },
       "usr_vincent": {
-        "win": 0.4,
+        "win": 0.3,
         "podium": 1.5,
-        "projected": 1400
+        "projected": 1399
       },
       "usr_vicky": {
-        "win": 0.9,
-        "podium": 2.8,
+        "win": 0.8,
+        "podium": 2.9,
         "projected": 1396
       },
       "usr_louise_trottier": {
-        "win": 0.1,
-        "podium": 0.5,
-        "projected": 1392
+        "win": 0.0,
+        "podium": 0.4,
+        "projected": 1390
       },
       "usr_florence": {
-        "win": 0.1,
-        "podium": 0.9,
-        "projected": 1390
+        "win": 0.2,
+        "podium": 1.0,
+        "projected": 1394
       },
       "usr_maddox_gagnon": {
         "win": 0.0,
-        "podium": 0.2,
-        "projected": 1278
+        "podium": 0.1,
+        "projected": 1279
       }
     },
     "before": {
-      "usr_guillaume_brossard": 30.3,
-      "usr_sylvianne": 26.2,
-      "usr_michel_bry": 11.8,
-      "usr_alexandre_comeau": 9.2,
-      "usr_elrick": 6.8,
-      "usr_etienne": 6.4,
-      "usr_simon": 4.2,
+      "usr_guillaume_brossard": 30.2,
+      "usr_sylvianne": 29.4,
+      "usr_michel_bry": 10.5,
+      "usr_alexandre_comeau": 8.4,
+      "usr_elrick": 7.4,
+      "usr_etienne": 6.2,
+      "usr_simon": 3.4,
       "usr_hugo_berube": 0.2,
-      "usr_jackson_gagnon": 0.5,
-      "usr_eve": 1.4,
-      "usr_julien_berube": 0.7,
-      "usr_marjolaine_comeau": 0.1,
+      "usr_jackson_gagnon": 0.3,
+      "usr_eve": 1.8,
       "usr_jolyne_brossard": 0.3,
-      "usr_vincent": 0.3,
+      "usr_julien_berube": 0.4,
+      "usr_marjolaine_comeau": 0.1,
+      "usr_vincent": 0.4,
+      "usr_vicky": 0.9,
       "usr_louise_trottier": 0.1,
-      "usr_florence": 0.4,
-      "usr_vicky": 1.0,
+      "usr_florence": 0.1,
       "usr_maddox_gagnon": 0.0
     }
   }
