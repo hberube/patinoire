@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:30:51Z",
+  "updated": "2026-12-15T05:39:54Z",
   "source": "ESPN",
   "players": [
     {
@@ -75,7 +75,7 @@
       "pos": "D",
       "status": "ir",
       "type": "Lower Body",
-      "returnDate": "2026-12-14",
+      "returnDate": "2026-12-26",
       "noteDate": "2026-11-30",
       "note": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site."
     },
@@ -102,37 +102,37 @@
       "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post."
     },
     {
-      "id": 8476453,
-      "name": "Nikita Kucherov",
-      "team": "TBL",
-      "pos": "F",
-      "status": "out",
-      "type": "Upper Body",
-      "returnDate": "2026-12-15",
-      "noteDate": "2026-12-13",
-      "note": "Kucherov (upper body) is not expected to return to the lineup Sunday versus the Blues, Benjamin Pierce of the Lightning's official site reports."
-    },
-    {
-      "id": 8475754,
-      "name": "Brock Nelson",
-      "team": "COL",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Upper Body",
-      "returnDate": "2026-12-14",
-      "noteDate": "2026-12-13",
-      "note": "day-to-day"
-    },
-    {
       "id": 8484984,
       "name": "Ivan Demidov",
       "team": "MTL",
       "pos": "F",
-      "status": "dtd",
+      "status": "out",
       "type": "Undisclosed",
-      "returnDate": "2026-12-14",
-      "noteDate": "2026-12-13",
-      "note": "day-to-day"
+      "returnDate": "2026-12-18",
+      "noteDate": "2026-12-15",
+      "note": "out"
+    },
+    {
+      "id": 8479314,
+      "name": "Matthew Tkachuk",
+      "team": "FLA",
+      "pos": "F",
+      "status": "out",
+      "type": "Upper Body",
+      "returnDate": "2026-12-19",
+      "noteDate": "2026-12-14",
+      "note": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports."
+    },
+    {
+      "id": 8485406,
+      "name": "Porter Martone",
+      "team": "PHI",
+      "pos": "F",
+      "status": "out",
+      "type": "Illness",
+      "returnDate": "2026-12-16",
+      "noteDate": "2026-12-14",
+      "note": "out"
     },
     {
       "id": 8476434,
@@ -146,36 +146,14 @@
       "note": "day-to-day"
     },
     {
-      "id": 8479314,
-      "name": "Matthew Tkachuk",
-      "team": "FLA",
+      "id": 8476453,
+      "name": "Nikita Kucherov",
+      "team": "TBL",
       "pos": "F",
       "status": "dtd",
       "type": "Upper Body",
-      "returnDate": "2026-12-14",
-      "noteDate": "2026-12-13",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8485406,
-      "name": "Porter Martone",
-      "team": "PHI",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Illness",
-      "returnDate": "2026-12-14",
-      "noteDate": "2026-12-12",
-      "note": "day-to-day"
-    },
-    {
-      "id": 8478439,
-      "name": "Travis Konecny",
-      "team": "PHI",
-      "pos": "F",
-      "status": "dtd",
-      "type": "Illness",
-      "returnDate": "2026-12-14",
-      "noteDate": "2026-12-13",
+      "returnDate": "2026-12-15",
+      "noteDate": "2026-12-14",
       "note": "day-to-day"
     }
   ]
