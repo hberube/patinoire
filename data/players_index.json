@@ -28,17 +28,17 @@
     "points": 52
   },
   {
-    "id": 8481559,
-    "name": "Jack Hughes",
-    "pos": "F",
-    "team": "NJD",
-    "points": 48
-  },
-  {
     "id": 8484801,
     "name": "Macklin Celebrini",
     "pos": "F",
     "team": "SJS",
+    "points": 50
+  },
+  {
+    "id": 8481559,
+    "name": "Jack Hughes",
+    "pos": "F",
+    "team": "NJD",
     "points": 48
   },
   {
@@ -427,10 +427,24 @@
     "points": 29
   },
   {
+    "id": 8486103,
+    "name": "Ivar Stenberg",
+    "pos": "F",
+    "team": "SJS",
+    "points": 29
+  },
+  {
     "id": 8475913,
     "name": "Mark Stone",
     "pos": "F",
     "team": "VGK",
+    "points": 29
+  },
+  {
+    "id": 8484227,
+    "name": "Will Smith",
+    "pos": "F",
+    "team": "SJS",
     "points": 29
   },
   {
@@ -511,13 +525,6 @@
     "points": 27
   },
   {
-    "id": 8486103,
-    "name": "Ivar Stenberg",
-    "pos": "F",
-    "team": "SJS",
-    "points": 27
-  },
-  {
     "id": 8480797,
     "name": "Joel Farabee",
     "pos": "F",
@@ -536,13 +543,6 @@
     "name": "Roope Hintz",
     "pos": "F",
     "team": "DAL",
-    "points": 27
-  },
-  {
-    "id": 8484227,
-    "name": "Will Smith",
-    "pos": "F",
-    "team": "SJS",
     "points": 27
   },
   {
@@ -658,6 +658,13 @@
     "points": 25
   },
   {
+    "id": 8480012,
+    "name": "Elias Pettersson",
+    "pos": "F",
+    "team": "VAN",
+    "points": 25
+  },
+  {
     "id": 8480014,
     "name": "Gabriel Vilardi",
     "pos": "F",
@@ -732,13 +739,6 @@
     "name": "Dylan Cozens",
     "pos": "F",
     "team": "OTT",
-    "points": 24
-  },
-  {
-    "id": 8480012,
-    "name": "Elias Pettersson",
-    "pos": "F",
-    "team": "VAN",
     "points": 24
   },
   {
@@ -952,6 +952,13 @@
     "points": 21
   },
   {
+    "id": 8475200,
+    "name": "Dmitry Orlov",
+    "pos": "D",
+    "team": "SJS",
+    "points": 21
+  },
+  {
     "id": 8484158,
     "name": "Easton Cowan",
     "pos": "F",
@@ -1005,13 +1012,6 @@
     "name": "Brayden Schenn",
     "pos": "F",
     "team": "NYI",
-    "points": 20
-  },
-  {
-    "id": 8475200,
-    "name": "Dmitry Orlov",
-    "pos": "D",
-    "team": "SJS",
     "points": 20
   },
   {
@@ -1274,6 +1274,13 @@
     "points": 18
   },
   {
+    "id": 8482079,
+    "name": "Marco Rossi",
+    "pos": "F",
+    "team": "VAN",
+    "points": 18
+  },
+  {
     "id": 8485402,
     "name": "Michael Misa",
     "pos": "F",
@@ -1369,13 +1376,6 @@
     "name": "Kirill Marchenko",
     "pos": "F",
     "team": "TOR",
-    "points": 17
-  },
-  {
-    "id": 8482079,
-    "name": "Marco Rossi",
-    "pos": "F",
-    "team": "VAN",
     "points": 17
   },
   {
@@ -1827,6 +1827,13 @@
     "points": 14
   },
   {
+    "id": 8481024,
+    "name": "Linus Karlsson",
+    "pos": "F",
+    "team": "VAN",
+    "points": 14
+  },
+  {
     "id": 8476873,
     "name": "Mark Jankowski",
     "pos": "F",
@@ -2048,13 +2055,6 @@
     "name": "Kailer Yamamoto",
     "pos": "F",
     "team": "UTA",
-    "points": 13
-  },
-  {
-    "id": 8481024,
-    "name": "Linus Karlsson",
-    "pos": "F",
-    "team": "VAN",
     "points": 13
   },
   {
@@ -2674,6 +2674,13 @@
     "points": 10
   },
   {
+    "id": 8480748,
+    "name": "Kiefer Sherwood",
+    "pos": "F",
+    "team": "SJS",
+    "points": 10
+  },
+  {
     "id": 8480355,
     "name": "Mark Kastelic",
     "pos": "F",
@@ -2891,6 +2898,13 @@
     "points": 9
   },
   {
+    "id": 8482055,
+    "name": "Drew O'Connor",
+    "pos": "F",
+    "team": "VAN",
+    "points": 9
+  },
+  {
     "id": 8476979,
     "name": "Erik Gustafsson",
     "pos": "D",
@@ -2909,13 +2923,6 @@
     "name": "Jayden Struble",
     "pos": "D",
     "team": "NSH",
-    "points": 9
-  },
-  {
-    "id": 8480748,
-    "name": "Kiefer Sherwood",
-    "pos": "F",
-    "team": "SJS",
     "points": 9
   },
   {
@@ -3010,6 +3017,13 @@
     "points": 9
   },
   {
+    "id": 8482137,
+    "name": "Yaroslav Askarov",
+    "pos": "G",
+    "team": "SJS",
+    "points": 9
+  },
+  {
     "id": 8481726,
     "name": "Adam Edstrom",
     "pos": "F",
@@ -3070,13 +3084,6 @@
     "name": "Devin Cooley",
     "pos": "G",
     "team": "CGY",
-    "points": 8
-  },
-  {
-    "id": 8482055,
-    "name": "Drew O'Connor",
-    "pos": "F",
-    "team": "VAN",
     "points": 8
   },
   {
@@ -3280,13 +3287,6 @@
     "name": "Tanner Jeannot",
     "pos": "F",
     "team": "BOS",
-    "points": 8
-  },
-  {
-    "id": 8482137,
-    "name": "Yaroslav Askarov",
-    "pos": "G",
-    "team": "SJS",
     "points": 8
   },
   {
@@ -3518,6 +3518,13 @@
     "name": "Marcus Pettersson",
     "pos": "D",
     "team": "NYR",
+    "points": 7
+  },
+  {
+    "id": 8480891,
+    "name": "Michael Kesselring",
+    "pos": "D",
+    "team": "SJS",
     "points": 7
   },
   {
@@ -3756,13 +3763,6 @@
     "name": "Matthew Kessel",
     "pos": "D",
     "team": "NYI",
-    "points": 6
-  },
-  {
-    "id": 8480891,
-    "name": "Michael Kesselring",
-    "pos": "D",
-    "team": "SJS",
     "points": 6
   },
   {
@@ -4039,6 +4039,20 @@
     "points": 5
   },
   {
+    "id": 8484152,
+    "name": "Luca Cagnoni",
+    "pos": "D",
+    "team": "SJS",
+    "points": 5
+  },
+  {
+    "id": 8474568,
+    "name": "Luke Schenn",
+    "pos": "D",
+    "team": "VAN",
+    "points": 5
+  },
+  {
     "id": 8483553,
     "name": "Marc Gatcomb",
     "pos": "F",
@@ -4287,20 +4301,6 @@
     "id": 8482447,
     "name": "Leevi Merilainen",
     "pos": "G",
-    "team": "VAN",
-    "points": 4
-  },
-  {
-    "id": 8484152,
-    "name": "Luca Cagnoni",
-    "pos": "D",
-    "team": "SJS",
-    "points": 4
-  },
-  {
-    "id": 8474568,
-    "name": "Luke Schenn",
-    "pos": "D",
     "team": "VAN",
     "points": 4
   },
@@ -5194,6 +5194,13 @@
     "points": 1
   },
   {
+    "id": 8483481,
+    "name": "Cam Lund",
+    "pos": "F",
+    "team": "SJS",
+    "points": 1
+  },
+  {
     "id": 8477369,
     "name": "Carson Soucy",
     "pos": "D",
@@ -5721,13 +5728,6 @@
   {
     "id": 8481517,
     "name": "Brett Leason",
-    "pos": "F",
-    "team": "SJS",
-    "points": 0
-  },
-  {
-    "id": 8483481,
-    "name": "Cam Lund",
     "pos": "F",
     "team": "SJS",
     "points": 0

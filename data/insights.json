@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T05:39:56Z",
+  "lastUpdated": "2026-12-15T08:30:50Z",
   "gameDay": "2026-12-14",
   "highlights": [
     {
@@ -129,7 +129,7 @@
         "usr_marjolaine_comeau",
         "usr_vincent"
       ],
-      "clipEn": null,
+      "clipEn": "https://nhl.com/video/van-sjs-pettersson-scores-ppg-against-yaroslav-askarov-6409720839112",
       "clipFr": "https://nhl.com/fr/video/van-sjs-pettersson-marque-un-but-en-a-n-contre-yaroslav-askarov-6409720737112",
       "thumb": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480012.png"
     },
@@ -623,7 +623,7 @@
     },
     "8480012": {
       "last5": 4,
-      "games": 25,
+      "games": 26,
       "dry": 0
     },
     "8480018": {
@@ -772,8 +772,8 @@
       "dry": 0
     },
     "8484801": {
-      "last5": 10,
-      "games": 34,
+      "last5": 11,
+      "games": 35,
       "dry": 0
     },
     "8484984": {
@@ -946,94 +946,94 @@
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 33.7,
-        "podium": 68.9,
-        "projected": 1617
+        "win": 32.9,
+        "podium": 69.1,
+        "projected": 1616
       },
       "usr_sylvianne": {
-        "win": 28.6,
-        "podium": 63.0,
-        "projected": 1607
+        "win": 28.8,
+        "podium": 64.5,
+        "projected": 1608
       },
       "usr_michel_bry": {
-        "win": 10.9,
-        "podium": 39.2,
-        "projected": 1571
+        "win": 10.7,
+        "podium": 39.7,
+        "projected": 1572
       },
       "usr_alexandre_comeau": {
-        "win": 7.6,
-        "podium": 37.1,
-        "projected": 1567
+        "win": 7.8,
+        "podium": 36.4,
+        "projected": 1565
       },
       "usr_elrick": {
-        "win": 6.6,
-        "podium": 29.9,
-        "projected": 1546
+        "win": 6.8,
+        "podium": 29.4,
+        "projected": 1547
       },
       "usr_etienne": {
-        "win": 4.8,
-        "podium": 19.9,
+        "win": 5.5,
+        "podium": 20.1,
         "projected": 1537
       },
       "usr_simon": {
-        "win": 3.8,
-        "podium": 19.8,
+        "win": 3.0,
+        "podium": 19.1,
         "projected": 1543
       },
       "usr_hugo_berube": {
         "win": 0.1,
-        "podium": 2.4,
+        "podium": 2.3,
         "projected": 1482
       },
       "usr_jackson_gagnon": {
-        "win": 0.4,
-        "podium": 3.6,
-        "projected": 1475
+        "win": 0.3,
+        "podium": 2.8,
+        "projected": 1474
       },
       "usr_eve": {
-        "win": 1.6,
-        "podium": 7.8,
+        "win": 1.7,
+        "podium": 7.2,
         "projected": 1475
       },
       "usr_jolyne_brossard": {
-        "win": 0.2,
-        "podium": 2.0,
-        "projected": 1436
+        "win": 0.3,
+        "podium": 2.1,
+        "projected": 1439
       },
       "usr_marjolaine_comeau": {
-        "win": 0.0,
+        "win": 0.2,
         "podium": 0.6,
-        "projected": 1408
+        "projected": 1411
+      },
+      "usr_vincent": {
+        "win": 0.4,
+        "podium": 1.5,
+        "projected": 1409
       },
       "usr_julien_berube": {
         "win": 0.5,
-        "podium": 2.0,
-        "projected": 1432
-      },
-      "usr_vincent": {
-        "win": 0.3,
-        "podium": 1.6,
-        "projected": 1407
+        "podium": 2.3,
+        "projected": 1431
       },
       "usr_louise_trottier": {
-        "win": 0.0,
-        "podium": 0.5,
-        "projected": 1391
+        "win": 0.1,
+        "podium": 0.6,
+        "projected": 1393
       },
       "usr_vicky": {
-        "win": 0.7,
-        "podium": 3.0,
-        "projected": 1403
+        "win": 0.8,
+        "podium": 3.4,
+        "projected": 1404
       },
       "usr_florence": {
         "win": 0.1,
-        "podium": 0.5,
-        "projected": 1394
+        "podium": 0.8,
+        "projected": 1391
       },
       "usr_maddox_gagnon": {
         "win": 0.0,
-        "podium": 0.1,
-        "projected": 1283
+        "podium": 0.2,
+        "projected": 1281
       }
     },
     "before": {
