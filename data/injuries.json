@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:00:50Z",
+  "updated": "2026-12-16T05:21:35Z",
   "source": "ESPN",
   "players": [
     {
@@ -9,7 +9,7 @@
       "pos": "F",
       "status": "ir",
       "type": "Lower Body",
-      "returnDate": "2026-12-15",
+      "returnDate": "2026-12-17",
       "noteDate": "2026-12-05",
       "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times."
     },
@@ -42,20 +42,9 @@
       "pos": "D",
       "status": "ir",
       "type": "Upper Body",
-      "returnDate": "2026-12-15",
+      "returnDate": "2026-12-17",
       "noteDate": "2026-11-30",
       "note": "Chychrun (upper body) was placed on injured reserve Monday."
-    },
-    {
-      "id": 8479407,
-      "name": "Jesper Bratt",
-      "team": "NJD",
-      "pos": "F",
-      "status": "ir",
-      "type": "Face",
-      "returnDate": "2026-12-15",
-      "noteDate": "2026-12-04",
-      "note": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1."
     },
     {
       "id": 8478864,
@@ -87,8 +76,8 @@
       "status": "ir",
       "type": "Lower Body",
       "returnDate": "2026-12-31",
-      "noteDate": "2026-12-12",
-      "note": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturday."
+      "noteDate": "2026-12-15",
+      "note": "MacKinnon (lower body) practiced Tuesday and is stringing together good days of progress, Jesse Montano of Altitude Sports Radio reports."
     },
     {
       "id": 8481604,
@@ -113,6 +102,17 @@
       "note": "out"
     },
     {
+      "id": 8476434,
+      "name": "John Gibson",
+      "team": "DET",
+      "pos": "G",
+      "status": "out",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-17",
+      "noteDate": "2026-12-15",
+      "note": "Gibson (undisclosed) is day-to-day and won't be in the lineup for Tuesday's home matchup against the Kings, Ansar Khan of MLive.com reports."
+    },
+    {
       "id": 8479314,
       "name": "Matthew Tkachuk",
       "team": "FLA",
@@ -124,36 +124,47 @@
       "note": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports."
     },
     {
-      "id": 8485406,
-      "name": "Porter Martone",
-      "team": "PHI",
-      "pos": "F",
-      "status": "out",
-      "type": "Illness",
-      "returnDate": "2026-12-16",
-      "noteDate": "2026-12-14",
-      "note": "out"
-    },
-    {
-      "id": 8476434,
-      "name": "John Gibson",
-      "team": "DET",
-      "pos": "G",
-      "status": "dtd",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-15",
-      "noteDate": "2026-12-13",
-      "note": "day-to-day"
-    },
-    {
       "id": 8476453,
       "name": "Nikita Kucherov",
       "team": "TBL",
       "pos": "F",
-      "status": "dtd",
+      "status": "out",
       "type": "Upper Body",
-      "returnDate": "2026-12-15",
-      "noteDate": "2026-12-14",
+      "returnDate": "2026-12-17",
+      "noteDate": "2026-12-15",
+      "note": "out"
+    },
+    {
+      "id": 8480023,
+      "name": "Robert Thomas",
+      "team": "STL",
+      "pos": "F",
+      "status": "out",
+      "type": "Lower Body",
+      "returnDate": "2026-12-17",
+      "noteDate": "2026-12-15",
+      "note": "out"
+    },
+    {
+      "id": 8476883,
+      "name": "Andrei Vasilevskiy",
+      "team": "TBL",
+      "pos": "G",
+      "status": "dtd",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-17",
+      "noteDate": "2026-12-16",
+      "note": "Vasilevskiy was dealing with an undisclosed issue prior to Tuesday's game versus the Penguins before it was determined he couldn't play after one period, Gabby Shirley of the Lightning's official site reports."
+    },
+    {
+      "id": 8485406,
+      "name": "Porter Martone",
+      "team": "PHI",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Illness",
+      "returnDate": "2026-12-16",
+      "noteDate": "2026-12-15",
       "note": "day-to-day"
     }
   ]
