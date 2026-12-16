@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:21:37Z",
+  "lastUpdated": "2026-12-16T08:30:51Z",
   "gameDay": "2026-12-15",
   "highlights": [
     {
@@ -547,9 +547,9 @@
   ],
   "form": {
     "8471214": {
-      "last5": 3,
-      "games": 30,
-      "dry": 1
+      "last5": 4,
+      "games": 31,
+      "dry": 0
     },
     "8471215": {
       "last5": 5,
@@ -662,9 +662,9 @@
       "dry": 0
     },
     "8477949": {
-      "last5": 4,
-      "games": 30,
-      "dry": 2
+      "last5": 3,
+      "games": 31,
+      "dry": 3
     },
     "8477956": {
       "last5": 5,
@@ -692,8 +692,8 @@
       "dry": 0
     },
     "8478420": {
-      "last5": 10,
-      "games": 31,
+      "last5": 9,
+      "games": 32,
       "dry": 0
     },
     "8478427": {
@@ -752,8 +752,8 @@
       "dry": 0
     },
     "8479979": {
-      "last5": 6,
-      "games": 25,
+      "last5": 5,
+      "games": 26,
       "dry": 0
     },
     "8479987": {
@@ -792,8 +792,8 @@
       "dry": 0
     },
     "8480313": {
-      "last5": 6,
-      "games": 23,
+      "last5": 7,
+      "games": 24,
       "dry": 0
     },
     "8480800": {
@@ -877,9 +877,9 @@
       "dry": 1
     },
     "8482740": {
-      "last5": 11,
-      "games": 29,
-      "dry": 0
+      "last5": 8,
+      "games": 30,
+      "dry": 1
     },
     "8483445": {
       "last5": 6,
@@ -969,6 +969,17 @@
       "stat": "points",
       "value": 29,
       "target": 30
+    },
+    {
+      "id": 8480313,
+      "name": "Logan Thompson",
+      "team": "WSH",
+      "pos": "G",
+      "points": 19,
+      "owners": 6,
+      "stat": "wins",
+      "value": 14,
+      "target": 15
     },
     {
       "id": 8484153,
@@ -1068,17 +1079,6 @@
       "stat": "goals",
       "value": 4,
       "target": 5
-    },
-    {
-      "id": 8481559,
-      "name": "Jack Hughes",
-      "team": "NJD",
-      "pos": "F",
-      "points": 48,
-      "owners": 10,
-      "stat": "points",
-      "value": 48,
-      "target": 50
     }
   ],
   "odds": {
@@ -1086,94 +1086,94 @@
     "sims": 5000,
     "teams": {
       "usr_guillaume_brossard": {
-        "win": 33.7,
-        "podium": 68.7,
-        "projected": 1605
+        "win": 33.3,
+        "podium": 68.0,
+        "projected": 1610
       },
       "usr_sylvianne": {
-        "win": 27.8,
-        "podium": 62.4,
-        "projected": 1595
+        "win": 27.1,
+        "podium": 61.7,
+        "projected": 1599
       },
       "usr_michel_bry": {
-        "win": 10.6,
-        "podium": 39.7,
+        "win": 10.0,
+        "podium": 38.9,
         "projected": 1563
       },
       "usr_alexandre_comeau": {
-        "win": 6.8,
-        "podium": 33.6,
-        "projected": 1554
+        "win": 7.4,
+        "podium": 33.4,
+        "projected": 1555
       },
       "usr_elrick": {
-        "win": 7.9,
-        "podium": 32.9,
-        "projected": 1542
-      },
-      "usr_etienne": {
-        "win": 5.5,
-        "podium": 20.9,
-        "projected": 1531
+        "win": 7.1,
+        "podium": 31.6,
+        "projected": 1547
       },
       "usr_simon": {
-        "win": 3.7,
-        "podium": 21.4,
-        "projected": 1539
+        "win": 3.9,
+        "podium": 23.3,
+        "projected": 1544
+      },
+      "usr_etienne": {
+        "win": 6.8,
+        "podium": 22.5,
+        "projected": 1535
       },
       "usr_hugo_berube": {
-        "win": 0.2,
-        "podium": 2.1,
-        "projected": 1474
+        "win": 0.1,
+        "podium": 2.3,
+        "projected": 1476
       },
       "usr_jackson_gagnon": {
-        "win": 0.4,
+        "win": 0.3,
         "podium": 2.5,
-        "projected": 1459
-      },
-      "usr_eve": {
-        "win": 1.6,
-        "podium": 6.7,
         "projected": 1465
       },
-      "usr_marjolaine_comeau": {
-        "win": 0.1,
-        "podium": 1.0,
-        "projected": 1412
+      "usr_eve": {
+        "win": 1.8,
+        "podium": 6.9,
+        "projected": 1471
       },
       "usr_jolyne_brossard": {
         "win": 0.2,
-        "podium": 1.9,
-        "projected": 1424
-      },
-      "usr_vincent": {
-        "win": 0.3,
         "podium": 1.8,
-        "projected": 1399
+        "projected": 1430
+      },
+      "usr_marjolaine_comeau": {
+        "win": 0.1,
+        "podium": 0.9,
+        "projected": 1412
       },
       "usr_julien_berube": {
         "win": 0.3,
+        "podium": 1.4,
+        "projected": 1421
+      },
+      "usr_vincent": {
+        "win": 0.4,
         "podium": 1.7,
-        "projected": 1416
+        "projected": 1401
       },
       "usr_vicky": {
-        "win": 0.8,
-        "podium": 3.2,
-        "projected": 1404
+        "win": 0.9,
+        "podium": 3.7,
+        "projected": 1408
       },
       "usr_louise_trottier": {
-        "win": 0.1,
-        "podium": 0.5,
-        "projected": 1384
+        "win": 0.0,
+        "podium": 0.4,
+        "projected": 1380
       },
       "usr_florence": {
-        "win": 0.1,
-        "podium": 0.8,
-        "projected": 1376
+        "win": 0.2,
+        "podium": 1.0,
+        "projected": 1384
       },
       "usr_maddox_gagnon": {
         "win": 0.0,
         "podium": 0.1,
-        "projected": 1272
+        "projected": 1275
       }
     },
     "before": {
