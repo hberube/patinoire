@@ -4,8 +4,8 @@
 // It rearranges the page once at start-up by MOVING the existing containers into the new panels, so every
 // render function in app.js keeps finding its element by id. Old links (#bingo, #chart, #trades…) are
 // mapped to the section that now holds them. Styles: the body.v2 block in css/style.css.
-import { t, getLang } from "./i18n.js?v=20261216202657";
-import { esc } from "./util.js?v=20261216202657";
+import { t, getLang } from "./i18n.js?v=20261216202923";
+import { esc } from "./util.js?v=20261216202923";
 
 export const V2 = globalThis.POOL_LAYOUT !== "v1";
 export const SECTIONS = ["home", "standings", "tonight", "gazette", "team"];

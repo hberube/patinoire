@@ -1,7 +1,7 @@
 // feature: christmas (config.features.christmas; false turns it off). Holiday look from Dec 1 to Jan 6:
 // snow on the banner, a string of lights under it, a greeting and festive accents (css: "Christmas theme").
 // Add ?xmas to the address to see it outside those dates.
-import { applyStatic, t } from "./i18n.js?v=20261216202657";
+import { applyStatic, t } from "./i18n.js?v=20261216202923";
 
 export function inSeason(d = new Date()) {
   const m = d.getMonth() + 1, day = d.getDate();
@@ -43,7 +43,6 @@ export function applySeason() {
 }
 
 // 🎶 in the top bar: plays the music box (js/xmas_music.js, loaded only when first wanted).
-// Browsers only allow sound after a tap, so a visitor who left it on hears it from their first tap.
 function musicButton() {
   const lang = document.getElementById("btn-lang");
   if (!lang || document.getElementById("btn-music")) return;
@@ -52,7 +51,7 @@ function musicButton() {
   btn.className = "btn btn-sm btn-ghost";
   lang.before(btn);
   let mod;
-  const load = async () => (mod ||= await import("./xmas_music.js?v=20261216202657"));
+  const load = async () => (mod ||= await import("./xmas_music.js?v=20261216202923"));
   const show = on => {
     btn.textContent = "🎶";
     btn.title = btn.ariaLabel = t(on ? "xmasMusicOff" : "xmasMusicOn");
@@ -69,9 +68,16 @@ function musicButton() {
     localStorage.setItem("xmasMusic", on ? "on" : "off");
     set(on);
   });
-  if (localStorage.getItem("xmasMusic") === "on") {
-    const first = e => { if (e.target.closest?.("#btn-music")) return; set(true); };
-    document.addEventListener("pointerdown", first, { once: true, capture: true });
+  // On by default: it starts at the first tap or key press anywhere (browsers allow no sound before),
+  // unless this visitor turned it off. A first tap on 🎶 itself is left to the button.
+  if (localStorage.getItem("xmasMusic") !== "off") {
+    const first = e => {
+      document.removeEventListener("click", first, true);
+      document.removeEventListener("keydown", first, true);
+      if (!e.target.closest?.("#btn-music")) set(true);
+    };
+    document.addEventListener("click", first, true);
+    document.addEventListener("keydown", first, true);
   }
   // Any other sound (the radio show, the arena) stops the music box
   // (the radio's player is never added to the page, so this wraps play() rather than listening for events)

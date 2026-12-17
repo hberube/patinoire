@@ -6,11 +6,11 @@
 //   Mes regrets     in your team window: the best pick of each draft round against yours
 // Everything is computed from data the page already has. The app passes its helpers in (D), so this
 // module holds no copy of the site's logic. Off switches: config.features.{pourtoi,myGames,rival,regrets}.
-import { t, getLang } from "../i18n.js?v=20261216202657";
-import { esc, asset } from "../util.js?v=20261216202657";
-import { lookHtml, bindLook, confetti, accentColor } from "./look.js?v=20261216202657";  // feature: look
-import { badgesRow, freshHtml, dismissFresh, badgesHtml } from "./badges.js?v=20261216202657";  // feature: badges
-import { wrappedButton, openWrapped } from "./wrapped.js?v=20261216202657";  // feature: wrapped
+import { t, getLang } from "../i18n.js?v=20261216202923";
+import { esc, asset } from "../util.js?v=20261216202923";
+import { lookHtml, bindLook, confetti, accentColor } from "./look.js?v=20261216202923";  // feature: look
+import { badgesRow, freshHtml, dismissFresh, badgesHtml } from "./badges.js?v=20261216202923";  // feature: badges
+import { wrappedButton, openWrapped } from "./wrapped.js?v=20261216202923";  // feature: wrapped
 
 const on = (D, name) => D.S.config.features?.[name] !== false;
 const rivalKey = id => `patinoire_rival_${id}`;

@@ -4,11 +4,11 @@
 // Months follow the trophy case: the season's first few days (late September) count with October.
 // Each player's monthly points come from data/months.json (insights.py snapshots each month's start).
 // Off switch: config.features.wrapped.
-import { t, getLang, locale } from "../i18n.js?v=20261216202657";
-import { esc } from "../util.js?v=20261216202657";
-import { rivalOf } from "./me.js?v=20261216202657";
-import { achievements } from "./badges.js?v=20261216202657";
-import { accentColor } from "./look.js?v=20261216202657";
+import { t, getLang, locale } from "../i18n.js?v=20261216202923";
+import { esc } from "../util.js?v=20261216202923";
+import { rivalOf } from "./me.js?v=20261216202923";
+import { achievements } from "./badges.js?v=20261216202923";
+import { accentColor } from "./look.js?v=20261216202923";
 
 const SLIDE_MS = 6500;
 const on = D => D.S.config.features?.wrapped !== false;
