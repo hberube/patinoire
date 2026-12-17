@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:00:50Z",
+  "updated": "2026-12-17T00:50:34Z",
   "source": "ESPN",
   "players": [
     {
@@ -102,50 +102,6 @@
       "note": "out"
     },
     {
-      "id": 8476434,
-      "name": "John Gibson",
-      "team": "DET",
-      "pos": "G",
-      "status": "out",
-      "type": "Undisclosed",
-      "returnDate": "2026-12-17",
-      "noteDate": "2026-12-15",
-      "note": "Gibson (undisclosed) is day-to-day and won't be in the lineup for Tuesday's home matchup against the Kings, Ansar Khan of MLive.com reports."
-    },
-    {
-      "id": 8479314,
-      "name": "Matthew Tkachuk",
-      "team": "FLA",
-      "pos": "F",
-      "status": "out",
-      "type": "Upper Body",
-      "returnDate": "2026-12-19",
-      "noteDate": "2026-12-14",
-      "note": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports."
-    },
-    {
-      "id": 8476453,
-      "name": "Nikita Kucherov",
-      "team": "TBL",
-      "pos": "F",
-      "status": "out",
-      "type": "Upper Body",
-      "returnDate": "2026-12-17",
-      "noteDate": "2026-12-15",
-      "note": "out"
-    },
-    {
-      "id": 8480023,
-      "name": "Robert Thomas",
-      "team": "STL",
-      "pos": "F",
-      "status": "out",
-      "type": "Lower Body",
-      "returnDate": "2026-12-17",
-      "noteDate": "2026-12-15",
-      "note": "out"
-    },
-    {
       "id": 8476883,
       "name": "Andrei Vasilevskiy",
       "team": "TBL",
@@ -157,15 +113,48 @@
       "note": "Vasilevskiy was dealing with an undisclosed issue prior to Tuesday's game versus the Penguins before it was determined he couldn't play after one period, Gabby Shirley of the Lightning's official site reports."
     },
     {
-      "id": 8485406,
-      "name": "Porter Martone",
-      "team": "PHI",
+      "id": 8476434,
+      "name": "John Gibson",
+      "team": "DET",
+      "pos": "G",
+      "status": "dtd",
+      "type": "Undisclosed",
+      "returnDate": "2026-12-17",
+      "noteDate": "2026-12-16",
+      "note": "day-to-day"
+    },
+    {
+      "id": 8479314,
+      "name": "Matthew Tkachuk",
+      "team": "FLA",
       "pos": "F",
       "status": "dtd",
-      "type": "Illness",
-      "returnDate": "2026-12-16",
-      "noteDate": "2026-12-15",
+      "type": "Upper Body",
+      "returnDate": "2026-12-19",
+      "noteDate": "2026-12-16",
       "note": "day-to-day"
+    },
+    {
+      "id": 8476453,
+      "name": "Nikita Kucherov",
+      "team": "TBL",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Upper Body",
+      "returnDate": "2026-12-17",
+      "noteDate": "2026-12-16",
+      "note": "day-to-day"
+    },
+    {
+      "id": 8480023,
+      "name": "Robert Thomas",
+      "team": "STL",
+      "pos": "F",
+      "status": "dtd",
+      "type": "Lower Body",
+      "returnDate": "2026-12-17",
+      "noteDate": "2026-12-16",
+      "note": "Thomas (lower body) will travel with the Blues and might be an option for Thursday's game in Boston, per Lou Korac of NHL.com."
     }
   ]
 }
