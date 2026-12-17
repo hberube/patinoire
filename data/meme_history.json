@@ -1,23 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-01",
-      "category": "player",
-      "format": "versus",
-      "subject": {
-        "kind": "player",
-        "id": 8478398
-      },
-      "subject2": {
-        "kind": "player",
-        "id": 8478864
-      },
-      "fr": {
-        "no": "KYLE CONNOR, 38 PTS : 0 PARTICIPANT SUR 18. MÊME PAS PAR ERREUR",
-        "yes": "KAPRIZOV, 50 PTS, UN SEUL PROPRIO : VINCENT A GAGNÉ LA LOTO-HOCKEY"
-      }
-    },
-    {
       "gameDay": "2026-12-02",
       "category": "bingo",
       "format": "breaking",
@@ -140,6 +123,19 @@
       "fr": {
         "no": "MADDOX : 5 DE SES GARS MARQUENT, SA CARTE COCHE 1 CASE. BOGUE?",
         "yes": "JACKSON : 4 LIGNES AVEC 6 CASES. MARIE KONDO APPROUVE L'EFFICACITÉ"
+      }
+    },
+    {
+      "gameDay": "2026-12-16",
+      "category": "participant",
+      "format": "breaking",
+      "subject": {
+        "kind": "team",
+        "id": "usr_elrick"
+      },
+      "fr": {
+        "headline": "ÉGALITÉ DIABOLIQUE : ELRICK ET ALEX À 666 PTS",
+        "ticker": "SCOFIELD S'ÉVADE AU 4E · SOREL APPELLE UN EXORCISTE"
       }
     }
   ]
