@@ -15,6 +15,7 @@ import { badgesHtml } from "./me/badges.js";  // feature: badges (config.feature
 import { V2, setupLayout, resolveTab, afterShow, curveShown, sectionHidden, renderLayout } from "./layout.js";  // layout v2 (dev preview)
 import { renderAdvisor } from "./me/advisor.js";  // feature: advisor (config.features.advisor)
 import { whatIfHtml, renderWhatIf } from "./me/whatif.js";  // feature: whatif (config.features.whatif)
+import { applySeason } from "./season.js";  // feature: christmas (config.features.christmas)
 
 const S = {
   tab: "standings",
@@ -43,6 +44,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     document.querySelector("main").innerHTML = `<div class="card empty">${esc(t("loadError"))}</div>`;
     return;
   }
+  if (S.config.features?.christmas !== false) applySeason();  // feature: christmas
   S.trades ||= [];
   S.logos ||= {};
   S.pointsById = new Map((S.index || []).map(p => [p.id, p.points]));

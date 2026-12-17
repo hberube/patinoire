@@ -1091,3 +1091,47 @@ body.v2 .home-tile small { font-size: 12px; color: var(--text-3); line-height: 1
   body.v2 main { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
   body.v2 .home-tiles { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---------- Christmas theme (feature: christmas, js/season.js; Dec 1 to Jan 6) ---------- */
+body.xmas { --red: #c8102e; --xmas-green: #1f7a4d; --xmas-gold: #e8b94a; }
+body.xmas .hero::after {
+  background: linear-gradient(180deg, rgba(10, 40, 30, 0) 30%, rgba(13, 34, 64, .9) 100%);
+}
+body.xmas .xmas-snow { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+body.xmas .hero-inner { z-index: 2; padding-bottom: 22px; }
+body.xmas .hero h1::after { content: " 🎄"; font-size: .8em; }
+body.xmas .xmas-greet {
+  margin-top: 4px;
+  font: italic 700 clamp(15px, 2.2vw, 20px)/1.1 "Playfair Display", Georgia, serif;
+  color: var(--xmas-gold);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, .6);
+}
+/* String of lights: a wire with bulbs in four colours that twinkle in turn */
+body.xmas .xmas-lights {
+  position: absolute; left: 0; right: 0; bottom: 4px; z-index: 2; height: 16px;
+  display: flex; justify-content: space-around; pointer-events: none;
+  background: radial-gradient(ellipse 60% 120% at 50% -40%, transparent 70%, rgba(20, 30, 20, .9) 72%, transparent 76%) 0 0 / 2.5% 100% repeat-x;
+}
+body.xmas .xmas-lights i {
+  --c: #ff3b3b;
+  width: 7px; height: 11px; margin-top: 5px; border-radius: 50% 50% 45% 45%;
+  background: var(--c); box-shadow: 0 0 8px 2px var(--c);
+  animation: xmas-twinkle 2.4s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -.6s);
+}
+body.xmas .xmas-lights i[style*="--i:1"] { --c: #3ddc84; }
+body.xmas .xmas-lights i[style*="--i:2"] { --c: #ffd23f; }
+body.xmas .xmas-lights i[style*="--i:3"] { --c: #4cc3ff; }
+@keyframes xmas-twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .35; box-shadow: none; } }
+@media (prefers-reduced-motion: reduce) { body.xmas .xmas-lights i { animation: none; } }
+@media (max-width: 720px) { body.xmas .xmas-lights i:nth-child(2n) { display: none; } }
+/* Festive accents: candy-cane underline on the selected tab, green-and-red rule under the top bar */
+body.xmas .tab[aria-selected="true"] {
+  border-image: repeating-linear-gradient(135deg, var(--red) 0 8px, #fff 8px 16px) 0 0 3 0 / 0 0 3px 0;
+}
+body.xmas .topbar { box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--xmas-green) 70%, transparent); }
+body.xmas .section-head h2::before { content: "❄ "; color: var(--ice); font-size: .8em; }
+body.xmas .v2-bottom .tab[aria-selected="true"] {
+  border-image: repeating-linear-gradient(135deg, var(--red) 0 8px, #fff 8px 16px) 3 0 0 0 / 3px 0 0 0;
+}
+body.xmas .paper .section-head h2::before { content: none; }
