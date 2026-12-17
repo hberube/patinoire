@@ -138,7 +138,7 @@ def facts():
     goals = goals[:8] + [g for g in goals[8:] if isinstance(g["ownedBy"], list)][:6]
     return {"night": day, "games": games, "standings": standings, "poolGoals": goals,
             "milestonesNear": [short(m) for m in ins.get("milestones", [])][:6],
-            "awards": {k: short(v) for k, v in (ins.get("awards") or {}).items()},
+            "awards": {k: short(v) for k, v in (ins.get("awards") or {}).items() if v},
             "notes": "rankChange > 0 = climbed. lastNight = pool points gained last night. "
                      "awards: goldenPick = best pick owned by few, iceAnchor = cold rostered player "
                      "(dry = games without a point), snub = star nobody picked."}
