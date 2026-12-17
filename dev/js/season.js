@@ -1,7 +1,7 @@
 // feature: christmas (config.features.christmas; false turns it off). Holiday look from Dec 1 to Jan 6:
 // snow on the banner, a string of lights under it, a greeting and festive accents (css: "Christmas theme").
 // Add ?xmas to the address to see it outside those dates.
-import { applyStatic } from "./i18n.js?v=20261216194845";
+import { applyStatic, t } from "./i18n.js?v=20261216202657";
 
 export function inSeason(d = new Date()) {
   const m = d.getMonth() + 1, day = d.getDate();
@@ -39,6 +39,47 @@ export function applySeason() {
   hero.appendChild(lights);
 
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) snow(hero);
+  musicButton();
+}
+
+// 🎶 in the top bar: plays the music box (js/xmas_music.js, loaded only when first wanted).
+// Browsers only allow sound after a tap, so a visitor who left it on hears it from their first tap.
+function musicButton() {
+  const lang = document.getElementById("btn-lang");
+  if (!lang || document.getElementById("btn-music")) return;
+  const btn = document.createElement("button");
+  btn.id = "btn-music";
+  btn.className = "btn btn-sm btn-ghost";
+  lang.before(btn);
+  let mod;
+  const load = async () => (mod ||= await import("./xmas_music.js?v=20261216202657"));
+  const show = on => {
+    btn.textContent = "🎶";
+    btn.title = btn.ariaLabel = t(on ? "xmasMusicOff" : "xmasMusicOn");
+    btn.classList.toggle("on", on);
+  };
+  const set = async on => {
+    const m = await load();
+    on ? m.startMusic() : m.stopMusic();
+    show(on);
+  };
+  show(false);
+  btn.addEventListener("click", () => {
+    const on = !(mod && mod.isPlaying());
+    localStorage.setItem("xmasMusic", on ? "on" : "off");
+    set(on);
+  });
+  if (localStorage.getItem("xmasMusic") === "on") {
+    const first = e => { if (e.target.closest?.("#btn-music")) return; set(true); };
+    document.addEventListener("pointerdown", first, { once: true, capture: true });
+  }
+  // Any other sound (the radio show, the arena) stops the music box
+  // (the radio's player is never added to the page, so this wraps play() rather than listening for events)
+  const play = HTMLMediaElement.prototype.play;
+  HTMLMediaElement.prototype.play = function (...args) {
+    if (mod?.isPlaying()) set(false);
+    return play.apply(this, args);
+  };
 }
 
 // Light snowfall drawn on a canvas inside the banner only (it never covers the standings)

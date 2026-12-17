@@ -1135,3 +1135,8 @@ body.xmas .v2-bottom .tab[aria-selected="true"] {
   border-image: repeating-linear-gradient(135deg, var(--red) 0 8px, #fff 8px 16px) 3 0 0 0 / 3px 0 0 0;
 }
 body.xmas .paper .section-head h2::before { content: none; }
+body.xmas #btn-music { font-size: 16px; padding-left: 8px; padding-right: 8px; opacity: .55; filter: grayscale(.6); }
+body.xmas #btn-music.on { opacity: 1; filter: none; }
+body.xmas #btn-music.on { animation: xmas-bob 1.2s ease-in-out infinite; }
+@keyframes xmas-bob { 50% { transform: translateY(-2px) rotate(-8deg); } }
+@media (prefers-reduced-motion: reduce) { body.xmas #btn-music.on { animation: none; } }
