@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-02",
-      "category": "bingo",
-      "format": "breaking",
-      "subject": {
-        "kind": "team",
-        "id": "usr_guillaume_brossard"
-      },
-      "fr": {
-        "headline": "LASER KIWIS : PANNE DE COURANT TOTALE",
-        "ticker": "GUILLAUME : 0 PT, 0 CASE · MAMAN GIRAFE ÉTIRE LE COU À 7 PTS"
-      }
-    },
-    {
       "gameDay": "2026-12-03",
       "category": "participant",
       "format": "classic",
@@ -136,6 +123,19 @@
       "fr": {
         "headline": "ÉGALITÉ DIABOLIQUE : ELRICK ET ALEX À 666 PTS",
         "ticker": "SCOFIELD S'ÉVADE AU 4E · SOREL APPELLE UN EXORCISTE"
+      }
+    },
+    {
+      "gameDay": "2026-12-17",
+      "category": "player",
+      "format": "classic",
+      "subject": {
+        "kind": "player",
+        "id": 8478398
+      },
+      "fr": {
+        "top": "KYLE CONNOR : 44 PTS, 0 PROPRIÉTAIRE",
+        "bottom": "LE POOL EST PARTI SANS LUI : « MAMAN, J'AI RATÉ LE REPÊCHAGE »"
       }
     }
   ]
