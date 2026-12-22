@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-03",
-      "category": "participant",
-      "format": "classic",
-      "subject": {
-        "kind": "team",
-        "id": "usr_simon"
-      },
-      "fr": {
-        "top": "ÉTIENNE ET SIMON : 559 PTS, 14 HIER CHACUN",
-        "bottom": "LE MÈME DES SPIDER-MAN QUI SE POINTENT, VERSION GRISONNANTE"
-      }
-    },
-    {
       "gameDay": "2026-12-04",
       "category": "bingo",
       "format": "breaking",
@@ -136,6 +123,19 @@
       "fr": {
         "top": "KYLE CONNOR : 44 PTS, 0 PROPRIÉTAIRE",
         "bottom": "LE POOL EST PARTI SANS LUI : « MAMAN, J'AI RATÉ LE REPÊCHAGE »"
+      }
+    },
+    {
+      "gameDay": "2026-12-21",
+      "category": "participant",
+      "format": "breaking",
+      "subject": {
+        "kind": "team",
+        "id": "usr_julien_berube"
+      },
+      "fr": {
+        "headline": "NO REGRETZKYS GLISSE AU 14E... PAR 1 POINT",
+        "ticker": "597-596 · NOUVEAU NOM D'ÉQUIPE : « MAUDITS REGRETZKYS »"
       }
     }
   ]
