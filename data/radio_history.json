@@ -1,125 +1,6 @@
 {
   "shows": [
     {
-      "gameDay": "2026-12-07",
-      "lines": [
-        {
-          "host": "jean",
-          "line": "[excited] Bonjour la famille, ici les Ondes de la Patinoire! 4 games hier soir, pis le New Jersey en plante 9 aux Rangers, 9 à 2!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Bonjour, c'est Sylvie. Les Rangers ont trouvé la soirée longue. Pis 2 games en tirs de barrage: le Colorado gagne 2 à 1 chez les Islanders, pis Columbus 3 à 2 à Tampa."
-        },
-        {
-          "host": "jean",
-          "line": "Pis Washington bat Vancouver 4 à 2. Mais pas de Canadien hier soir. [sighs] Je sais pas quoi faire de mes mains."
-        },
-        {
-          "host": "sylvie",
-          "line": "Tiens ton café, Jean. Le classement: Guillaume fait 4 points, Sylvianne 3, pis l'écart monte à 10."
-        },
-        {
-          "host": "jean",
-          "line": "Mais Michel en fait 6, la meilleure soirée du pool! Il revient à 7 de Sylvianne pis à 17 du sommet!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Le canard est sorti de l'étang. Il marche pas vite, mais il marche. Pis Jolyne fait 4 points, rejoint Vincent à 528 pis lui prend le 12e."
-        },
-        {
-          "host": "jean",
-          "line": "[gasps] Pis Étienne garde le 6e, 588 contre 586 pour Simon!"
-        },
-        {
-          "host": "sylvie",
-          "line": "La garde partagée est finie, Étienne a gardé les enfants toute la fin de semaine. Pis Vicky fait juste 1 point, pis Louise la rejoint à 506."
-        },
-        {
-          "host": "jean",
-          "line": "Hugo fait 3 points, Jackson 4! Hugo garde le 8e, 567 contre 564! Pis Maddox fait 1 point, toujours dernier avec 457!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Hugo, ta haie de cèdres a perdu une branche. On est revenus à 3 points."
-        },
-        {
-          "host": "jean",
-          "line": "[excited] Le bingo! 18 cartes, pis triple égalité au sommet: Étienne, Florence pis Vicky, 3 lignes sur 5 cases chacun!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Vicky a pas perdu ses habitudes, elle les a juste déménagées au bingo. Pis Florence, l'entracte est fini, le spectacle recommence."
-        },
-        {
-          "host": "jean",
-          "line": "Pis Hugo passe proche: 4 cases, zéro ligne! Après 2 victoires de suite!"
-        },
-        {
-          "host": "sylvie",
-          "line": "[chuckles] Les crampons ont glissé sur la glace. Pis Maddox ferme la marche, 3 cases, zéro ligne."
-        },
-        {
-          "host": "jean",
-          "line": "La course au prix, après 50 soirées! Étienne pis Florence prennent la tête avec 6 victoires! Sylvianne suit avec 5!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Étienne était sorti de la photo de famille, le voilà revenu, pis au centre. Pis Michel a 92 lignes, le plus gros total du pool, sans être sur le podium."
-        },
-        {
-          "host": "jean",
-          "line": "[excited] L'infirmerie, pis une bonne nouvelle! Ivan Demidov, du Canadien, passe d'absent à incertain, prévu aujourd'hui! Pour 15 d'entre vous!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Lâche pas, Ivan. Pis Ève, ton lampion a marché. Garde le briquet proche, c'est pas encore signé."
-        },
-        {
-          "host": "jean",
-          "line": "Les beaux buts! Euh, aucun joueur du pool a marqué hier soir. Mais Jack Hughes fait 2 passes, pis Alex Tuch aussi!"
-        },
-        {
-          "host": "sylvie",
-          "line": "[sarcastic] Thomas a parti un mouvement. Tout le pool fait du bénévolat pour des marqueurs que personne a."
-        },
-        {
-          "host": "jean",
-          "line": "Pis Vasilevskiy, un gardien, fait une passe sur le but de Mikheyev! Un moment historique!"
-        },
-        {
-          "host": "sylvie",
-          "line": "C'est même pas un gardien du Canadien, Jean. Pis Makar sert Kadri, pis Knies sert Werenski."
-        },
-        {
-          "host": "jean",
-          "line": "On se retrouve demain matin! Evan Bouchard, d'Edmonton, est à 1 point de 50, pour 10 d'entre vous! Pis Crosby est à 1 but de 10, pour 7!"
-        },
-        {
-          "host": "sylvie",
-          "line": "[laughs] Pis Hugo, 3 points d'avance pis 4 cases pour rien. Rattache tes lacets, pis cette fois, serre-les. À demain!"
-        }
-      ],
-      "injured": {
-        "8479542": "ir",
-        "8484144": "ir",
-        "8480012": "ir",
-        "8479345": "ir",
-        "8479407": "ir",
-        "8477492": "ir",
-        "8480830": "dtd",
-        "8486067": "dtd",
-        "8484984": "dtd",
-        "8475913": "dtd",
-        "8477940": "dtd"
-      },
-      "awards": {
-        "goldenPick": 8478864,
-        "iceAnchor": 8477939,
-        "snub": 8478398
-      }
-    },
-    {
       "gameDay": "2026-12-08",
       "lines": [
         {
@@ -806,6 +687,124 @@
         {
           "host": "sylvie",
           "line": "[laughs] Pis Edmonton a même pas joué hier. Leon, pour une fois, t'as une excuse. À demain!"
+        }
+      ],
+      "injured": {
+        "8479542": "ir",
+        "8484144": "ir",
+        "8477956": "ir",
+        "8479345": "ir",
+        "8478864": "ir",
+        "8477492": "ir",
+        "8484984": "out",
+        "8476883": "dtd",
+        "8480012": "dtd",
+        "8479314": "dtd",
+        "8480023": "dtd"
+      },
+      "awards": {
+        "goldenPick": 8478864,
+        "snub": 8478398
+      }
+    },
+    {
+      "gameDay": "2026-12-22",
+      "lines": [
+        {
+          "host": "jean",
+          "line": "[excited] Bonjour la famille, c'est les Ondes de la Patinoire! 11 games hier soir, pis tenez-vous bien: le Canadien a joué!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Bonjour, c'est Sylvie. Oui, Jean, ton club existe encore. Il perd 4 à 3 en prolongation à Columbus."
+        },
+        {
+          "host": "jean",
+          "line": "Mais il ramasse un point! Une défaite en prolongation, c'est une victoire morale historique!"
+        },
+        {
+          "host": "sylvie",
+          "line": "[sarcastic] Une victoire morale, ça s'affiche pas au classement, Jean. Los Angeles écrase le Minnesota 9 à 3, Détroit bat Toronto 6 à 3, pis Dallas bat Calgary 5 à 2."
+        },
+        {
+          "host": "jean",
+          "line": "Pis les Islanders battent Boston 5 à 2, San Jose bat Seattle 5 à 2, pis Anaheim bat Vegas 3 à 1!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Les Rangers battent le New Jersey 3 à 2, Buffalo gagne 4 à 3 à Pittsburgh. Pis 2 fusillades: Saint-Louis gagne à Tampa, Winnipeg gagne à Nashville."
+        },
+        {
+          "host": "jean",
+          "line": "Le classement! 11 games, ça doit brasser en masse!"
+        },
+        {
+          "host": "sylvie",
+          "line": "[sighs] Zéro point de bougé, Jean. Guillaume 701, Sylvianne 691, Michel 677. Le pool a regardé 11 games comme on regarde la météo."
+        },
+        {
+          "host": "jean",
+          "line": "On a reçu un appel de Guillaume ce matin! Il demande si on peut arrêter la saison drette là."
+        },
+        {
+          "host": "sylvie",
+          "line": "[chuckles] Demande refusée. Sylvianne a rappelé juste après pour dire que 10 points, ça se reprend avant le réveillon."
+        },
+        {
+          "host": "jean",
+          "line": "Pis Maddox, toujours dernier à 520."
+        },
+        {
+          "host": "sylvie",
+          "line": "Pis seulement 70 lignes de bingo, le moins du pool. Maddox, même la chance te fait faire du banc."
+        },
+        {
+          "host": "jean",
+          "line": "[excited] Le bingo! Sylvie, donne-moi un gagnant!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Pas de bingo hier soir, Jean. Ça fait 3 émissions de suite. Les fourchettes à fondue commencent à trouver les cartes collantes."
+        },
+        {
+          "host": "jean",
+          "line": "La course au prix reste pareille après 58 soirées: Louise pis Florence à 7 victoires, Jolyne à 6!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Pis ton meneur, Guillaume, a juste 82 lignes. Premier au pool, absent du podium du bingo. On peut pas toute avoir, mon Guillaume."
+        },
+        {
+          "host": "jean",
+          "line": "[gasps] L'infirmerie! Aucun nouveau blessé, aucun changement d'état, aucun retour au jeu!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Mais le Canadien perd en prolongation sans Ivan Demidov. Ève, ton nom d'équipe a un tiers de ses joueurs à l'infirmerie."
+        },
+        {
+          "host": "jean",
+          "line": "Pis le Minnesota en accorde 9 sans Kirill Kaprizov! Pis Boston en accorde 5 sans David Pastrnak!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Kirill, David, soignez-vous bien. Pendant ce temps-là, vos gardiens font du temps supplémentaire non payé."
+        },
+        {
+          "host": "jean",
+          "line": "Les beaux buts du pool!"
+        },
+        {
+          "host": "sylvie",
+          "line": "[whispers] Aucun à rapporter, Jean. Le bingo pis les beaux buts font la grève ensemble, en solidarité."
+        },
+        {
+          "host": "jean",
+          "line": "On se retrouve demain matin! Anaheim bat Vegas, mais Cutter Gauthier est encore à 1 but de 30, Leo Carlsson à 1 but de 10, pis Mitch Marner à 1 point de 40!"
+        },
+        {
+          "host": "sylvie",
+          "line": "[laughs] Pis Los Angeles en met 9, mais Adrian Kempe est encore à 9 buts. Adrian, ils t'ont prêté la rondelle juste pour la photo? À demain!"
         }
       ],
       "injured": {
