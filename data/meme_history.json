@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-04",
-      "category": "bingo",
-      "format": "breaking",
-      "subject": {
-        "kind": "team",
-        "id": "usr_sylvianne"
-      },
-      "fr": {
-        "headline": "MAMAN GIRAFE : 6 CASES, 5 LIGNES, 0 GASPILLAGE",
-        "ticker": "ÉGALE LOUISE ET MARJO À 5 GAINS · DESJARDINS VEUT SES TRUCS"
-      }
-    },
-    {
       "gameDay": "2026-12-05",
       "category": "participant",
       "format": "classic",
@@ -136,6 +123,19 @@
       "fr": {
         "headline": "NO REGRETZKYS GLISSE AU 14E... PAR 1 POINT",
         "ticker": "597-596 · NOUVEAU NOM D'ÉQUIPE : « MAUDITS REGRETZKYS »"
+      }
+    },
+    {
+      "gameDay": "2026-12-22",
+      "category": "player",
+      "format": "classic",
+      "subject": {
+        "kind": "player",
+        "id": 8477960
+      },
+      "fr": {
+        "top": "LES KINGS EN METTENT 9. KEMPE EN A... 9",
+        "bottom": "À UN BUT DE 10 DANS UN 9-3. SES 5 PROPRIOS : « T'AVAIS PAS FAIM? »"
       }
     }
   ]
