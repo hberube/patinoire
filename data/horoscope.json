@@ -1,140 +1,117 @@
 {
-  "day": "2026-12-23",
-  "generatedAt": "2026-12-23T16:06:59Z",
+  "day": "2026-12-24",
+  "generatedAt": "2026-12-24T16:06:38Z",
   "signs": {
     "usr_guillaume_brossard": {
-      "fr": "L'Étoile polaire ne bouge jamais, et toi non plus : aucun match ce soir, ton trône reste gelé à 10 points devant Maman Girafe. Connor McDavid, en feu, peut se reposer sur ses lauriers. Conseil : dors avec ta tuque sur la table de chevet, au cas où. ⭐",
-      "en": "Polaris never moves, and neither do you: no games tonight, so your throne stays frozen 10 points ahead of Maman Girafe. Connor McDavid, red-hot, gets to put his feet up. Advice: sleep with your toque on the nightstand, just in case. ⭐",
+      "fr": "Orion le chasseur range son arc pour le réveillon : aucun match, et ton coussin de 10 points sur Maman Girafe passe Noël bien emballé. Leon Draisaitl, en feu, reste ton plus beau cadeau sous le sapin. Conseil : déballe tes cadeaux avec des gants de gardien. 🎁",
+      "en": "Orion the hunter shelves his bow for Christmas Eve: no games, and your 10-point cushion over Maman Girafe stays gift-wrapped. Red-hot Leon Draisaitl is still the best present under your tree. Tip: unwrap your gifts wearing goalie gloves. 🎁",
       "lucky": "",
       "pucks": 4
     },
     "usr_sylvianne": {
-      "fr": "Saturne fait tourner ses anneaux comme tes 101 lignes de bingo, et ce soir, aucun match ne viendra les déranger. Les Laser Kiwis, à 10 points, restent à portée de cou de girafe. Conseil : compte tes biscuits de Noël deux fois avant de les manger. 🪐",
-      "en": "Saturn spins its rings like your 101 bingo lines, and with zero games tonight, nobody's touching them. The Laser Kiwis, 10 points up, stay within giraffe-neck reach. Advice: count your Christmas cookies twice before eating them. 🪐",
+      "fr": "Neptune, géante glacée, fige le classement pour le réveillon : les Laser Kiwis à 10 points devant, les Ducks à 14 derrière, et ta girafe surveille les deux de là-haut. Conseil : accroche une boule de Noël à chacune de tes oreilles.",
+      "en": "Neptune, the frozen giant, locks the standings for Christmas Eve: Laser Kiwis 10 points up, Les Ducks 14 back, and your giraffe keeps an eye on both from way up there. Tip: hang a Christmas ornament from each ear.",
       "lucky": "",
       "pucks": 3
     },
     "usr_michel_bry": {
-      "fr": "Le Taureau rumine au pâturage : 5 points hier, Maman Girafe à 14 devant, Michael Scofield à 11 derrière, et pas un seul match pour brasser l'enclos ce soir. Conseil : fais le tour de ton salon à reculons pour inverser la tendance. 🐂",
-      "en": "Taurus is chewing cud in the pasture: 5 points last night, Maman Girafe 14 ahead, Michael Scofield 11 behind, and not a single game tonight to shake the fence. Advice: walk around your living room backwards to reverse the trend. 🐂",
+      "fr": "Le Corbeau croasse sur ta clôture : Maman Girafe à 14 devant, Michael Scofield à 11 derrière, et pas une rondelle lancée ce soir. Andrei Vasilevskiy, au jour le jour, savoure le congé. Conseil : cache une clémentine dans chaque bas de Noël.",
+      "en": "The Crow caws on your fence: Maman Girafe 14 ahead, Michael Scofield 11 behind, and not a single puck dropped tonight. Day-to-day Andrei Vasilevskiy enjoys the holiday break. Tip: hide a clementine in every Christmas stocking.",
       "lucky": "",
       "pucks": 2
     },
     "usr_elrick": {
-      "fr": "Io, lune volcanique, gronde encore de tes 6 points d'hier. Ce soir, le volcan dort : aucun match, et les Ducks restent à 11 points à l'horizon. Conseil : réchauffe tes mitaines sur le calorifère, une à la fois. 🌋",
-      "en": "Io, the volcanic moon, is still rumbling from your 6 points last night. Tonight the volcano naps: no games, and the Ducks stay 11 points out on the horizon. Advice: warm your mittens on the radiator, one at a time. 🌋",
-      "lucky": "",
-      "pucks": 5
-    },
-    "usr_alexandre_comeau": {
-      "fr": "L'Hydre, monstre aux mille têtes, flaire tes 666 points, le chiffre de la Bête, à égalité avec Michael Scofield. Aucun match ce soir pour exorciser tes 2 points d'hier. Conseil : bénis ta télécommande avec une goutte d'eau du robinet.",
-      "en": "Hydra, the many-headed monster, sniffs out your 666 points, the number of the Beast, tied with Michael Scofield. No games tonight to exorcise last night's 2 points. Advice: bless your remote with a drop of tap water.",
-      "lucky": "",
-      "pucks": 1
-    },
-    "usr_simon": {
-      "fr": "Le Capricorne, chèvre à la barbe grisonnante, broute tranquille : Sorel à 7 points devant, The titi master à 2 derrière, aucun match pour bousculer le troupeau. Leon Draisaitl, en feu, garde sa flamme au chaud. Conseil : porte tes pantoufles inversées. 🐐",
-      "en": "Capricorn, the goat with the greying beard, grazes in peace: Sorel 7 ahead, The titi master 2 behind, no games to rattle the herd. Leon Draisaitl, red-hot, keeps his flame on low. Advice: wear your slippers on the wrong feet. 🐐",
+      "fr": "Le Compas, petite constellation d'arpenteur, mesure tes 91 lignes de bingo au millimètre près. Ce soir, aucun match : Sorel reste collé à toi, 666 contre 666. Conseil : trace un cœur dans le givre de ta fenêtre avec ton coude. ❄️",
+      "en": "The Compass, a tiny surveyor's constellation, measures your 91 bingo lines down to the millimetre. No games tonight: Sorel stays glued to you, 666 to 666. Tip: draw a heart in your window frost using only your elbow. ❄️",
       "lucky": "",
       "pucks": 3
     },
+    "usr_alexandre_comeau": {
+      "fr": "Le Petit Renard se faufile dans ta cheminée : Michael Scofield à égalité, les Grisonnants à 7 sous tes pieds, et pas de match pour bouger quoi que ce soit. Brandon Hagel passe le réveillon en famille. Conseil : laisse des carottes aux rennes, mais en purée. 🦊",
+      "en": "The Little Fox sneaks down your chimney: tied with Michael Scofield, Grisonnants 7 below, and no games to shake anything loose. Brandon Hagel spends Christmas Eve with family. Tip: leave carrots for the reindeer, but mashed. 🦊",
+      "lucky": "",
+      "pucks": 2
+    },
+    "usr_simon": {
+      "fr": "Arcturus, géante orange et doyenne respectée du ciel, souffle tes 76 bougies… pardon, lignes de bingo. The titi master reste à 2 points, figé par le réveillon comme toi. Conseil : fais jouer ton disque de Noël à la mauvaise vitesse. 🕯️",
+      "en": "Arcturus, the sky's respected orange elder, blows out your 76 candles… sorry, bingo lines. The titi master stays 2 points back, frozen by Christmas Eve just like you. Tip: play your Christmas record at the wrong speed. 🕯️",
+      "lucky": "",
+      "pucks": 1
+    },
     "usr_etienne": {
-      "fr": "Le Lynx, aux yeux perçants, fixe les Grisonnants à 2 petits points sans cligner, bien assis sur 24 points de coussin. Aucun match ce soir : la filature continue en pyjama. Conseil : espionne ta rue avec des jumelles en rouleaux de papier de toilette. 🐾",
-      "en": "The Lynx, with laser eyes, stares at the Grisonnants just 2 points away without blinking, perched on a 24-point cushion. No games tonight: the stakeout continues in pajamas. Advice: watch your street through toilet-paper-roll binoculars. 🐾",
+      "fr": "Callisto, la lune la plus cabossée de Jupiter, encaisse sans broncher : rien ne bouge ce soir, les Grisonnants restent à 2 points devant. Elias Pettersson, au jour le jour, s'offre une tranche de dinde méritée. Conseil : coiffe ton chat d'une boucle de cadeau. 🎀",
+      "en": "Callisto, Jupiter's most dented moon, takes the hit without flinching: nothing moves tonight, Grisonnants stay 2 points ahead. Day-to-day Elias Pettersson treats himself to a well-earned turkey slice. Tip: put a gift bow on your cat. 🎀",
       "lucky": "",
       "pucks": 4
     },
     "usr_hugo_berube": {
-      "fr": "Le Grand Chien, constellation des bouviers fidèles, garde les Anglers à 10 points derrière ta clôture. The titi master trotte à 24 devant, mais ce soir, aucun match : sieste de chien au pied du sapin. Conseil : tourne trois fois sur toi-même avant de t'asseoir. 🐕",
-      "en": "Canis Major, constellation of loyal herding dogs, keeps the Anglers 10 points behind your fence. The titi master trots 24 ahead, but no games tonight: dog nap under the tree. Advice: spin around three times before sitting down. 🐕",
+      "fr": "Le Phénix renaît de ses cendres, comme ta saison qui couve sous tes 3 points d'hier. Sans match ce soir, les Anglers restent coincés à 10 points derrière toi. Connor Bedard réveillonne au chaud. Conseil : fais cuire tes toasts en pyjama de hockey. 🔥",
+      "en": "The Phoenix rises from the ashes, like your season smouldering under last night's 3 points. No games tonight, so Les Anglers stay stuck 10 points behind you. Connor Bedard celebrates Christmas Eve somewhere cozy. Tip: make your toast in hockey pyjamas. 🔥",
       "lucky": "",
       "pucks": 2
     },
     "usr_jackson_gagnon": {
-      "fr": "Les Poissons mordent à l'hameçon du repos : aucun match ce soir, l'équipe d'Ève reste à 4 points derrière ta chaloupe et 88 lignes de bingo dorment dans ton coffre à pêche. Conseil : chuchote à ton bol de céréales pour ne pas effrayer le poisson. 🎣",
-      "en": "Pisces takes the bait of a night off: no games tonight, Ève's team stays 4 points behind your rowboat, and 88 bingo lines sit in your tackle box. Advice: whisper to your cereal bowl so you don't scare the fish. 🎣",
+      "fr": "Le Toucan, constellation australe au bec trop grand, picore les 4 points qui te séparent de l'équipe d'Ève. Connor McDavid, en feu, garde la braise allumée même sans match ce soir. Conseil : mange ta bûche de Noël en commençant par le milieu. 🦜",
+      "en": "The Toucan, a southern constellation with an oversized beak, pecks at the 4 points between you and Ève's team. Red-hot Connor McDavid keeps the embers glowing even with no games tonight. Tip: eat your Yule log starting from the middle. 🦜",
       "lucky": "",
-      "pucks": 5
+      "pucks": 3
     },
     "usr_eve": {
-      "fr": "Mercure entre en rétrograde dans la zone neutre : aucun match ce soir, donc les 4 points jusqu'aux Anglers attendront. Ton coussin de 16 points sur SkiBum, lui, ne fond pas. Conseil : mets une tuque de père Noël sur ta bouilloire.",
-      "en": "Mercury goes retrograde in the neutral zone: no games tonight, so the 4 points to the Anglers will have to wait. Your 16-point cushion over SkiBum isn't melting, though. Advice: put a Santa hat on your kettle.",
-      "lucky": "",
-      "pucks": 1
-    },
-    "usr_jolyne_brossard": {
-      "fr": "Une aurore boréale danse sur tes pentes : Alexander Barkov, en feu, garde la poudreuse chaude même sans match ce soir. mchb reste à 5 points sous ton remonte-pente. Conseil : fais trois virages en chasse-neige avant d'aller te coucher. 🌌",
-      "en": "An aurora borealis dances over your slopes: Alexander Barkov, red-hot, keeps the powder warm even with no games tonight. mchb stays 5 points below your T-bar. Advice: do three snowplow turns before bed. 🌌",
+      "fr": "Les Gémeaux trouvent ça petit, deux : ton équipe porte trois noms, dont celui d'Ivan Demidov, qui passe le réveillon au repos. Les Anglers restent à 4 points, pas de match pour les rattraper. Conseil : signe tes cartes de Noël avec un trait d'union de trop.",
+      "en": "Gemini thinks two is small-time: your team name has three, including Ivan Demidov, who's resting up for the holidays. Les Anglers stay 4 points ahead with no games to chase them. Tip: sign your Christmas cards with one extra hyphen.",
       "lucky": "",
       "pucks": 4
     },
-    "usr_marjolaine_comeau": {
-      "fr": "La Lune en croissant sait qu'on grossit un peu chaque soir, même après ton petit point d'hier. Pas de match ce soir : les HabsRoller restent collés à 1 point, mais ils ne peuvent pas bouger non plus. Conseil : mange un croissant en regardant le ciel. 🌙",
-      "en": "The crescent Moon knows you grow a little every night, even after last night's lone point. No games tonight: the HabsRoller stay glued 1 point back, but they can't move either. Advice: eat a croissant while staring at the sky. 🌙",
+    "usr_jolyne_brossard": {
+      "fr": "La Licorne galope dans la poudreuse du réveillon : 5 points hier, et mchb toujours à 5 derrière ta luge. Alexander Barkov, en feu, chauffe le chalet en attendant la reprise. Conseil : mets des patins à ton sapin pour qu'il glisse jusqu'à la cuisine. 🦄",
+      "en": "The Unicorn gallops through Christmas Eve powder: 5 points last night, and mchb still 5 behind your sled. Red-hot Alexander Barkov keeps the chalet warm until play resumes. Tip: strap skates on your tree so it glides into the kitchen. 🦄",
       "lucky": "",
-      "pucks": 2
+      "pucks": 5
+    },
+    "usr_marjolaine_comeau": {
+      "fr": "La Lyre accorde ses cordes pour les cantiques : ton petit point d'hier fait une note discrète, mais les HabsRoller, à 1 point, ne pourront pas chanter plus fort ce soir. Trêve des confiseurs. Conseil : siffle « Minuit, chrétiens » au lieu de le chanter. 🎵",
+      "en": "The Lyre tunes up for carols: your lone point last night was a quiet note, but the HabsRoller, 1 point back, can't sing any louder tonight either. Holiday truce. Tip: whistle \"O Holy Night\" instead of singing it. 🎵",
+      "lucky": "",
+      "pucks": 1
     },
     "usr_vincent": {
-      "fr": "Le Soleil, deux jours après le solstice, rallonge les journées pendant que tes 81 lignes de bingo forment une grille de sudoku parfaite (9 × 9). Aucun match ce soir pour la remplir. Conseil : signe tes cartes de Noël en chiffres romains. ☀️",
-      "en": "The Sun, two days past the solstice, is stretching the days while your 81 bingo lines form a perfect 9×9 sudoku grid. No games tonight to fill it in. Advice: sign your holiday cards in Roman numerals. ☀️",
+      "fr": "Le Sextant fait le point : un point derrière mchb, un point devant No Regretzkys, te voilà pile entre deux cadeaux. Nick Suzuki, en feu, garde la Sainte-Flanelle au chaud pendant la trêve. Conseil : emballe ta télécommande et fais semblant d'être surpris.",
+      "en": "The Sextant takes a reading: one point behind mchb, one ahead of No Regretzkys, perfectly wedged between two presents. Red-hot Nick Suzuki keeps the Habs jersey warm during the break. Tip: gift-wrap your remote and act surprised.",
       "lucky": "",
       "pucks": 3
     },
     "usr_julien_berube": {
-      "fr": "Cérès, déesse des moissons, engrange tes 94 lignes de bingo au grenier. Les HabsRoller à 1 point devant et les PhD fatiguées à 3 derrière passent la soirée comme toi : sans match. Conseil : range tes tuques par ordre alphabétique de couleur. 🌾",
-      "en": "Ceres, goddess of the harvest, stores your 94 bingo lines in the barn. The HabsRoller 1 ahead and the PhD fatiguées 3 behind spend the evening just like you: gameless. Advice: sort your toques alphabetically by color. 🌾",
-      "lucky": "",
-      "pucks": 5
-    },
-    "usr_vicky": {
-      "fr": "La Petite Ourse hiberne, et les PhD fatiguées aussi : aucun match ce soir, enfin une nuit complète. Tes 9 points d'avance sur les huards gardent la tanière au chaud. Conseil : ajoute des notes de bas de page à ta liste de cadeaux. 🐻",
-      "en": "Ursa Minor is hibernating, and so are the PhD fatiguées: no games tonight, finally a full night's sleep. Your 9-point lead over the huards keeps the den cozy. Advice: add footnotes to your gift list. 🐻",
-      "lucky": "",
-      "pucks": 1
-    },
-    "usr_louise_trottier": {
-      "fr": "Spica, l'épi brillant de la Vierge, scintille à 9 points des PhD fatiguées. Nick Suzuki, en feu, garde le moteur chaud pendant cette soirée sans match. Conseil : décore ton sapin avec des pinces à linge. 🌟",
-      "en": "Spica, the bright spike of Virgo, twinkles 9 points below the PhD fatiguées. Nick Suzuki, red-hot, keeps the engine warm through a gameless night. Advice: decorate your tree with clothespins. 🌟",
+      "fr": "Le Loup hurle à la lune de Noël, mais sans regret : les HabsRoller à 1 point devant, les PhD fatiguées à 3 derrière, tout le monde au réveillon. Sebastian Aho, en feu, garde la tanière tiède. Conseil : chante « Vive le vent » en accéléré. 🐺",
+      "en": "The Wolf howls at the Christmas moon, but with no regrets: HabsRoller 1 point up, PhD fatiguées 3 back, everyone at the holiday table. Red-hot Sebastian Aho keeps the den toasty. Tip: sing \"Jingle Bells\" on fast-forward. 🐺",
       "lucky": "",
       "pucks": 4
     },
+    "usr_vicky": {
+      "fr": "Le Microscope, vraie constellation australe, scrute tes données : 9 points d'avance sur les huards, résultat statistiquement significatif. Macklin Celebrini, en feu, rédige la conclusion pendant la trêve. Conseil : cite tes sources en offrant tes cadeaux. 🔬",
+      "en": "The Microscope, a real southern constellation, reviews your data: a 9-point lead over Les huards, statistically significant. Red-hot Macklin Celebrini drafts the conclusion over the break. Tip: cite your sources when handing out gifts. 🔬",
+      "lucky": "",
+      "pucks": 5
+    },
+    "usr_louise_trottier": {
+      "fr": "Le Paon déploie ses plumes australes pour le réveillon : The Eras Tour est à égalité avec toi, 584 partout, et personne ne jouera ce soir pour briser le nœud. Les PhD fatiguées restent à 9 points. Conseil : coiffe-toi avec une fourchette à dinde. 🦚",
+      "en": "The Peacock fans its southern feathers for Christmas Eve: The Eras Tour is tied with you at 584, and nobody plays tonight to break the knot. PhD fatiguées stay 9 points up. Tip: comb your hair with a turkey fork. 🦚",
+      "lucky": "",
+      "pucks": 2
+    },
     "usr_florence": {
-      "fr": "Vesta, gardienne du foyer, te laisse souffler entre deux dates de la tournée : aucun match ce soir. Macklin Celebrini, en feu, garde la scène allumée, et tes 83 lignes de bingo servent de setlist. Conseil : salue ton sapin après chaque chanson. 🎶",
-      "en": "Vesta, keeper of the hearth, gives you a break between tour dates: no games tonight. Macklin Celebrini, red-hot, keeps the stage lit, and your 83 bingo lines double as a setlist. Advice: take a bow to your Christmas tree after every song. 🎶",
+      "fr": "La Chevelure de Bérénice se fait tresser pour l'entracte de Noël : 64 points de coussin sur SK|MADDOXG, la tournée peut souffler. Matthew Tkachuk, au jour le jour, profite de la pause entre deux spectacles. Conseil : fais un rappel après chaque bouchée de tourtière. 🎤",
+      "en": "Berenice's Hair gets braided for the Christmas intermission: a 64-point cushion over SK|MADDOXG, so the tour can breathe. Day-to-day Matthew Tkachuk enjoys the break between shows. Tip: demand an encore after every bite of tourtière. 🎤",
       "lucky": "",
       "pucks": 3
     },
     "usr_maddox_gagnon": {
-      "fr": "Encelade, petite lune glacée, crache des geysers même loin du Soleil. Sebastian Aho, en feu, couve la même énergie, et tes 70 lignes de bingo n'attendent qu'à jaillir. Pas de match ce soir. Conseil : bois ton chocolat chaud avec une paille en spirale. ❄️",
-      "en": "Enceladus, a tiny icy moon, shoots geysers even far from the Sun. Sebastian Aho, red-hot, carries the same energy, and your 70 bingo lines are ready to erupt. No games tonight. Advice: sip your hot chocolate through a curly straw. ❄️",
+      "fr": "Hercule, héros des douze travaux, s'en découvre un treizième : remonter 64 points. Le réveillon offre une pause, et David Pastrnak la prend au chaud. Tes 70 lignes de bingo gardent le compte. Conseil : laisse un verre de lait au père Noël, mais au chocolat. 🥛",
+      "en": "Hercules, hero of twelve labours, finds a thirteenth: climbing 64 points. Christmas Eve offers a breather, and David Pastrnak takes it somewhere warm. Your 70 bingo lines keep score. Tip: leave Santa a glass of milk, but make it chocolate. 🥛",
       "lucky": "",
-      "pucks": 2
+      "pucks": 1
     }
   },
   "past": [
-    {
-      "day": "2026-12-18",
-      "fr": {
-        "usr_guillaume_brossard": "Sirius, l'étoile la plus brillante du ciel, te reconnaît comme une collègue de travail : 1er rang, 10 points devant Maman Girafe. Matt Boldy reçoit Anaheim pour polir ta couronne. Conseil : salue ton grille-pain d'un hochement de tête solennel.",
-        "usr_sylvianne": "La Girafe, constellation bien réelle, étire le cou vers les Laser Kiwis, à 10 points. Tage Thompson reçoit Montréal pour te faire grandir d'un cran, et 101 lignes de bingo te gardent au chaud. Conseil : bois ton café avec une très longue paille. 🦒",
-        "usr_michel_bry": "Pégase déploie ses ailes au-dessus du Colorado : Martin Necas reçoit la Caroline pour te faire survoler les 14 points qui te séparent de Maman Girafe. Michael Scofield galope à 11 derrière. Conseil : colle des sabots en carton à tes pantoufles.",
-        "usr_elrick": "Ganymède, plus grosse lune du système solaire, sent quelqu'un lui coller à l'orbite : Sorel est à égalité, 0 point d'écart. Cutter Gauthier débarque au Minnesota pour te donner un pas d'avance. Conseil : lace tes bottes en double nœud, puis en triple.",
-        "usr_alexandre_comeau": "Altaïr, œil perçant de l'Aigle, repère Michael Scofield à égalité parfaite et les Grisonnants à 7 points sous tes serres. Rasmus Dahlin reçoit Montréal pour te faire prendre de l'altitude. Conseil : plane les bras ouverts du salon à la cuisine. 🦅",
-        "usr_simon": "Pluton, déclassée mais jamais à la retraite, salue l'expérience : Sidney Crosby reçoit Seattle pour montrer aux jeunes comment ça marche. Sorel est à 7 points devant, The titi master à 2 dans ton dos. Conseil : raconte « dans mon temps » à ton chat. 🐈",
-        "usr_etienne": "Titan, lune brumeuse aux lacs de méthane, cache bien son jeu : les Grisonnants ne sont qu'à 2 points devant, et 24 points de coussin dorment derrière. Filip Forsberg se rend à New York pour dissiper le brouillard. Conseil : mange tes céréales avec des baguettes. 🥢",
-        "usr_hugo_berube": "La comète de Halley ne passe qu'aux 76 ans, mais toi, tu as déjà aligné 84 lignes de bingo cette saison. Leo Carlsson se rend au Minnesota pour allonger ta queue de lumière vers The titi master, à 24 points. Conseil : fais une brassée de bas pareils seulement. ☄️",
-        "usr_jackson_gagnon": "Le Dauphin, petite constellation joueuse, fait des bonds à 10 points des Crazy Blue Heelers, mais l'équipe d'Ève nage à 4 derrière. Andrei Svechnikov débarque au Colorado pour te faire surfer la vague. Conseil : siffle en ultrasons pendant les pubs. 🐬",
-        "usr_eve": "Vénus, la plus brillante des planètes, illumine ton armée de 13 joueurs en uniforme ce soir. Mitch Marner reçoit les Islanders pour grignoter les 4 points qui te séparent des Anglers. Conseil : complimente ton aspirateur avant de passer le balai.",
-        "usr_jolyne_brossard": "Capella, étoile du Cocher, conduit ton télésiège vers l'équipe d'Ève, à 16 points, pendant que mchb reste à 5 en bas de la pente. Steven Stamkos se rend à New York pour damer la piste. Conseil : mets tes lunettes de ski pour couper les oignons. 🎿",
-        "usr_marjolaine_comeau": "L'Horloge, constellation australe, fait tic-tac : les HabsRoller ne sont qu'à 1 point derrière. Cole Caufield se rend à Buffalo pour remonter le ressort et rattraper SkiBum, à 5 points. Conseil : avance ta montre d'une minute pour prendre de l'avance. ⏰",
-        "usr_vincent": "Régulus, cœur du Lion, rugit : Nick Suzuki est en feu et se rend à Buffalo, avec 11 autres de tes joueurs en uniforme ce soir. mchb n'est qu'à 1 point, sors les griffes. Conseil : brosse ta crinière imaginaire avant la mise au jeu. 🦁",
-        "usr_julien_berube": "La Flèche, minuscule constellation, n'a besoin que d'un point pour atteindre les HabsRoller. Quinn Hughes reçoit Anaheim pour décocher de la pointe, et les PhD fatiguées restent à 3 derrière. Conseil : vise ton panier à linge avec tes bas roulés en boule. 🎯",
-        "usr_vicky": "Andromède et ses mille milliards d'étoiles se sentent petites devant tes 16 joueurs ce soir : personne n'en aligne plus. Sebastian Aho, en feu, débarque au Colorado pour combler les 3 points jusqu'à No Regretzkys. Conseil : fais réviser ta liste d'épicerie par les pairs.",
-        "usr_louise_trottier": "La Grue, grand oiseau du ciel austral, plonge avec toi dans le lac du classement : The Eras Tour est collée à 0 point. Lane Hutson se rend à Buffalo pour te faire refaire surface vers les PhD fatiguées, à 9. Conseil : lance un cri de huard en sortant de la douche.",
-        "usr_florence": "Mimas, petite lune au cratère géant, laisse sa marque : les huards ont pile ton total, 0 point d'écart. Mark Stone reçoit les Islanders à Vegas, ville des spectacles, pour une autre date à guichets fermés. Conseil : salue ton facteur comme une foule de stade.",
-        "usr_maddox_gagnon": "Éris, planète naine au fin fond du système solaire, connaît les longs trajets : 64 points jusqu'à The Eras Tour. Avec 16 joueurs ce soir, Ryan O'Reilly se rend à New York pour démarrer le moteur. Conseil : mange ton dessert avant ton souper, pour une fois."
-      }
-    },
     {
       "day": "2026-12-22",
       "fr": {
@@ -179,6 +156,29 @@
         "usr_louise_trottier": "Spica, l'épi brillant de la Vierge, scintille à 9 points des PhD fatiguées. Nick Suzuki, en feu, garde le moteur chaud pendant cette soirée sans match. Conseil : décore ton sapin avec des pinces à linge. 🌟",
         "usr_florence": "Vesta, gardienne du foyer, te laisse souffler entre deux dates de la tournée : aucun match ce soir. Macklin Celebrini, en feu, garde la scène allumée, et tes 83 lignes de bingo servent de setlist. Conseil : salue ton sapin après chaque chanson. 🎶",
         "usr_maddox_gagnon": "Encelade, petite lune glacée, crache des geysers même loin du Soleil. Sebastian Aho, en feu, couve la même énergie, et tes 70 lignes de bingo n'attendent qu'à jaillir. Pas de match ce soir. Conseil : bois ton chocolat chaud avec une paille en spirale. ❄️"
+      }
+    },
+    {
+      "day": "2026-12-24",
+      "fr": {
+        "usr_guillaume_brossard": "Orion le chasseur range son arc pour le réveillon : aucun match, et ton coussin de 10 points sur Maman Girafe passe Noël bien emballé. Leon Draisaitl, en feu, reste ton plus beau cadeau sous le sapin. Conseil : déballe tes cadeaux avec des gants de gardien. 🎁",
+        "usr_sylvianne": "Neptune, géante glacée, fige le classement pour le réveillon : les Laser Kiwis à 10 points devant, les Ducks à 14 derrière, et ta girafe surveille les deux de là-haut. Conseil : accroche une boule de Noël à chacune de tes oreilles.",
+        "usr_michel_bry": "Le Corbeau croasse sur ta clôture : Maman Girafe à 14 devant, Michael Scofield à 11 derrière, et pas une rondelle lancée ce soir. Andrei Vasilevskiy, au jour le jour, savoure le congé. Conseil : cache une clémentine dans chaque bas de Noël.",
+        "usr_elrick": "Le Compas, petite constellation d'arpenteur, mesure tes 91 lignes de bingo au millimètre près. Ce soir, aucun match : Sorel reste collé à toi, 666 contre 666. Conseil : trace un cœur dans le givre de ta fenêtre avec ton coude. ❄️",
+        "usr_alexandre_comeau": "Le Petit Renard se faufile dans ta cheminée : Michael Scofield à égalité, les Grisonnants à 7 sous tes pieds, et pas de match pour bouger quoi que ce soit. Brandon Hagel passe le réveillon en famille. Conseil : laisse des carottes aux rennes, mais en purée. 🦊",
+        "usr_simon": "Arcturus, géante orange et doyenne respectée du ciel, souffle tes 76 bougies… pardon, lignes de bingo. The titi master reste à 2 points, figé par le réveillon comme toi. Conseil : fais jouer ton disque de Noël à la mauvaise vitesse. 🕯️",
+        "usr_etienne": "Callisto, la lune la plus cabossée de Jupiter, encaisse sans broncher : rien ne bouge ce soir, les Grisonnants restent à 2 points devant. Elias Pettersson, au jour le jour, s'offre une tranche de dinde méritée. Conseil : coiffe ton chat d'une boucle de cadeau. 🎀",
+        "usr_hugo_berube": "Le Phénix renaît de ses cendres, comme ta saison qui couve sous tes 3 points d'hier. Sans match ce soir, les Anglers restent coincés à 10 points derrière toi. Connor Bedard réveillonne au chaud. Conseil : fais cuire tes toasts en pyjama de hockey. 🔥",
+        "usr_jackson_gagnon": "Le Toucan, constellation australe au bec trop grand, picore les 4 points qui te séparent de l'équipe d'Ève. Connor McDavid, en feu, garde la braise allumée même sans match ce soir. Conseil : mange ta bûche de Noël en commençant par le milieu. 🦜",
+        "usr_eve": "Les Gémeaux trouvent ça petit, deux : ton équipe porte trois noms, dont celui d'Ivan Demidov, qui passe le réveillon au repos. Les Anglers restent à 4 points, pas de match pour les rattraper. Conseil : signe tes cartes de Noël avec un trait d'union de trop.",
+        "usr_jolyne_brossard": "La Licorne galope dans la poudreuse du réveillon : 5 points hier, et mchb toujours à 5 derrière ta luge. Alexander Barkov, en feu, chauffe le chalet en attendant la reprise. Conseil : mets des patins à ton sapin pour qu'il glisse jusqu'à la cuisine. 🦄",
+        "usr_marjolaine_comeau": "La Lyre accorde ses cordes pour les cantiques : ton petit point d'hier fait une note discrète, mais les HabsRoller, à 1 point, ne pourront pas chanter plus fort ce soir. Trêve des confiseurs. Conseil : siffle « Minuit, chrétiens » au lieu de le chanter. 🎵",
+        "usr_vincent": "Le Sextant fait le point : un point derrière mchb, un point devant No Regretzkys, te voilà pile entre deux cadeaux. Nick Suzuki, en feu, garde la Sainte-Flanelle au chaud pendant la trêve. Conseil : emballe ta télécommande et fais semblant d'être surpris.",
+        "usr_julien_berube": "Le Loup hurle à la lune de Noël, mais sans regret : les HabsRoller à 1 point devant, les PhD fatiguées à 3 derrière, tout le monde au réveillon. Sebastian Aho, en feu, garde la tanière tiède. Conseil : chante « Vive le vent » en accéléré. 🐺",
+        "usr_vicky": "Le Microscope, vraie constellation australe, scrute tes données : 9 points d'avance sur les huards, résultat statistiquement significatif. Macklin Celebrini, en feu, rédige la conclusion pendant la trêve. Conseil : cite tes sources en offrant tes cadeaux. 🔬",
+        "usr_louise_trottier": "Le Paon déploie ses plumes australes pour le réveillon : The Eras Tour est à égalité avec toi, 584 partout, et personne ne jouera ce soir pour briser le nœud. Les PhD fatiguées restent à 9 points. Conseil : coiffe-toi avec une fourchette à dinde. 🦚",
+        "usr_florence": "La Chevelure de Bérénice se fait tresser pour l'entracte de Noël : 64 points de coussin sur SK|MADDOXG, la tournée peut souffler. Matthew Tkachuk, au jour le jour, profite de la pause entre deux spectacles. Conseil : fais un rappel après chaque bouchée de tourtière. 🎤",
+        "usr_maddox_gagnon": "Hercule, héros des douze travaux, s'en découvre un treizième : remonter 64 points. Le réveillon offre une pause, et David Pastrnak la prend au chaud. Tes 70 lignes de bingo gardent le compte. Conseil : laisse un verre de lait au père Noël, mais au chocolat. 🥛"
       }
     }
   ]
