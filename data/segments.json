@@ -1,26 +1,26 @@
 {
-  "week": "2026-11-30",
-  "generatedAt": "2026-12-06T08:39:00Z",
+  "week": "2026-12-21",
+  "generatedAt": "2026-12-27T08:36:50Z",
   "segments": {
     "usr_guillaume_brossard": {
-      "duration": 28,
+      "duration": 25,
       "engine": "elevenlabs",
       "lines": [
         {
           "host": "sylvie",
-          "line": "Le trône du pool, 612 points, appartient à Guillaume. Mais ce matin, le roi a un petit problème."
+          "line": "Guillaume, premier au classement avec 701 points. Les Laser Kiwis, c'est pas des fruits, c'est des projectiles."
         },
         {
           "host": "jean",
-          "line": "Un problème majeur, Sylvie! Vicky mène le duel 54 à 48! Le château est assiégé!"
+          "line": "[excited] Et Jack Hughes, 10 points en 5 matchs! Moment historique, Sylvie!"
         },
         {
           "host": "sylvie",
-          "line": "Pas de panique. Jack Hughes a 12 points en 5 matchs. Ton laser est chargé à bloc."
+          "line": "Bon, MacKinnon et Robert Thomas sont blessés. On leur souhaite un prompt retour."
         },
         {
           "host": "jean",
-          "line": "Et William Nylander, 6 matchs sans point, te doit une grosse soirée. Ce soir, Guillaume, le roi contre-attaque!"
+          "line": "Ton duel contre Elrick est à 0 à 0. Ce soir, Guillaume, le trône se défend!"
         }
       ]
     },
@@ -30,371 +30,375 @@
       "lines": [
         {
           "host": "jean",
-          "line": "[excited] 14 lignes de bingo! Sylvianne, c'est le meilleur total de la semaine! Je n'en reviens pas!"
+          "line": "Sylvianne! Deuxième au classement, à seulement 10 points du sommet!"
         },
         {
           "host": "sylvie",
-          "line": "Normal, Jean. Une girafe voit toutes les cases de haut."
+          "line": "Maman Girafe voit loin. C'est pratique quand on regarde vers la première place."
         },
         {
           "host": "jean",
-          "line": "Et le duel contre Michel? 44 à 44! Égalité parfaite avant les matchs de ce soir!"
+          "line": "Pis Mikko Rantanen, 9 points en 5 matchs. Il porte la girafe sur son dos!"
         },
         {
           "host": "sylvie",
-          "line": "Avec McDavid, Rantanen et Bouchard à 9 points chacun, tu as de quoi garder la tête haute. Pour une girafe, c'est facile."
+          "line": "[chuckles] Contre Alexandre, c'est 0 à 0. MacKinnon est blessé, courage à lui. Mais ce soir, Sylvianne, tu peux viser haut."
         }
       ]
     },
     "usr_michel_bry": {
-      "duration": 25,
+      "duration": 27,
       "engine": "elevenlabs",
       "lines": [
         {
           "host": "sylvie",
-          "line": "Michel, on a vérifié 3 fois. 44 à 44 contre Sylvianne. Une égalité parfaite."
+          "line": "Michel, tes Ducks sont bien alignés. Troisième au classement, 677 points."
         },
         {
           "host": "jean",
-          "line": "C'est un western, Sylvie! 2 duellistes, une rue poussiéreuse, et les matchs de ce soir pour trancher!"
+          "line": "Pis Leon Draisaitl, 7 points en 5 matchs! Le canard vole en formation!"
         },
         {
           "host": "sylvie",
-          "line": "Ton arme secrète : Jack Hughes, 12 points en 5 matchs. Un canard en or massif."
+          "line": "Elias Pettersson est sur la touche. On lui envoie une bonne soupe chaude."
         },
         {
           "host": "jean",
-          "line": "On pense fort à Mark Stone, blessé. Mais ce soir, Michel, tes Ducks vont s'envoler!"
-        }
-      ]
-    },
-    "usr_alexandre_comeau": {
-      "duration": 26,
-      "engine": "elevenlabs",
-      "lines": [
-        {
-          "host": "jean",
-          "line": "Alerte dans le ciel de Sorel! Un épervier fond sur sa proie!"
+          "line": "Ton duel contre Vicky? 0 à 0. Ce soir, on sort les ailes!"
         },
         {
           "host": "sylvie",
-          "line": "Traduction : Alexandre mène son duel 51 à 42 contre Florence. 9 points de coussin."
-        },
-        {
-          "host": "jean",
-          "line": "Et 11 lignes de bingo! Alexandre, tu ne chasses pas les cases, tu les attrapes en plein vol!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Même sans Connor Bedard, à qui on souhaite un bon retour. Garde les ailes grandes ouvertes ce soir."
+          "line": "[laughs] Coin coin, Michel. Ça veut dire bonne chance."
         }
       ]
     },
     "usr_elrick": {
-      "duration": 29,
+      "duration": 27,
+      "engine": "elevenlabs",
+      "lines": [
+        {
+          "host": "jean",
+          "line": "Elrick, ce soir, c'est un duel contre le numéro 1, Guillaume! Pis c'est 0 à 0!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Ton équipe s'appelle Michael Scofield. Si quelqu'un a un plan d'évasion, c'est bien toi."
+        },
+        {
+          "host": "jean",
+          "line": "Et Wyatt Johnston, 8 points en 5 matchs. Le complice parfait!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Demidov est blessé, on lui souhaite un retour rapide. Quatrième, 666 points. Le plan se déroule, Elrick."
+        }
+      ]
+    },
+    "usr_alexandre_comeau": {
+      "duration": 25,
       "engine": "elevenlabs",
       "lines": [
         {
           "host": "sylvie",
-          "line": "Elrick, ton équipe s'appelle Michael Scofield. Et cette semaine, personne n'a pu s'évader de ton plan."
+          "line": "Fait cocasse, Alexandre. 666 points, exactement comme Elrick. Pourtant, t'es cinquième."
         },
         {
           "host": "jean",
-          "line": "55 points! Premier ex aequo sur 18! Moment historique, Sylvie! On va en parler à nos petits-enfants!"
+          "line": "Égalité parfaite! Moment historique!"
         },
         {
           "host": "sylvie",
-          "line": "Le duel contre Maddox : 55 à 34. 21 points de coussin. Ton plan était tatoué sur le dos."
+          "line": "Tes Éperviers ont Jack Hughes, 10 points en 5 matchs. Ça plane haut."
         },
         {
           "host": "jean",
-          "line": "Et William Nylander dort encore. Imagine quand il va se réveiller, Elrick!"
+          "line": "Contre Sylvianne, c'est 0 à 0. Bedard est blessé, on pense à lui. Mais ce soir, l'épervier fonce sur sa proie!"
         }
       ]
     },
     "usr_simon": {
-      "duration": 25,
+      "duration": 23,
       "engine": "elevenlabs",
       "lines": [
         {
-          "host": "sylvie",
-          "line": "Simon, ton équipe promettait des méchants. Promesse tenue : 54 points, 3e sur 18."
-        },
-        {
           "host": "jean",
-          "line": "Méchante semaine! Contre Vincent, tu mènes 54 à 40! 14 points d'avance! C'est du jamais vu!"
+          "line": "[excited] Simon! Sixième au classement, pis à 7 petits points d'Elrick et Alexandre!"
         },
         {
           "host": "sylvie",
-          "line": "Jack Hughes, 12 points en 5 matchs, fait le gros du travail. On envoie du courage à Brandon Hagel, blessé."
+          "line": "7 points. Une bonne soirée de Mikko Rantanen, pis c'est réglé. Il en a 9 en 5 matchs."
         },
         {
           "host": "jean",
-          "line": "Ce soir, Simon, tu n'as qu'à profiter du spectacle!"
+          "line": "Brandon Hagel est blessé, on lui souhaite un bon retour."
+        },
+        {
+          "host": "sylvie",
+          "line": "Ton duel contre Jackson est à 0 à 0. Ce soir, Simon, tes Méchants ont la permission d'être méchants."
         }
       ]
     },
     "usr_etienne": {
-      "duration": 27,
-      "engine": "elevenlabs",
-      "lines": [
-        {
-          "host": "sylvie",
-          "line": "[whispers] Étienne, on parle tout bas, parce que c'est serré. 45 à 43 contre Louise."
-        },
-        {
-          "host": "jean",
-          "line": "2 points! 2 petits points! J'ai le cœur qui bat comme en finale de la Coupe Stanley!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Respire, Jean. Étienne a McDavid et Rantanen, 9 points chacun en 5 matchs. Et 8 lignes de bingo."
-        },
-        {
-          "host": "jean",
-          "line": "Ce soir, Étienne, tu protèges le fort. Et le fort est solide!"
-        }
-      ]
-    },
-    "usr_hugo_berube": {
-      "duration": 27,
-      "engine": "elevenlabs",
-      "lines": [
-        {
-          "host": "sylvie",
-          "line": "Hugo, c'est ton pool, alors on va être gentils. 36 points cette semaine, c'est une petite récolte."
-        },
-        {
-          "host": "jean",
-          "line": "[sighs] Avec Connor Bedard et Nathan MacKinnon blessés, tes Heelers boitent un peu. Prompt rétablissement, les gars."
-        },
-        {
-          "host": "sylvie",
-          "line": "Mais regarde le duel contre Marjolaine : 37 à 36. 1 seul point d'écart."
-        },
-        {
-          "host": "jean",
-          "line": "1 point, Hugo! Un seul but de Jack Hughes ce soir, et c'est la remontée historique du fondateur!"
-        }
-      ]
-    },
-    "usr_jackson_gagnon": {
-      "duration": 22,
-      "engine": "elevenlabs",
-      "lines": [
-        {
-          "host": "sylvie",
-          "line": "Jackson, les Anglers ont eu une semaine de pêche tranquille. 38 points au bout de la ligne."
-        },
-        {
-          "host": "jean",
-          "line": "Pas de panique! Contre Julien, il te manque 8 points. 8! Un pêcheur patient rattrape ça en une soirée!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Et ton meilleur appât s'appelle Jack Hughes : 12 points en 5 matchs."
-        },
-        {
-          "host": "jean",
-          "line": "Ce soir, tu lances ta ligne, Jackson. Je te prédis une prise historique!"
-        }
-      ]
-    },
-    "usr_eve": {
       "duration": 25,
       "engine": "elevenlabs",
       "lines": [
         {
-          "host": "jean",
-          "line": "Eve, ton équipe porte le nom de Connor McDavid. Et lui, il te le rend bien : 9 points en 5 matchs!"
-        },
-        {
           "host": "sylvie",
-          "line": "Plus Evan Bouchard, 9 points aussi, et 9 lignes de bingo. Eve, le chiffre 9 t'adore."
+          "line": "Étienne, petite question. C'est quoi exactement, un titi master?"
         },
         {
           "host": "jean",
-          "line": "Le duel contre Jolyne, 55 à 44, c'est une pente à remonter."
+          "line": "C'est un gars qui a Connor McDavid, 8 points en 5 matchs! Voilà!"
         },
         {
           "host": "sylvie",
-          "line": "Mais avec McDavid dans ton nom de famille, la remontée, c'est génétique."
+          "line": "[laughs] Réponse acceptée. Septième au classement, 657 points."
+        },
+        {
+          "host": "jean",
+          "line": "Ton duel contre Eve est à 0 à 0, pis elle aussi a McDavid! Choc des titans ce soir! Le maître va parler!"
         }
       ]
     },
-    "usr_julien_berube": {
-      "duration": 27,
+    "usr_hugo_berube": {
+      "duration": 23,
+      "engine": "elevenlabs",
+      "lines": [
+        {
+          "host": "jean",
+          "line": "Hugo! Le pool porte ton nom! On parle au grand patron!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Prudence, Jean. On veut garder notre job."
+        },
+        {
+          "host": "jean",
+          "line": "Huitième, 633 points, pis Jack Hughes avec 10 points en 5 matchs!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Contre Jolyne, c'est 0 à 0. Bedard est blessé, prompt rétablissement. Tes Crazy Blue Heelers sont des chiens de berger. Ce soir, on rassemble les points."
+        }
+      ]
+    },
+    "usr_jackson_gagnon": {
+      "duration": 20,
       "engine": "elevenlabs",
       "lines": [
         {
           "host": "sylvie",
-          "line": "Le nom de ton équipe, Julien : No Regretzkys. Et vraiment, aucun regret cette semaine. 46 points."
+          "line": "Jackson, tes Anglers sont à la pêche. Et t'as pogné un gros poisson : Jack Hughes."
         },
         {
           "host": "jean",
-          "line": "Tu mènes contre Jackson 46 à 38! Wayne Gretzky lui-même se lèverait pour applaudir!"
+          "line": "10 points en 5 matchs! Un trophée à accrocher au mur du chalet!"
         },
         {
           "host": "sylvie",
-          "line": "Jack Hughes, 12 points en 5 matchs. Pas la Merveille, mais une petite merveille quand même."
+          "line": "Neuvième, 623 points. Ton duel contre Simon est à 0 à 0."
         },
         {
           "host": "jean",
-          "line": "On pense à Brandon Hagel, blessé. Ce soir, Julien, tu finis le travail. Sans regret!"
+          "line": "Ce soir, Jackson, tu lances ta ligne, pis la victoire mord à l'hameçon!"
         }
       ]
     },
-    "usr_vincent": {
+    "usr_eve": {
+      "duration": 20,
+      "engine": "elevenlabs",
+      "lines": [
+        {
+          "host": "jean",
+          "line": "Eve! Ton équipe porte le nom de McDavid, pis McDavid te le rend : 8 points en 5 matchs!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Ça s'appelle de la loyauté. Nick Suzuki aussi, 8 points."
+        },
+        {
+          "host": "jean",
+          "line": "Dixième, 619 points. Pis contre Étienne, c'est 0 à 0!"
+        },
+        {
+          "host": "sylvie",
+          "line": "[chuckles] Ton nom d'équipe est long, Eve. Mais ce soir, la soirée pourrait être courte pour Étienne."
+        }
+      ]
+    },
+    "usr_jolyne_brossard": {
+      "duration": 25,
+      "engine": "elevenlabs",
+      "lines": [
+        {
+          "host": "sylvie",
+          "line": "Jolyne, ton duel de la semaine, c'est contre Hugo. Le boss du pool."
+        },
+        {
+          "host": "jean",
+          "line": "Pis c'est 0 à 0! Un moment historique se prépare ce soir!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Alexander Barkov, 7 points en 5 matchs. Wyatt Johnston, 8. Ta descente est bien fartée."
+        },
+        {
+          "host": "jean",
+          "line": "Matthew Tkachuk est blessé, on lui souhaite un bon retour. Mais ce soir, Jolyne, c'est hors piste vers la victoire!"
+        }
+      ]
+    },
+    "usr_marjolaine_comeau": {
       "duration": 29,
       "engine": "elevenlabs",
       "lines": [
         {
           "host": "jean",
-          "line": "[laughs] Vincent, ton équipe s'appelle les HabsRoller, et cette semaine, c'était les montagnes russes!"
+          "line": "Marjolaine, douzième, 598 points. Pis ton adversaire Vincent? 597!"
         },
         {
           "host": "sylvie",
-          "line": "40 points. Contre Simon, il en manque 14. Et William Nylander en est à 6 matchs sans point."
+          "line": "1 point d'écart. À ce niveau-là, c'est pas une avance, c'est une politesse."
         },
         {
           "host": "jean",
-          "line": "Il te doit une soirée, Vincent! Une grosse soirée!"
+          "line": "[excited] Duel à 0 à 0 entre voisins de classement! Historique!"
         },
         {
           "host": "sylvie",
-          "line": "Heureusement, Wyatt Johnston et Quinn Hughes ont 8 points chacun. Tout le monde est attaché. La remontée commence ce soir."
+          "line": "T'as Jack Hughes, 10 points en 5 matchs, pis Nick Suzuki, 8. Bedard est blessé, courage. Ce soir, ton point d'avance va faire des petits."
         }
       ]
     },
-    "usr_jolyne_brossard": {
-      "duration": 26,
+    "usr_vincent": {
+      "duration": 25,
       "engine": "elevenlabs",
       "lines": [
         {
           "host": "sylvie",
-          "line": "Jolyne, ta semaine est une piste double diamant. 55 points, première ex aequo sur 18."
+          "line": "Vincent, t'es à 1 seul point de Marjolaine. Et devine qui t'affrontes cette semaine?"
         },
         {
           "host": "jean",
-          "line": "Elle a descendu ça en ligne droite, Sylvie! Sans bâtons! Historique!"
+          "line": "Marjolaine! C'est le destin, Vincent! Duel à 0 à 0!"
         },
         {
           "host": "sylvie",
-          "line": "Contre Eve, tu mènes 55 à 44. Et Wyatt Johnston, 8 points en 5 matchs, te sert de remonte-pente."
+          "line": "Ton équipe s'appelle les HabsRoller, pis Nick Suzuki roule : 8 points en 5 matchs."
         },
         {
           "host": "jean",
-          "line": "On pense à Andrei Svechnikov, blessé. Ce soir, Jolyne, tu fais la dernière descente en reine!"
+          "line": "Kaprizov pis Bedard sont blessés, on leur souhaite un prompt retour. Mais ce soir, le Tricolore te pousse en avant!"
         }
       ]
     },
-    "usr_marjolaine_comeau": {
-      "duration": 27,
-      "engine": "elevenlabs",
-      "lines": [
-        {
-          "host": "jean",
-          "line": "Arrêtez tout! Marjolaine mène son duel contre Hugo, le grand patron du pool lui-même!"
-        },
-        {
-          "host": "sylvie",
-          "line": "37 à 36. 1 point. Le plus petit coussin de l'histoire des coussins."
-        },
-        {
-          "host": "jean",
-          "line": "Petit, mais en or, Sylvie! En or!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Jack Hughes, 12 points en 5 matchs, garde la porte. Evan Bouchard, 9 points, surveille la ligne bleue. Ce soir, Marjolaine, tu peux battre l'organisateur."
-        }
-      ]
-    },
-    "usr_florence": {
+    "usr_julien_berube": {
       "duration": 23,
       "engine": "elevenlabs",
       "lines": [
         {
-          "host": "sylvie",
-          "line": "Florence, ton équipe, c'est le Eras Tour. Cette semaine, c'était plutôt l'ère de la patience."
-        },
-        {
           "host": "jean",
-          "line": "42 points cette semaine, et contre Alexandre, il en manque 9. Rien d'impossible!"
+          "line": "Julien! No Regretzkys! Le plus beau nom d'équipe du pool, je l'ai toujours dit!"
         },
         {
           "host": "sylvie",
-          "line": "Macklin Celebrini, 8 points en 5 matchs, c'est ton nouveau succès au palmarès."
+          "line": "Et Sebastian Aho, 9 points en 5 matchs. Aucun regret de ce côté-là."
         },
         {
           "host": "jean",
-          "line": "[excited] Ce soir, Florence, c'est le rappel! Shake it off, et monte le volume!"
+          "line": "Quatorzième, 596 points, pis ton duel contre Maddox est à 0 à 0."
+        },
+        {
+          "host": "sylvie",
+          "line": "Matthew Tkachuk est blessé, on lui souhaite bon courage. Ce soir, Julien, tu joues pour Wayne."
+        }
+      ]
+    },
+    "usr_vicky": {
+      "duration": 25,
+      "engine": "elevenlabs",
+      "lines": [
+        {
+          "host": "sylvie",
+          "line": "Vicky, tes PhD sont fatiguées. Mais Macklin Celebrini, lui, il dort pas."
+        },
+        {
+          "host": "jean",
+          "line": "10 points en 5 matchs! Thèse défendue avec distinction!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Ton duel contre Michel est à 0 à 0. Il est troisième, mais un duel, ça se gagne en une soirée."
+        },
+        {
+          "host": "jean",
+          "line": "Demidov est blessé, on lui souhaite un bon retour. Ce soir, Vicky, c'est la soutenance!"
         }
       ]
     },
     "usr_louise_trottier": {
+      "duration": 26,
+      "engine": "elevenlabs",
+      "lines": [
+        {
+          "host": "jean",
+          "line": "Louise! 584 points. Pis Florence, ton adversaire? 584 aussi!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Égalité parfaite. Même la calculatrice sait pas qui encourager."
+        },
+        {
+          "host": "jean",
+          "line": "[excited] Duel à 0 à 0 ce soir! Moment historique!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Wyatt Johnston, 8 points en 5 matchs. Demidov est blessé, on pense à lui. Mais ce soir, Louise, le chant de tes huards va s'entendre jusqu'au lac."
+        }
+      ]
+    },
+    "usr_florence": {
+      "duration": 25,
+      "engine": "elevenlabs",
+      "lines": [
+        {
+          "host": "sylvie",
+          "line": "Florence, ton équipe s'appelle The Eras Tour, Stanley Cup Edition. Le spectacle affiche complet."
+        },
+        {
+          "host": "jean",
+          "line": "Avec Macklin Celebrini pis Jack Hughes, 10 points chacun en 5 matchs! Deux têtes d'affiche!"
+        },
+        {
+          "host": "sylvie",
+          "line": "Contre Louise, c'est 0 à 0, pis vous êtes à égalité au classement, 584 points."
+        },
+        {
+          "host": "jean",
+          "line": "Ce soir, c'est ton ère, Florence! Le rappel commence!"
+        }
+      ]
+    },
+    "usr_maddox_gagnon": {
       "duration": 27,
       "engine": "elevenlabs",
       "lines": [
         {
           "host": "jean",
-          "line": "Louise! Le duel contre Étienne : 45 à 43! 2 points! C'est un suspense insoutenable!"
+          "line": "Maddox! Ce soir, t'as Sebastian Aho dans ton coin, 9 points en 5 matchs!"
         },
         {
           "host": "sylvie",
-          "line": "Bonne nouvelle, Louise : 2 points, ça se trouve. Tes huards ont plongé, mais ils remontent toujours à la surface."
+          "line": "Pis Ryan O'Reilly, 7 points. Une belle paire de moteurs."
         },
         {
           "host": "jean",
-          "line": "Et Evan Bouchard, 9 points en 5 matchs, est en pleine forme!"
+          "line": "Ton duel contre Julien est à 0 à 0. Personne a d'avance, Maddox!"
         },
         {
           "host": "sylvie",
-          "line": "On souhaite un bon rétablissement à Mark Stone. Ce soir, chaque point vaut de l'or. Pas juste un huard."
-        }
-      ]
-    },
-    "usr_vicky": {
-      "duration": 26,
-      "engine": "elevenlabs",
-      "lines": [
-        {
-          "host": "sylvie",
-          "line": "Vicky, ton équipe s'appelle Les PhD fatiguées. Cette semaine, personne n'avait l'air fatigué."
-        },
-        {
-          "host": "jean",
-          "line": "54 points! Le 3e meilleur total de la semaine! Et tu bats le premier du pool, Guillaume, 54 à 48!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Une thèse brillante, et pas une seule rature. Rantanen, Celebrini et Marner sont tes coauteurs."
-        },
-        {
-          "host": "jean",
-          "line": "Ce soir, Vicky, tu soutiens ta thèse devant le jury. Et le jury est déjà conquis!"
-        }
-      ]
-    },
-    "usr_maddox_gagnon": {
-      "duration": 26,
-      "engine": "elevenlabs",
-      "lines": [
-        {
-          "host": "jean",
-          "line": "Maddox! Nikolaj Ehlers, 8 points en 5 matchs. Tu l'avais repéré avant tout le monde, mon ami!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Malheureusement, il est blessé. On lui souhaite un prompt retour. Tu le mérites."
-        },
-        {
-          "host": "jean",
-          "line": "Contre Elrick, c'est 55 à 34. Une côte, oui, mais Pastrnak et Brock Nelson ont 7 points chacun!"
-        },
-        {
-          "host": "sylvie",
-          "line": "Les grandes remontées commencent toujours un dimanche soir. Celui-là, Maddox, il est à toi."
+          "line": "[chuckles] Pastrnak est blessé, on lui souhaite un prompt retour. Mais tes joueurs te doivent une soirée. Et Julien a pas de regrets... pour l'instant."
         }
       ]
     }
