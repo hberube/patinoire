@@ -1,140 +1,117 @@
 {
-  "day": "2026-12-26",
-  "generatedAt": "2026-12-26T16:07:07Z",
+  "day": "2026-12-27",
+  "generatedAt": "2026-12-27T16:07:25Z",
   "signs": {
     "usr_guillaume_brossard": {
-      "fr": "Cassiopée, la reine assise sur son trône, te fait signe : 12 joueurs sur la glace ce soir et Maman Girafe à 10 points de ta couronne. Matt Boldy capte les ondes royales contre Winnipeg. Conseil : mange tes restes de tourtière avec une fourchette à dessert. 👑",
-      "en": "Cassiopeia, the queen on her throne, salutes you: 12 skaters dressed tonight and Maman Girafe 10 points from your crown. Matt Boldy is picking up royal vibes against Winnipeg. Advice: eat your leftover meat pie with a dessert fork. 👑",
-      "lucky": "Matt Boldy",
-      "pucks": 4
-    },
-    "usr_sylvianne": {
-      "fr": "Andromède fonce vers nous à 110 km/s, presque aussi vite que tes 101 lignes de bingo. Les Laser Kiwis sont à 10 points, et Adrian Kempe reçoit Utah à Los Angeles. Conseil : fais tes achats du lendemain de Noël en mitaines de four. 🌀",
-      "en": "Andromeda is rushing toward us at 110 km/s, nearly as fast as your 101 bingo lines. The Laser Kiwis are 10 points up, and Adrian Kempe hosts Utah in LA. Advice: do your Boxing Day shopping in oven mitts. 🌀",
-      "lucky": "Adrian Kempe",
-      "pucks": 3
-    },
-    "usr_michel_bry": {
-      "fr": "Mars, dieu de la guerre, sonne la charge : 15 joueurs en uniforme ce soir, de quoi gruger les 14 points de Maman Girafe. Rasmus Dahlin défend Buffalo contre le New Jersey, toi, ton record de 104 lignes. Conseil : salue chaque but debout sur une chaise de cuisine. 🔴",
-      "en": "Mars, god of war, sounds the charge: 15 players dressed tonight, plenty to chew into Maman Girafe's 14-point lead. Rasmus Dahlin guards Buffalo against New Jersey, you guard your 104-line record. Advice: celebrate every goal standing on a kitchen chair. 🔴",
-      "lucky": "Rasmus Dahlin",
+      "fr": "Sirius, l'étoile la plus brillante du ciel, reconnaît une collègue : premier avec 701 points et 12 joueurs en uniforme ce soir. Leon Draisaitl, en feu, part à Columbus faire briller ta couronne. Conseil : regarde le match en lunettes fumées, dans le salon. 😎",
+      "en": "Sirius, the brightest star in the sky, salutes a colleague: first place, 701 points, 12 skaters dressed tonight. Leon Draisaitl, red-hot, heads to Columbus to polish your crown. Advice: watch the game in sunglasses, indoors. 😎",
+      "lucky": "Leon Draisaitl",
       "pucks": 5
     },
+    "usr_sylvianne": {
+      "fr": "Mercure entre dans la zone neutre et te place à 10 points des Laser Kiwis, avec 14 joueurs sur la glace pour franchir la ligne bleue. Evan Bouchard charge son canon à Columbus. Conseil : fais ton épicerie en patinant à reculons, comme une vraie défenseure.",
+      "en": "Mercury enters the neutral zone, leaving you 10 points behind the Laser Kiwis with 14 skaters ready to cross the blue line. Evan Bouchard loads the cannon in Columbus. Advice: shop for groceries skating backwards, like a true defender.",
+      "lucky": "Evan Bouchard",
+      "pucks": 4
+    },
+    "usr_michel_bry": {
+      "fr": "Saturne fait tourner ses anneaux autour de ta 3e place : 5 points hier, et Michael Scofield en orbite à 11 points derrière. Martin Necas part en Californie cueillir des points au soleil. Conseil : mets de la crème solaire avant la mise au jeu. 🪐",
+      "en": "Saturn spins its rings around your 3rd place: 5 points last night, with Michael Scofield orbiting 11 points back. Martin Necas heads to California to pick points in the sunshine. Advice: apply sunscreen before puck drop. 🪐",
+      "lucky": "Martin Necas",
+      "pucks": 3
+    },
     "usr_elrick": {
-      "fr": "Titan, lune brumeuse, cache bien son jeu, comme toi, collé à 666 points avec Sorel. Ce soir, 14 de tes joueurs sortent du brouillard, dont Brady Tkachuk dans le derby floridien contre Tampa. Conseil : allume tes phares antibrouillard pour regarder le match. 🌫️",
-      "en": "Titan, the foggy moon, keeps its cards close, just like you, stuck at 666 with Sorel. Tonight 14 of your players emerge from the mist, Brady Tkachuk included in the Florida derby versus Tampa. Advice: switch on your fog lights to watch the game. 🌫️",
-      "lucky": "Brady Tkachuk",
+      "fr": "Bételgeuse, géante rouge qui menace d'exploser depuis des siècles, te ressemble : 6 points hier, 11 points derrière les Ducks, et toujours pas de supernova. Cutter Gauthier tient la mèche ce soir à Anaheim. Conseil : souffle tes chandelles une à la fois, par prudence.",
+      "en": "Betelgeuse, the red giant that's been about to explode for centuries, gets you: 6 points last night, 11 back of the Ducks, still no supernova. Cutter Gauthier holds the fuse in Anaheim tonight. Advice: blow out your candles one at a time, for safety.",
+      "lucky": "Cutter Gauthier",
       "pucks": 2
     },
     "usr_alexandre_comeau": {
-      "fr": "Le Bélier fonce tête première dans le nœud : 666 partout avec Michael Scofield, et 12 joueurs ce soir pour le défaire après tes 2 points d'hier. Cole Caufield vise la lucarne contre Toronto. Conseil : pèle une clémentine sans briser la pelure. 🐏",
-      "en": "Aries charges headfirst into the tie: 666 apiece with Michael Scofield, and 12 players tonight to break it after yesterday's 2 points. Cole Caufield is aiming top shelf against Toronto. Advice: peel a clementine in one single piece. 🐏",
-      "lucky": "Cole Caufield",
-      "pucks": 3
-    },
-    "usr_simon": {
-      "fr": "Le Bouvier, vieux berger du ciel, guide le troupeau grisonnant : 14 joueurs en action, et The titi master à 2 points dans tes talons. Sidney Crosby, autre vétéran plein de sagesse, débarque en Caroline. Conseil : tricote une jambière pendant les entractes. 🧶",
-      "en": "Boötes, the old herdsman of the sky, leads the grizzled flock: 14 players in action, The titi master 2 points on your heels. Sidney Crosby, another wise veteran, rolls into Carolina. Advice: knit a shin pad during intermissions. 🧶",
-      "lucky": "Sidney Crosby",
+      "fr": "Le Centaure galope avec la plus grosse cavalerie du pool : 16 joueurs ce soir, de quoi enfin briser l'égalité à 666 avec Michael Scofield. Robert Thomas, au jour le jour, attend le feu vert à St. Louis. Conseil : mange ta soupe à la fourchette pour ralentir le temps. 🏇",
+      "en": "Centaurus gallops in with the biggest cavalry in the pool: 16 players tonight, enough to finally break the 666 tie with Michael Scofield. Robert Thomas, day-to-day, awaits the green light in St. Louis. Advice: eat your soup with a fork to slow down time. 🏇",
+      "lucky": "Robert Thomas",
       "pucks": 4
     },
+    "usr_simon": {
+      "fr": "Le Capricorne, chèvre de montagne, grimpe en zigzag : Sorel est à 7 points au sommet, The titi master à 2 dans tes sabots. Cale Makar remonte la patinoire à Anaheim avec toi sur le dos. Conseil : porte un bas jaune et un bas vert. 🐐",
+      "en": "Capricorn, the mountain goat, climbs in zigzags: Sorel sits 7 points up the peak, The titi master 2 points at your hooves. Cale Makar rushes the puck in Anaheim with you on his back. Advice: wear one yellow sock and one green sock. 🐐",
+      "lucky": "Cale Makar",
+      "pucks": 3
+    },
     "usr_etienne": {
-      "fr": "Le Sagittaire bande son arc vers les Grisonnants, à 2 points devant, pendant que 24 points de coussin te protègent les arrières. Filip Forsberg, à Nashville contre Détroit, tient la flèche. Conseil : écoute du country à l'envers pendant la première période. 🏹",
-      "en": "Sagittarius draws a bead on the Grisonnants, 2 points ahead, while a 24-point cushion guards your back. Filip Forsberg, in Nashville versus Detroit, holds the arrow. Advice: play country music backwards during the first period. 🏹",
-      "lucky": "Filip Forsberg",
+      "fr": "Io, la lune volcanique, gronde sous la glace : 4 points hier, mais seulement 2 points te séparent des Grisonnants, une petite éruption suffit. Jack Hughes reçoit Boston au New Jersey pour allumer la lave. Conseil : refroidis ton café en soufflant dans une paille. 🌋",
+      "en": "Io, the volcanic moon, rumbles under the ice: 4 points last night, but only 2 points from the Grisonnants, one tiny eruption will do. Jack Hughes hosts Boston in New Jersey to light the lava. Advice: cool your coffee by blowing through a straw. 🌋",
+      "lucky": "Jack Hughes",
       "pucks": 2
     },
     "usr_hugo_berube": {
-      "fr": "Le Lion rugit à ton enclos : 13 joueurs en uniforme ce soir, de quoi mordiller les 24 points qui te séparent de The titi master. Mark Stone et ses mains de velours débarquent à San Jose. Conseil : brosse-toi les cheveux avec une rondelle gelée. 🦁",
-      "en": "Leo roars at your gate: 13 players dressed tonight, enough to nibble at the 24 points between you and The titi master. Mark Stone and his velvet hands roll into San Jose. Advice: brush your hair with a frozen puck. 🦁",
-      "lucky": "Mark Stone",
-      "pucks": 3
+      "fr": "Véga, future étoile du Nord d'ici 12 000 ans, t'enseigne la patience : 24 points jusqu'à The titi master, mais 15 joueurs ce soir pour rapetisser la distance. Leo Carlsson défend Anaheim contre l'Avalanche. Conseil : lace tes patins en sifflant l'hymne suédois. ⭐",
+      "en": "Vega, due to become the North Star in 12,000 years, teaches you patience: 24 points to The titi master, but 15 players tonight to shrink the gap. Leo Carlsson defends Anaheim against the Avalanche. Advice: lace your skates while whistling the Swedish anthem. ⭐",
+      "lucky": "Leo Carlsson",
+      "pucks": 4
     },
     "usr_jackson_gagnon": {
-      "fr": "Le Cancer avance de côté, comme ta chaloupe coincée entre les Heelers, à 10 points devant, et l'équipe d'Ève, à 4 derrière. Andrei Svechnikov et son but à la lacrosse reçoivent Pittsburgh ce soir. Conseil : marche en crabe jusqu'au frigo pour le souper. 🦀",
-      "en": "Cancer scuttles sideways, just like your rowboat wedged between the Heelers 10 points up and Ève's squad 4 back. Andrei Svechnikov and his lacrosse move host Pittsburgh tonight. Advice: crab-walk to the fridge for supper. 🦀",
-      "lucky": "Andrei Svechnikov",
-      "pucks": 1
-    },
-    "usr_eve": {
-      "fr": "La comète de Halley ne passe qu'aux 76 ans, mais les Anglers, eux, ne sont qu'à 4 points, et tu lances 15 joueurs à leurs trousses. Evgeni Malkin traîne tes espoirs jusqu'à Raleigh comme une queue de comète. Conseil : mange ta bûche avec des baguettes. ☄️",
-      "en": "Halley's Comet only drops by every 76 years, but the Anglers are just 4 points away, and you're sending 15 players after them. Evgeni Malkin drags your hopes into Raleigh like a comet's tail. Advice: eat your Yule log with chopsticks. ☄️",
-      "lucky": "Evgeni Malkin",
-      "pucks": 4
-    },
-    "usr_jolyne_brossard": {
-      "fr": "Le Cygne glisse sur la piste de ski : 5 points hier, 5 points d'avance sur mchb, symétrie parfaite. Steven Stamkos arme son tir sur réception à Nashville. Conseil : fais un slalom entre les chaises de cuisine avant la mise au jeu. 🦢",
-      "en": "Cygnus glides down the slopes: 5 points last night, a 5-point lead on mchb, perfect symmetry. Steven Stamkos loads up his one-timer in Nashville. Advice: slalom between the kitchen chairs before puck drop. 🦢",
-      "lucky": "Steven Stamkos",
-      "pucks": 2
-    },
-    "usr_marjolaine_comeau": {
-      "fr": "La Baleine, grande constellation, avale tout sur son passage : 16 joueurs ce soir pour effacer ton petit point d'hier, avec les HabsRoller à 1 point derrière. Morgan Geekie mène la marée à Boston. Conseil : prends ton bain en chandail de hockey. 🐋",
-      "en": "Cetus, the great Whale, swallows everything in its path: 16 players tonight to wash away yesterday's lone point, with the HabsRoller just 1 back. Morgan Geekie leads the tide in Boston. Advice: take your bath in a hockey jersey. 🐋",
-      "lucky": "Morgan Geekie",
-      "pucks": 5
-    },
-    "usr_vincent": {
-      "fr": "La Couronne boréale se pose sur la tête de Nick Suzuki, en feu, qui reçoit Toronto au Centre Bell. Toi, tu restes coincé à 1 point de mchb et 1 point devant No Regretzkys. Conseil : chante l'hymne national avec un beigne dans la bouche. 🏒",
-      "en": "Corona Borealis lands on the head of a red-hot Nick Suzuki, who hosts Toronto at the Bell Centre. You're wedged 1 point behind mchb and 1 ahead of No Regretzkys. Advice: sing the anthem with a donut in your mouth. 🏒",
-      "lucky": "Nick Suzuki",
-      "pucks": 4
-    },
-    "usr_julien_berube": {
-      "fr": "Le Verseau renverse sa cruche : 17 joueurs déferlent ce soir sur la glace, et les HabsRoller ne sont qu'à 1 point. Sam Reinhart, en Floride contre Tampa, tient le seau. Conseil : arrose tes plantes avec ta gourde de hockey. 🏺",
-      "en": "Aquarius tips over his jug: 17 players pour onto the ice tonight, and the HabsRoller are just 1 point up. Sam Reinhart, in Florida versus Tampa, holds the bucket. Advice: water your plants with your hockey water bottle. 🏺",
-      "lucky": "Sam Reinhart",
+      "fr": "La Grande Ourse sort de sa tanière avec 14 joueurs ce soir, parce que l'équipe d'Ève, à 4 points, renifle déjà ton pique-nique. Mikko Rantanen débarque au Centre Bell avec Dallas. Conseil : mange ton souper avec une cuillère à miel. 🐻",
+      "en": "Ursa Major lumbers out of the den with 14 players tonight, because Eve's team, 4 points back, is already sniffing your picnic basket. Mikko Rantanen rolls into the Bell Centre with Dallas. Advice: eat supper with a honey dipper. 🐻",
+      "lucky": "Mikko Rantanen",
       "pucks": 3
     },
-    "usr_vicky": {
-      "fr": "Le Lièvre détale sous le ciel d'hiver : No Regretzkys n'est qu'à 3 points, un simple bond de lapin. Sebastian Aho, en feu, reçoit Pittsburgh pour te creuser le terrier. Conseil : fais une sieste de 20 minutes entre chaque période, docteure. 🐇",
-      "en": "Lepus the Hare bolts across the winter sky: No Regretzkys is just 3 points away, one bunny hop. Sebastian Aho, red-hot, hosts Pittsburgh to dig you a tunnel. Advice: take a 20-minute nap between periods, doctor. 🐇",
-      "lucky": "Sebastian Aho",
-      "pucks": 2
-    },
-    "usr_louise_trottier": {
-      "fr": "Le Poisson volant bondit hors de ton lac : 584 à égalité avec The Eras Tour, et 16 de tes joueurs pour trancher. Tage Thompson et son canon reçoivent le New Jersey. Conseil : fais tes mots croisés avec un crayon de cire. 🐟",
-      "en": "The Flying Fish leaps out of your lake: dead even at 584 with The Eras Tour, and 16 of your players to break the tie. Tage Thompson and his cannon host New Jersey. Advice: do your crossword with a crayon. 🐟",
-      "lucky": "Tage Thompson",
-      "pucks": 1
-    },
-    "usr_florence": {
-      "fr": "Les Pléiades, sept sœurs en tournée mondiale, font salle comble : 6 points hier et égalité avec les huards. Macklin Celebrini, en feu, ouvre le spectacle contre Vegas. Conseil : lance un bracelet d'amitié à chaque mise au jeu. ✨",
-      "en": "The Pleiades, seven sisters on a world tour, sell out the arena: 6 points last night and dead even with Les huards. Macklin Celebrini, red-hot, opens the show against Vegas. Advice: toss a friendship bracelet at every faceoff. ✨",
-      "lucky": "Macklin Celebrini",
+    "usr_eve": {
+      "fr": "Le Soleil se lève toujours en premier sur ton nom d'équipe : Connor McDavid, en feu, joue ce soir à Columbus pour l'honneur de la famille. Les Anglers, à 4 points, sentent déjà la chaleur. Conseil : applaudis ton micro-ondes chaque fois qu'il sonne. ☀️",
+      "en": "The Sun always rises first on your team name: Connor McDavid, red-hot, plays in Columbus tonight for the family honour. The Anglers, 4 points ahead, can feel the heat. Advice: give your microwave a standing ovation every time it beeps. ☀️",
+      "lucky": "Connor McDavid",
       "pucks": 5
     },
-    "usr_maddox_gagnon": {
-      "fr": "Le Fourneau, constellation australe, rallume le poêle : 0 point hier, mais 18 joueurs ce soir, la plus grosse armée du pool. Ryan O'Reilly, à Nashville contre Détroit, souffle sur les braises. Conseil : fais griller tes guimauves sur un bâton de hockey. 🪵",
-      "en": "Fornax, the Furnace, relights the stove: zero points last night, but 18 players tonight, the biggest army in the pool. Ryan O'Reilly, in Nashville versus Detroit, fans the embers. Advice: roast your marshmallows on a hockey stick. 🪵",
-      "lucky": "Ryan O'Reilly",
+    "usr_jolyne_brossard": {
+      "fr": "L'Étoile polaire indique le nord, donc la montagne : 10 joueurs ce soir pour dévaler les 16 points jusqu'à l'équipe d'Ève. Wyatt Johnston prend le télésiège jusqu'à Montréal. Conseil : farte ta spatule à crêpes. 🎿",
+      "en": "Polaris points north, which means up the mountain: 10 players tonight to schuss down the 16 points to Eve's team. Wyatt Johnston rides the chairlift to Montreal. Advice: wax your pancake spatula. 🎿",
+      "lucky": "Wyatt Johnston",
+      "pucks": 3
+    },
+    "usr_marjolaine_comeau": {
+      "fr": "Le Lynx, constellation si pâle qu'il faut des yeux de chat pour la voir, repère ce que les autres manquent : 15 joueurs en action et SkiBum à seulement 5 points. Lane Hutson se faufile au Centre Bell contre Dallas. Conseil : ronronne pendant les entractes. 🐈",
+      "en": "Lynx, a constellation so faint you need cat eyes to spot it, sees what others miss: 15 players in action and SkiBum just 5 points away. Lane Hutson slips through Dallas at the Bell Centre. Advice: purr during intermissions. 🐈",
+      "lucky": "Lane Hutson",
       "pucks": 4
+    },
+    "usr_vincent": {
+      "fr": "Le Caméléon change de couleur, et toi aussi ce soir : ton gardien Jake Oettinger affronte le Canadien au Centre Bell. Avec 1 point d'écart de chaque côté, chaque arrêt va te fendre le cœur en deux. Conseil : porte ton chandail bleu-blanc-rouge à l'envers. 🦎",
+      "en": "Chamaeleon changes colours, and so will you tonight: your goalie Jake Oettinger faces the Canadiens at the Bell Centre. With a 1-point gap on either side, every save will split your heart in two. Advice: wear your bleu-blanc-rouge jersey inside out. 🦎",
+      "lucky": "Jake Oettinger",
+      "pucks": 1
+    },
+    "usr_julien_berube": {
+      "fr": "Le Télescope, constellation australe, zoome sur un seul point : celui qui te sépare des HabsRoller. Seulement 9 joueurs ce soir, mais Cole Caufield n'a besoin que d'un tir sur réception au Centre Bell. Conseil : brosse-toi les dents de la main gauche. 🔭",
+      "en": "Telescopium zooms in on a single point: the one between you and the HabsRoller. Only 9 players tonight, but Cole Caufield needs just one one-timer at the Bell Centre. Advice: brush your teeth with your off hand. 🔭",
+      "lucky": "Cole Caufield",
+      "pucks": 2
+    },
+    "usr_vicky": {
+      "fr": "Encelade, petite lune glacée, crache des geysers d'énergie : 12 joueurs en devoir ce soir et No Regretzkys à seulement 3 points. Mika Zibanejad débarque à St. Louis avec les Rangers. Conseil : range ta bibliothèque par couleur de chandail.",
+      "en": "Enceladus, the little icy moon, shoots geysers of energy: 12 players on duty tonight and No Regretzkys only 3 points away. Mika Zibanejad visits St. Louis with the Rangers. Advice: sort your bookshelf by jersey colour.",
+      "lucky": "Mika Zibanejad",
+      "pucks": 3
+    },
+    "usr_louise_trottier": {
+      "fr": "Le Huard, pardon, la Colombe s'envole avec 99 lignes de bingo, le numéro de Gretzky, rien de moins. Nick Suzuki, en feu, reçoit Dallas avec 13 de tes autres joueurs en renfort. Conseil : signe tous tes chèques « La Merveille ». 🕊️",
+      "en": "The Loon—sorry, Columba the Dove—takes flight with 99 bingo lines, Gretzky's number, no less. Nick Suzuki, red-hot, hosts Dallas with 13 of your other players as backup. Advice: sign every cheque “The Great One.” 🕊️",
+      "lucky": "Nick Suzuki",
+      "pucks": 5
+    },
+    "usr_florence": {
+      "fr": "Aldébaran, l'œil rouge du Taureau, voit ta tournée passer en version acoustique : seulement 9 joueurs ce soir, mais chaque note compte. Juraj Slafkovský monte sur la scène du Centre Bell contre Dallas. Conseil : change de costume à chaque entracte. 🎸",
+      "en": "Aldebaran, the red eye of Taurus, watches your tour go acoustic: just 9 players tonight, but every note counts. Juraj Slafkovský takes the Bell Centre stage against Dallas. Advice: change outfits at every intermission. 🎸",
+      "lucky": "Juraj Slafkovský",
+      "pucks": 3
+    },
+    "usr_maddox_gagnon": {
+      "fr": "Cérès, la naine de la ceinture d'astéroïdes, sait qu'on peut être petit et tenir tête aux géants : 0 point hier, mais 10 joueurs pour rebondir ce soir. Brock Nelson joue à Anaheim avec l'Avalanche, prêt à faire boule de neige. Conseil : mange tes céréales à la louche. 🥣",
+      "en": "Ceres, the dwarf of the asteroid belt, knows you can be small and still stand up to giants: 0 points last night, but 10 players to bounce back tonight. Brock Nelson plays in Anaheim with the Avalanche, ready to start a snowball. Advice: eat your cereal with a soup ladle. 🥣",
+      "lucky": "Brock Nelson",
+      "pucks": 2
     }
   },
   "past": [
-    {
-      "day": "2026-12-24",
-      "fr": {
-        "usr_guillaume_brossard": "Orion le chasseur range son arc pour le réveillon : aucun match, et ton coussin de 10 points sur Maman Girafe passe Noël bien emballé. Leon Draisaitl, en feu, reste ton plus beau cadeau sous le sapin. Conseil : déballe tes cadeaux avec des gants de gardien. 🎁",
-        "usr_sylvianne": "Neptune, géante glacée, fige le classement pour le réveillon : les Laser Kiwis à 10 points devant, les Ducks à 14 derrière, et ta girafe surveille les deux de là-haut. Conseil : accroche une boule de Noël à chacune de tes oreilles.",
-        "usr_michel_bry": "Le Corbeau croasse sur ta clôture : Maman Girafe à 14 devant, Michael Scofield à 11 derrière, et pas une rondelle lancée ce soir. Andrei Vasilevskiy, au jour le jour, savoure le congé. Conseil : cache une clémentine dans chaque bas de Noël.",
-        "usr_elrick": "Le Compas, petite constellation d'arpenteur, mesure tes 91 lignes de bingo au millimètre près. Ce soir, aucun match : Sorel reste collé à toi, 666 contre 666. Conseil : trace un cœur dans le givre de ta fenêtre avec ton coude. ❄️",
-        "usr_alexandre_comeau": "Le Petit Renard se faufile dans ta cheminée : Michael Scofield à égalité, les Grisonnants à 7 sous tes pieds, et pas de match pour bouger quoi que ce soit. Brandon Hagel passe le réveillon en famille. Conseil : laisse des carottes aux rennes, mais en purée. 🦊",
-        "usr_simon": "Arcturus, géante orange et doyenne respectée du ciel, souffle tes 76 bougies… pardon, lignes de bingo. The titi master reste à 2 points, figé par le réveillon comme toi. Conseil : fais jouer ton disque de Noël à la mauvaise vitesse. 🕯️",
-        "usr_etienne": "Callisto, la lune la plus cabossée de Jupiter, encaisse sans broncher : rien ne bouge ce soir, les Grisonnants restent à 2 points devant. Elias Pettersson, au jour le jour, s'offre une tranche de dinde méritée. Conseil : coiffe ton chat d'une boucle de cadeau. 🎀",
-        "usr_hugo_berube": "Le Phénix renaît de ses cendres, comme ta saison qui couve sous tes 3 points d'hier. Sans match ce soir, les Anglers restent coincés à 10 points derrière toi. Connor Bedard réveillonne au chaud. Conseil : fais cuire tes toasts en pyjama de hockey. 🔥",
-        "usr_jackson_gagnon": "Le Toucan, constellation australe au bec trop grand, picore les 4 points qui te séparent de l'équipe d'Ève. Connor McDavid, en feu, garde la braise allumée même sans match ce soir. Conseil : mange ta bûche de Noël en commençant par le milieu. 🦜",
-        "usr_eve": "Les Gémeaux trouvent ça petit, deux : ton équipe porte trois noms, dont celui d'Ivan Demidov, qui passe le réveillon au repos. Les Anglers restent à 4 points, pas de match pour les rattraper. Conseil : signe tes cartes de Noël avec un trait d'union de trop.",
-        "usr_jolyne_brossard": "La Licorne galope dans la poudreuse du réveillon : 5 points hier, et mchb toujours à 5 derrière ta luge. Alexander Barkov, en feu, chauffe le chalet en attendant la reprise. Conseil : mets des patins à ton sapin pour qu'il glisse jusqu'à la cuisine. 🦄",
-        "usr_marjolaine_comeau": "La Lyre accorde ses cordes pour les cantiques : ton petit point d'hier fait une note discrète, mais les HabsRoller, à 1 point, ne pourront pas chanter plus fort ce soir. Trêve des confiseurs. Conseil : siffle « Minuit, chrétiens » au lieu de le chanter. 🎵",
-        "usr_vincent": "Le Sextant fait le point : un point derrière mchb, un point devant No Regretzkys, te voilà pile entre deux cadeaux. Nick Suzuki, en feu, garde la Sainte-Flanelle au chaud pendant la trêve. Conseil : emballe ta télécommande et fais semblant d'être surpris.",
-        "usr_julien_berube": "Le Loup hurle à la lune de Noël, mais sans regret : les HabsRoller à 1 point devant, les PhD fatiguées à 3 derrière, tout le monde au réveillon. Sebastian Aho, en feu, garde la tanière tiède. Conseil : chante « Vive le vent » en accéléré. 🐺",
-        "usr_vicky": "Le Microscope, vraie constellation australe, scrute tes données : 9 points d'avance sur les huards, résultat statistiquement significatif. Macklin Celebrini, en feu, rédige la conclusion pendant la trêve. Conseil : cite tes sources en offrant tes cadeaux. 🔬",
-        "usr_louise_trottier": "Le Paon déploie ses plumes australes pour le réveillon : The Eras Tour est à égalité avec toi, 584 partout, et personne ne jouera ce soir pour briser le nœud. Les PhD fatiguées restent à 9 points. Conseil : coiffe-toi avec une fourchette à dinde. 🦚",
-        "usr_florence": "La Chevelure de Bérénice se fait tresser pour l'entracte de Noël : 64 points de coussin sur SK|MADDOXG, la tournée peut souffler. Matthew Tkachuk, au jour le jour, profite de la pause entre deux spectacles. Conseil : fais un rappel après chaque bouchée de tourtière. 🎤",
-        "usr_maddox_gagnon": "Hercule, héros des douze travaux, s'en découvre un treizième : remonter 64 points. Le réveillon offre une pause, et David Pastrnak la prend au chaud. Tes 70 lignes de bingo gardent le compte. Conseil : laisse un verre de lait au père Noël, mais au chocolat. 🥛"
-      }
-    },
     {
       "day": "2026-12-25",
       "fr": {
@@ -179,6 +156,29 @@
         "usr_louise_trottier": "Le Poisson volant bondit hors de ton lac : 584 à égalité avec The Eras Tour, et 16 de tes joueurs pour trancher. Tage Thompson et son canon reçoivent le New Jersey. Conseil : fais tes mots croisés avec un crayon de cire. 🐟",
         "usr_florence": "Les Pléiades, sept sœurs en tournée mondiale, font salle comble : 6 points hier et égalité avec les huards. Macklin Celebrini, en feu, ouvre le spectacle contre Vegas. Conseil : lance un bracelet d'amitié à chaque mise au jeu. ✨",
         "usr_maddox_gagnon": "Le Fourneau, constellation australe, rallume le poêle : 0 point hier, mais 18 joueurs ce soir, la plus grosse armée du pool. Ryan O'Reilly, à Nashville contre Détroit, souffle sur les braises. Conseil : fais griller tes guimauves sur un bâton de hockey. 🪵"
+      }
+    },
+    {
+      "day": "2026-12-27",
+      "fr": {
+        "usr_guillaume_brossard": "Sirius, l'étoile la plus brillante du ciel, reconnaît une collègue : premier avec 701 points et 12 joueurs en uniforme ce soir. Leon Draisaitl, en feu, part à Columbus faire briller ta couronne. Conseil : regarde le match en lunettes fumées, dans le salon. 😎",
+        "usr_sylvianne": "Mercure entre dans la zone neutre et te place à 10 points des Laser Kiwis, avec 14 joueurs sur la glace pour franchir la ligne bleue. Evan Bouchard charge son canon à Columbus. Conseil : fais ton épicerie en patinant à reculons, comme une vraie défenseure.",
+        "usr_michel_bry": "Saturne fait tourner ses anneaux autour de ta 3e place : 5 points hier, et Michael Scofield en orbite à 11 points derrière. Martin Necas part en Californie cueillir des points au soleil. Conseil : mets de la crème solaire avant la mise au jeu. 🪐",
+        "usr_elrick": "Bételgeuse, géante rouge qui menace d'exploser depuis des siècles, te ressemble : 6 points hier, 11 points derrière les Ducks, et toujours pas de supernova. Cutter Gauthier tient la mèche ce soir à Anaheim. Conseil : souffle tes chandelles une à la fois, par prudence.",
+        "usr_alexandre_comeau": "Le Centaure galope avec la plus grosse cavalerie du pool : 16 joueurs ce soir, de quoi enfin briser l'égalité à 666 avec Michael Scofield. Robert Thomas, au jour le jour, attend le feu vert à St. Louis. Conseil : mange ta soupe à la fourchette pour ralentir le temps. 🏇",
+        "usr_simon": "Le Capricorne, chèvre de montagne, grimpe en zigzag : Sorel est à 7 points au sommet, The titi master à 2 dans tes sabots. Cale Makar remonte la patinoire à Anaheim avec toi sur le dos. Conseil : porte un bas jaune et un bas vert. 🐐",
+        "usr_etienne": "Io, la lune volcanique, gronde sous la glace : 4 points hier, mais seulement 2 points te séparent des Grisonnants, une petite éruption suffit. Jack Hughes reçoit Boston au New Jersey pour allumer la lave. Conseil : refroidis ton café en soufflant dans une paille. 🌋",
+        "usr_hugo_berube": "Véga, future étoile du Nord d'ici 12 000 ans, t'enseigne la patience : 24 points jusqu'à The titi master, mais 15 joueurs ce soir pour rapetisser la distance. Leo Carlsson défend Anaheim contre l'Avalanche. Conseil : lace tes patins en sifflant l'hymne suédois. ⭐",
+        "usr_jackson_gagnon": "La Grande Ourse sort de sa tanière avec 14 joueurs ce soir, parce que l'équipe d'Ève, à 4 points, renifle déjà ton pique-nique. Mikko Rantanen débarque au Centre Bell avec Dallas. Conseil : mange ton souper avec une cuillère à miel. 🐻",
+        "usr_eve": "Le Soleil se lève toujours en premier sur ton nom d'équipe : Connor McDavid, en feu, joue ce soir à Columbus pour l'honneur de la famille. Les Anglers, à 4 points, sentent déjà la chaleur. Conseil : applaudis ton micro-ondes chaque fois qu'il sonne. ☀️",
+        "usr_jolyne_brossard": "L'Étoile polaire indique le nord, donc la montagne : 10 joueurs ce soir pour dévaler les 16 points jusqu'à l'équipe d'Ève. Wyatt Johnston prend le télésiège jusqu'à Montréal. Conseil : farte ta spatule à crêpes. 🎿",
+        "usr_marjolaine_comeau": "Le Lynx, constellation si pâle qu'il faut des yeux de chat pour la voir, repère ce que les autres manquent : 15 joueurs en action et SkiBum à seulement 5 points. Lane Hutson se faufile au Centre Bell contre Dallas. Conseil : ronronne pendant les entractes. 🐈",
+        "usr_vincent": "Le Caméléon change de couleur, et toi aussi ce soir : ton gardien Jake Oettinger affronte le Canadien au Centre Bell. Avec 1 point d'écart de chaque côté, chaque arrêt va te fendre le cœur en deux. Conseil : porte ton chandail bleu-blanc-rouge à l'envers. 🦎",
+        "usr_julien_berube": "Le Télescope, constellation australe, zoome sur un seul point : celui qui te sépare des HabsRoller. Seulement 9 joueurs ce soir, mais Cole Caufield n'a besoin que d'un tir sur réception au Centre Bell. Conseil : brosse-toi les dents de la main gauche. 🔭",
+        "usr_vicky": "Encelade, petite lune glacée, crache des geysers d'énergie : 12 joueurs en devoir ce soir et No Regretzkys à seulement 3 points. Mika Zibanejad débarque à St. Louis avec les Rangers. Conseil : range ta bibliothèque par couleur de chandail.",
+        "usr_louise_trottier": "Le Huard, pardon, la Colombe s'envole avec 99 lignes de bingo, le numéro de Gretzky, rien de moins. Nick Suzuki, en feu, reçoit Dallas avec 13 de tes autres joueurs en renfort. Conseil : signe tous tes chèques « La Merveille ». 🕊️",
+        "usr_florence": "Aldébaran, l'œil rouge du Taureau, voit ta tournée passer en version acoustique : seulement 9 joueurs ce soir, mais chaque note compte. Juraj Slafkovský monte sur la scène du Centre Bell contre Dallas. Conseil : change de costume à chaque entracte. 🎸",
+        "usr_maddox_gagnon": "Cérès, la naine de la ceinture d'astéroïdes, sait qu'on peut être petit et tenir tête aux géants : 0 point hier, mais 10 joueurs pour rebondir ce soir. Brock Nelson joue à Anaheim avec l'Avalanche, prêt à faire boule de neige. Conseil : mange tes céréales à la louche. 🥣"
       }
     }
   ]
