@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-05",
-      "category": "participant",
-      "format": "classic",
-      "subject": {
-        "kind": "team",
-        "id": "usr_vicky"
-      },
-      "fr": {
-        "top": "PHD FATIGUÉES : 19 PTS, MEILLEURE SOIRÉE",
-        "bottom": "TOUJOURS 17E. VERDICT DU COMITÉ : « RÉVISIONS MAJEURES »"
-      }
-    },
-    {
       "gameDay": "2026-12-06",
       "category": "injury",
       "format": "breaking",
@@ -136,6 +123,19 @@
       "fr": {
         "top": "LES KINGS EN METTENT 9. KEMPE EN A... 9",
         "bottom": "À UN BUT DE 10 DANS UN 9-3. SES 5 PROPRIOS : « T'AVAIS PAS FAIM? »"
+      }
+    },
+    {
+      "gameDay": "2026-12-26",
+      "category": "bingo",
+      "format": "breaking",
+      "subject": {
+        "kind": "team",
+        "id": "usr_louise_trottier"
+      },
+      "fr": {
+        "headline": "LOUISE ET FLORENCE : DES JUMELLES CACHÉES?",
+        "ticker": "584 PTS CHACUNE · 7 BINGOS CHACUNE · TEST D'ADN EXIGÉ"
       }
     }
   ]
