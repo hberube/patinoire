@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-06",
-      "category": "injury",
-      "format": "breaking",
-      "subject": {
-        "kind": "team",
-        "id": "usr_eve"
-      },
-      "fr": {
-        "headline": "DEMIDOV BLESSÉ : ÈVE PERD UN TRAIT D'UNION",
-        "ticker": "NOM TEMPORAIRE : ÈVE MCDAVID-BÉRUBÉ · RETOUR DU TIRET LE 8"
-      }
-    },
-    {
       "gameDay": "2026-12-07",
       "category": "bingo",
       "format": "classic",
@@ -136,6 +123,19 @@
       "fr": {
         "headline": "LOUISE ET FLORENCE : DES JUMELLES CACHÉES?",
         "ticker": "584 PTS CHACUNE · 7 BINGOS CHACUNE · TEST D'ADN EXIGÉ"
+      }
+    },
+    {
+      "gameDay": "2026-12-27",
+      "category": "player",
+      "format": "classic",
+      "subject": {
+        "kind": "player",
+        "id": 8477934
+      },
+      "fr": {
+        "top": "DRAISAITL ET GAUTHIER : 29 BUTS CHACUN",
+        "bottom": "ILS VIVENT EN FÉVRIER BISSEXTILE : LE 30 EXISTE PAS"
       }
     }
   ]
