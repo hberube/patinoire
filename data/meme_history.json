@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-07",
-      "category": "bingo",
-      "format": "classic",
-      "subject": {
-        "kind": "team",
-        "id": "usr_florence"
-      },
-      "fr": {
-        "top": "BINGO : ÉTIENNE ET FLORENCE À 6 GAINS CHACUN",
-        "bottom": "ÉTIENNE DEMANDE UN RECOMPTE. FLORENCE : « SHAKE IT OFF »"
-      }
-    },
-    {
       "gameDay": "2026-12-08",
       "category": "player",
       "format": "versus",
@@ -136,6 +123,19 @@
       "fr": {
         "top": "DRAISAITL ET GAUTHIER : 29 BUTS CHACUN",
         "bottom": "ILS VIVENT EN FÉVRIER BISSEXTILE : LE 30 EXISTE PAS"
+      }
+    },
+    {
+      "gameDay": "2026-12-28",
+      "category": "injury",
+      "format": "breaking",
+      "subject": {
+        "kind": "team",
+        "id": "usr_eve"
+      },
+      "fr": {
+        "headline": "ÈVE : SON NOM D'ÉQUIPE SUR LA LISTE DES BLESSÉS",
+        "ticker": "DEMIDOV OUT · INTÉRIM : « ÈVE MCDAVID-[À VENIR]-BÉRUBÉ »"
       }
     }
   ]
