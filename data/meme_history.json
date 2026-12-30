@@ -1,23 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-08",
-      "category": "player",
-      "format": "versus",
-      "subject": {
-        "kind": "player",
-        "id": 8477939
-      },
-      "subject2": {
-        "kind": "player",
-        "id": 8480801
-      },
-      "fr": {
-        "no": "NYLANDER, 6 MATCHS À SEC : SA PHOTO EST SUR LES BERLINGOTS DE LAIT",
-        "yes": "BRADY TKACHUK : 2 BUTS, 1 PASSE DE SON FRÈRE. SOUPER DE NOËL RÉGLÉ"
-      }
-    },
-    {
       "gameDay": "2026-12-13",
       "category": "injury",
       "format": "classic",
@@ -136,6 +119,19 @@
       "fr": {
         "headline": "ÈVE : SON NOM D'ÉQUIPE SUR LA LISTE DES BLESSÉS",
         "ticker": "DEMIDOV OUT · INTÉRIM : « ÈVE MCDAVID-[À VENIR]-BÉRUBÉ »"
+      }
+    },
+    {
+      "gameDay": "2026-12-29",
+      "category": "player",
+      "format": "classic",
+      "subject": {
+        "kind": "player",
+        "id": 8478483
+      },
+      "fr": {
+        "top": "MITCH MARNER : 39 PTS, 8 PROPRIOS",
+        "bottom": "À 1 POINT DU 40. SES PROPRIOS : « FAIS-NOUS PAS LE COUP DES SÉRIES »"
       }
     }
   ]
