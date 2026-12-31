@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-13",
-      "category": "injury",
-      "format": "classic",
-      "subject": {
-        "kind": "team",
-        "id": "usr_vincent"
-      },
-      "fr": {
-        "top": "KAPRIZOV BLESSÉ. SEUL PROPRIO : VINCENT",
-        "bottom": "LE BILLET DE 6/49 GAGNANT A PASSÉ DANS LA LAVEUSE. SÉCHAGE : LE 19"
-      }
-    },
-    {
       "gameDay": "2026-12-15",
       "category": "bingo",
       "format": "versus",
@@ -132,6 +119,23 @@
       "fr": {
         "top": "MITCH MARNER : 39 PTS, 8 PROPRIOS",
         "bottom": "À 1 POINT DU 40. SES PROPRIOS : « FAIS-NOUS PAS LE COUP DES SÉRIES »"
+      }
+    },
+    {
+      "gameDay": "2026-12-30",
+      "category": "participant",
+      "format": "versus",
+      "subject": {
+        "kind": "team",
+        "id": "usr_michel_bry"
+      },
+      "subject2": {
+        "kind": "team",
+        "id": "usr_guillaume_brossard"
+      },
+      "fr": {
+        "no": "LES OISEAUX QUI VOLENT : DUCKS, ÉPERVIERS, HUARDS",
+        "yes": "UN KIWI SANS AILES, AU LASER : 1ER À 701 PTS. DARWIN EST CONFUS"
       }
     }
   ]
