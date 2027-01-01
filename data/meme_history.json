@@ -1,23 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-15",
-      "category": "bingo",
-      "format": "versus",
-      "subject": {
-        "kind": "team",
-        "id": "usr_maddox_gagnon"
-      },
-      "subject2": {
-        "kind": "team",
-        "id": "usr_jackson_gagnon"
-      },
-      "fr": {
-        "no": "MADDOX : 5 DE SES GARS MARQUENT, SA CARTE COCHE 1 CASE. BOGUE?",
-        "yes": "JACKSON : 4 LIGNES AVEC 6 CASES. MARIE KONDO APPROUVE L'EFFICACITÉ"
-      }
-    },
-    {
       "gameDay": "2026-12-16",
       "category": "participant",
       "format": "breaking",
@@ -136,6 +119,19 @@
       "fr": {
         "no": "LES OISEAUX QUI VOLENT : DUCKS, ÉPERVIERS, HUARDS",
         "yes": "UN KIWI SANS AILES, AU LASER : 1ER À 701 PTS. DARWIN EST CONFUS"
+      }
+    },
+    {
+      "gameDay": "2026-12-31",
+      "category": "injury",
+      "format": "classic",
+      "subject": {
+        "kind": "player",
+        "id": 8478864
+      },
+      "fr": {
+        "top": "RÉSOLUTION 2027 DU PROPRIO DE KAPRIZOV",
+        "bottom": "1. AVOIR LE MEILLEUR CHOIX DU POOL (FAIT) 2. LE VOIR JOUER"
       }
     }
   ]
