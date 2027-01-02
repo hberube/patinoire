@@ -1,19 +1,6 @@
 {
   "memes": [
     {
-      "gameDay": "2026-12-16",
-      "category": "participant",
-      "format": "breaking",
-      "subject": {
-        "kind": "team",
-        "id": "usr_elrick"
-      },
-      "fr": {
-        "headline": "ÉGALITÉ DIABOLIQUE : ELRICK ET ALEX À 666 PTS",
-        "ticker": "SCOFIELD S'ÉVADE AU 4E · SOREL APPELLE UN EXORCISTE"
-      }
-    },
-    {
       "gameDay": "2026-12-17",
       "category": "player",
       "format": "classic",
@@ -132,6 +119,23 @@
       "fr": {
         "top": "RÉSOLUTION 2027 DU PROPRIO DE KAPRIZOV",
         "bottom": "1. AVOIR LE MEILLEUR CHOIX DU POOL (FAIT) 2. LE VOIR JOUER"
+      }
+    },
+    {
+      "gameDay": "2027-01-01",
+      "category": "bingo",
+      "format": "versus",
+      "subject": {
+        "kind": "team",
+        "id": "usr_sylvianne"
+      },
+      "subject2": {
+        "kind": "team",
+        "id": "usr_florence"
+      },
+      "fr": {
+        "no": "MAMAN GIRAFE : 101 LIGNES, HORS PODIUM. COU LONG, CHANCE COURTE",
+        "yes": "FLORENCE : 83 LIGNES, 7 VICTOIRES. BIENVENUE DANS SON ÈRE EFFICACITÉ"
       }
     }
   ]
